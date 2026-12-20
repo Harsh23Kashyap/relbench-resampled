@@ -20,6 +20,29 @@ def load(rel):
         return json.load(f)
 
 
+def check_input_hash(rel, path, expected, validation):
+    actual = sha256(path) if os.path.exists(path) else None
+    if actual is not None and actual == expected:
+        return
+    # Published copies remove workstation paths. Their provenance binds the
+    # historical input hash to the exact distributed bytes, without resealing
+    # the original protocol or treating this as an original-seal check.
+    provenance = os.path.join(PKG, "RELEASE_COPY_PROVENANCE.json")
+    if os.path.exists(provenance):
+        record = load("RELEASE_COPY_PROVENANCE.json")
+        assert record.get("schema") == 1 and record.get("scope") == "publication-path-redaction", "unexpected release provenance"
+        withheld = record.get("withheld_inputs", {}).get(rel, {})
+        if actual is None and rel.startswith("results/receipts/") and rel.endswith(".json.gz"):
+            if withheld.get("original_sha256") == expected and withheld.get("reason") == "execution-receipt-workstation-paths":
+                print(f"original execution receipt withheld: {rel}; execution is not revalidated by this projection", file=sys.stderr)
+                return
+        entry = record.get("files", {}).get(rel, {})
+        if actual is not None and entry.get("original_sha256") == expected and entry.get("release_sha256") == actual:
+            print(f"verified path-redacted release copy: {rel}; original seal is not revalidated", file=sys.stderr)
+            return
+    raise AssertionError(f"{rel} changed after {validation}")
+
+
 def project():
     validations = [f for f in os.listdir(os.path.join(PKG, "results")) if f.endswith("-validation.json")]
     assert validations, "no validation results"
@@ -32,7 +55,7 @@ def project():
             if rel.startswith("cache/") and not os.path.exists(path):
                 print(f"skipped (shared cache absent): {rel}", file=sys.stderr)
                 continue
-            assert sha256(path) == digest, f"{rel} changed after {name}"
+            check_input_hash(rel, path, digest, name)
     assert load("results/rerun.json")["matched"] is True, "the clean rerun did not match"
     assert load("results/rerun-a2.json")["matched"] is True, "the AMENDMENT-2 clean rerun did not match"
 

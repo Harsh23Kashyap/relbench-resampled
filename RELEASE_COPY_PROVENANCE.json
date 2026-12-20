@@ -1,0 +1,525 @@
+{
+  "files": {
+    "AMENDMENT-1.md": {
+      "original_sha256": "66d1c04009d4e465aa26b66b528f6eeeff0577b77967cc3e90a64ae60c3bdfa4",
+      "release_sha256": "3144c5130bec96a378bc3c2db1ffd1a2aab741aca6ac4c9f8348c15116fa87d6"
+    },
+    "AMENDMENT-2.md": {
+      "original_sha256": "28db75cff6dadad82267d8139f28772ce578fec7a0295d1ad18a2a8107b903b5",
+      "release_sha256": "c77d63879530d7cad238cb61e78a3bc00a5f99575396aec55a4bb3d50459e133"
+    },
+    "PROTOCOL.md": {
+      "original_sha256": "dc5300bdd443fe310a69cc7bcd4489e26bd7d86e8067c7fd9905efeb0ac35a2d",
+      "release_sha256": "06857c58b6d220cf27e278093251b208eba6bdf4befda5f58b3fed9cfd720c0a"
+    },
+    "README.md": {
+      "original_sha256": "70a89b535f1065ac884e50fef28a295ab797c8703f92182325b9d12781a4b162",
+      "release_sha256": "4046b53b0daf639e112635d9b6f5035f0736880099371b22bed4b79129b677d4"
+    },
+    "environment/README.md": {
+      "original_sha256": "20678b5a7847f2f3ef556915414dc0487eb59a746bb04188f0c9317b997ca51b",
+      "release_sha256": "26db5d88919c2a99e83b270df88383b0ca440d105fd90fb76aaca3654fc9458c"
+    },
+    "results/amendment-2-validation.json": {
+      "original_sha256": "952ab2f546600e697b557dd4ba7c619e341f401c4dd56f756d3a40cf008da477",
+      "release_sha256": "d73a367a25d87a753d39247ccb127b05aee10b4f2c48824a051fbafdc97e0203"
+    },
+    "results/dev/a2-pilot/preds/driver-top3/seed1000/stderr.txt": {
+      "original_sha256": "68ae2ce78d1fe1b19363bf90c01103635dad2206e04fa56de8c14b6e19d0c30d",
+      "release_sha256": "29e0e718570bf0b6e4a7fc1a3fb1fcf2d25272b74d03fcb24d6e5721710f747d"
+    },
+    "results/dev/a2-pilot/progress.jsonl": {
+      "original_sha256": "512ad23345bd8635e23c25bdd226a76d82c04baf92b7a969e40517f66833f4d1",
+      "release_sha256": "6fe33ca664f43c8f9a354b65f7e564e51d9d65f1d1a040f731d3602b0fbd7ab8"
+    },
+    "results/extension-run-a1-rerun-1.json": {
+      "original_sha256": "17b3a37f9398f0ef20cc55e07bf8fe484c56cbb7ab3caa14de62877b67c6ad42",
+      "release_sha256": "5f7755a1cf0359ab6decfd4f548e38b05df10a11af362f942dc43320b703b7b6"
+    },
+    "results/extension-run-a2-main.json": {
+      "original_sha256": "2594b85211d182e340ee0f508748b470db888dc7ed8ca9014827f9cfeb92c5f9",
+      "release_sha256": "8d052a30bf5a07a7ef5cf6bb95c0ea4755576960ed2001ec89a1bfa46ebd81aa"
+    },
+    "results/extension-run-main-failed.json": {
+      "original_sha256": "62de287515051d4e6ba579a60421b48e9d6987529011ff6e2a5925104c3bc24c",
+      "release_sha256": "ddca0bbed53827c71389afebfe9d9356a8936a224983e1742954059974b6eebe"
+    },
+    "results/extension-run.json": {
+      "original_sha256": "1cbca09b40adf4c62955ab1cfc93613715e665e564f8062be206508153c6bb8a",
+      "release_sha256": "a5b62afb6bec7e75fe163943d430ba58ec4d1a00835c3ee052150be986e5f8b0"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed0/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed1/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed10/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed11/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed12/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed13/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed14/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed15/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed16/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed17/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed18/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed19/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed2/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed3/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed4/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed42/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed5/stderr.txt": {
+      "original_sha256": "5b564627aa82a866241e6417d17d198f2285db00c9a5b58c9324a612f9e16ffb",
+      "release_sha256": "48d1925ebb033d04d22accb739425051f20cd4d8aea2fc60dde51ff1a73ef813"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed6/stderr.txt": {
+      "original_sha256": "567c9d6e2fb443a2a58dd7361e3dfa796c5560f81012806f3e2e19e2c25061d7",
+      "release_sha256": "17a9f8a8da4f910ff71525df9a4e9c266fd932deec3551ae1af91b00e22c32e0"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed7/stderr.txt": {
+      "original_sha256": "d933d3f3f8286a7683d977f7f7edb0412570e1d8408678c11ccc286db425ac27",
+      "release_sha256": "4cb425a85edd918cbc1ae7a4468ec9f2b4f55a1b2ea852e5f2f889353426b468"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed8/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-dnf/seed9/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed0/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed1/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed10/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed11/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed12/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed13/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed14/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed15/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed16/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed17/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed18/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed19/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed2/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed3/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed4/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed42/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed5/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed6/stderr.txt": {
+      "original_sha256": "da342a626e344bc6926d9049b60b21dd3e1c9da2291c783bbdfe48914d53516b",
+      "release_sha256": "6306e1636c230c418b8f678aabee2f59b8cd9c1d0b44e5cb1959d29bb084ca53"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed7/stderr.txt": {
+      "original_sha256": "12b0b6a9716370ad8357712caa8d406d4216d4a6cf51b893b3f153b4eb4f517c",
+      "release_sha256": "42c2fdbf5394ffbe581b26cb3c7616989b06f3998f72cda7fe3dc410020dc923"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed8/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/preds/driver-top3/seed9/stderr.txt": {
+      "original_sha256": "b346f19cf908e19209d45b01cd8a661c69a4c6c5d76ecb3b97250703b7e42b76",
+      "release_sha256": "0f53769b9e9b15384a564ecf7210345b78a6d0ffcc49b365f7c27264c8ae63dc"
+    },
+    "results/extension/a2-main/progress.jsonl": {
+      "original_sha256": "55bab715e2862a180a001f7c6b10522011a5f5047bc9371ba42dfe647ce62dd7",
+      "release_sha256": "85dbc89bbbe74cb6a0e69035330a2aa87371f2de5dd847fa32d2ca65f87d44d5"
+    },
+    "results/extension/a2-rerun-1/calls.json": {
+      "original_sha256": "bdd0223294b06af77f85ebf779ffa19f1d74e1f5d6046874e7c981e82738fb6b",
+      "release_sha256": "dedb66a039de7e2e4e6336e9d49e40b7c1bba731b423ff31ad36ba7ff3ae6543"
+    },
+    "results/extension/a2-rerun-1/preds/driver-dnf/seed0/stderr.txt": {
+      "original_sha256": "f2b83bfaae3f80ecdd52acd5a3afc0e0f90e5a4da14a0dac4a0d34e959ae82eb",
+      "release_sha256": "09d828f996cffa53bb75f6e7bf0e57c5edc65e939b7a27b697992d910b503418"
+    },
+    "results/extension/a2-rerun-1/preds/driver-dnf/seed1/stderr.txt": {
+      "original_sha256": "f2b83bfaae3f80ecdd52acd5a3afc0e0f90e5a4da14a0dac4a0d34e959ae82eb",
+      "release_sha256": "09d828f996cffa53bb75f6e7bf0e57c5edc65e939b7a27b697992d910b503418"
+    },
+    "results/extension/a2-rerun-1/preds/driver-dnf/seed42/stderr.txt": {
+      "original_sha256": "f2b83bfaae3f80ecdd52acd5a3afc0e0f90e5a4da14a0dac4a0d34e959ae82eb",
+      "release_sha256": "09d828f996cffa53bb75f6e7bf0e57c5edc65e939b7a27b697992d910b503418"
+    },
+    "results/extension/a2-rerun-1/preds/driver-top3/seed0/stderr.txt": {
+      "original_sha256": "2e3d3580f9455ffd2db143a5e825debf5aaf0de04f171764b70da880527f024f",
+      "release_sha256": "88a5a93ccf1b09840749f45b36db6b7a7db512e27f77c76028fda4ba02bf90da"
+    },
+    "results/extension/a2-rerun-1/preds/driver-top3/seed1/stderr.txt": {
+      "original_sha256": "f2b83bfaae3f80ecdd52acd5a3afc0e0f90e5a4da14a0dac4a0d34e959ae82eb",
+      "release_sha256": "09d828f996cffa53bb75f6e7bf0e57c5edc65e939b7a27b697992d910b503418"
+    },
+    "results/extension/a2-rerun-1/preds/driver-top3/seed42/stderr.txt": {
+      "original_sha256": "f2b83bfaae3f80ecdd52acd5a3afc0e0f90e5a4da14a0dac4a0d34e959ae82eb",
+      "release_sha256": "09d828f996cffa53bb75f6e7bf0e57c5edc65e939b7a27b697992d910b503418"
+    },
+    "results/extension/a2-rerun-1/progress.jsonl": {
+      "original_sha256": "927329b1605e2a782d8026f9be4ce24adf27401228cec907073e7114ba54cf0f",
+      "release_sha256": "c816ba631e546c5e4a49309432e23bb4004c8025d169c5a346f4a9e833ff0e76"
+    },
+    "results/logs/a2-main-heavy.log": {
+      "original_sha256": "3b780685558bc65f7ae9937d78a14ed76874c4a6932a6735eccf902cf0cab6ec",
+      "release_sha256": "f5042eaacdb79e5a42b98ff31f0b1caa699965b600823e18e03e1ad1bf4b53f2"
+    },
+    "results/logs/a2-rerun-1-build.log": {
+      "original_sha256": "27ee0d7aa1c60aef31dcb88153c8f3cdac560c032aa6b000197b416ab21d3043",
+      "release_sha256": "02e3e9162484733661a8db3d7d655a3c0a29d54306c37073601038b3fc8e1a89"
+    },
+    "results/logs/extension-a1-main.console.log": {
+      "original_sha256": "d02a588421536d2b99296360751dad1c8e74f33ee61a7ee718b1aa8a3cef117e",
+      "release_sha256": "736e1fa7990f3d99135071834da08aeea515a8e0acd8b944404c904cc4f2b7a0"
+    },
+    "results/logs/extension-main.console.log": {
+      "original_sha256": "1261e332146a6bf83f596ec1fa6a7212622190becd877866ed49242261baa99d",
+      "release_sha256": "2b4bfa2182f0442f654a3644ee523058e27c29f06a1d42626ac3140c4a70a960"
+    },
+    "results/logs/rerun-1-build.log": {
+      "original_sha256": "7b7334dbe1c2d3d6e73edb6ca17fb10396d4ac829a9ba0b5923007b13fb9331f",
+      "release_sha256": "0babaa880e2259b94ae274c81be70519ac4aa7586e48a4f0c0d3df309d762fa6"
+    },
+    "results/logs/rerun-1-heavy.log": {
+      "original_sha256": "bd215f8101ada974945b7d2f6546241122b1f0e95eda46c2e28bd20fc84c1c78",
+      "release_sha256": "b892bce8042cb0c7e47d50c100d6a450b372243eb417a14f084a40e86e267a71"
+    },
+    "results/rerun-a2.json": {
+      "original_sha256": "b4e1d07c93eab58c93a578171982c246eab604f14f902762c1b83525af521834",
+      "release_sha256": "63d47dca36d8f06a454843fbb8856434269df2b3f3c88a9cd746c4ebd96adcb0"
+    },
+    "results/rerun.json": {
+      "original_sha256": "b915fe2e0273e6ea8205b5ee8e24195f601f66120c42b5e8f9df06ab6af6beeb",
+      "release_sha256": "0c539495df60e7c95be111c68655571bccba02fbc0e5fc3e5c5c1bbd26cc8213"
+    },
+    "results/uv-sync.log": {
+      "original_sha256": "acce61276b72e3cf7158444d1c9a9017f0bcacdd3f7b5d3e03de9034a941b159",
+      "release_sha256": "562031147e494a411436153c90274572165d3c07795660000da1cd81b5ddefac"
+    },
+    "scripts/fetch_inputs.py": {
+      "original_sha256": "d696abfc71bf4e82113fe6ca9a6119eb55aca2279ead9a8654ce61d4f8160db4",
+      "release_sha256": "8fdef799d4175f3586ca3679f834f57f4af6466d50f1091d7e53c7f796214b65"
+    },
+    "scripts/launch_amendment.py": {
+      "original_sha256": "56c61a80a411dbfaaf304d35a04533b3be613726514f8e5fc652a3f1c16b827e",
+      "release_sha256": "b366e22145aeb1ab3b1c7645a04117c659df2f46e28b9f87603e6f4d36c8a1bc"
+    },
+    "scripts/launch_amendment2.py": {
+      "original_sha256": "6a08eb6987db00500cdf220662487c460a541cd1fcf06533073a3d733c30edff",
+      "release_sha256": "5124783da37adbca6883382382bdd79ef01d8eff86a6ed3407ed2204f99aeeb6"
+    },
+    "scripts/launch_extension.py": {
+      "original_sha256": "8d3268f33343f51c218f597adacaffdd5a741645519a24df2a4f0f26de8d0dac",
+      "release_sha256": "0cf955a2b186450e0e722b01efc58ad88b806def86388aa1a7fca4c447a816de"
+    },
+    "scripts/power_check.py": {
+      "original_sha256": "8feb67c05d6fda39cc1755dac4052608987744638b728a3208e93377f1f06151",
+      "release_sha256": "056eb5d81379078811f88157eccb3750052970b7b360acfc96475956af05072d"
+    },
+    "scripts/run_amendment2.py": {
+      "original_sha256": "21a93f2a88a238ddbf4936d36996c4c2f38f6444e1505cecfcd22d7fdf7e899a",
+      "release_sha256": "94086b1be03b392868219dae23765d3e0f14d28956e17e64a3d5d5bddbfcb3a9"
+    },
+    "scripts/run_baseline.py": {
+      "original_sha256": "395d3351d584933f850f94aba8abb65e180d38cfcbd15f63b31d91c3e4e75e54",
+      "release_sha256": "b82aa99eced3a24a717c550558905bfb81054af5490bb898f132dc8fd1b302e9"
+    },
+    "scripts/run_extension.py": {
+      "original_sha256": "3527260002fdee0725893bf981df5b1782522372aa50ab0cb41084fd7bd99d6f",
+      "release_sha256": "a7ae1e73ce02e705ec4a0af0c9a99cdfccacd43c8fa65bbc1e48db86320c69f0"
+    },
+    "scripts/run_extension_a1.py": {
+      "original_sha256": "4440376d6b4d6167889654f21352143a27ad16d803773df60864010db863a476",
+      "release_sha256": "74684cfeaad52f1dba9cca4e9398da0f8ff5352ccb89ee0e55d19213fd62e88a"
+    },
+    "src/s302/data.py": {
+      "original_sha256": "08a1b046290254fee0b7cdc60ffac102b59dbfc15da68fc73af1feb291b72dcd",
+      "release_sha256": "bcbdb74a1f186b6df3bf2c792d2d8f56fcfe0ec7fd4130c87baa9972c8d35347"
+    },
+    "validate/a2_build_rerun_env.sh": {
+      "original_sha256": "0f8ff3d218b9f0b9c502a56c3a4a9421a82b3c29f976f3710b65026d41f84694",
+      "release_sha256": "be1f88b7c9f4106ab671109cbaf6bb6ec90a05583eee2ebd1d7197e36a99bd92"
+    },
+    "validate/a2_rerun_chain.sh": {
+      "original_sha256": "6c5538d8223cf97bf2c58336a1d26a81f4a9cf97c74178aeda373ccd2c50ab87",
+      "release_sha256": "62b98d393241d5ca6fe3f5fed7466f56686991a16ad6fa31870b131816b81194"
+    },
+    "validate/clean_rerun.sh": {
+      "original_sha256": "7298dd9700596f89e3f1013c3c6cd46793d91a00841b3cc0dca0c059f0d0bc7d",
+      "release_sha256": "a5978eb51757728af3e2135bd63c3b415b58fb0684d867d4279f12409eb7df76"
+    },
+    "validate/compare_a2_rerun.py": {
+      "original_sha256": "de2791f9409b30fa08d2b0876346928b1ff77621c75fde93306a2fbd7b32d3db",
+      "release_sha256": "ac1b4a112c58b7799f8e569d301f42effc815f8251160fca7fb62bc6ac39a40c"
+    },
+    "validate/compare_rerun.py": {
+      "original_sha256": "45555b0ad238e6432afbb05148e17a7ec22c0ff882078177bc6df601c47503d7",
+      "release_sha256": "9856fad987088284cc792fa741eaf46e429a1f3f3789884b318fb092ba4036ea"
+    }
+  },
+  "notice": "These hashes describe publication copies. They do not certify the original protocol seal. Original validation input hashes remain unchanged. Listed private execution receipts are not revalidated by the public website projection.",
+  "schema": 1,
+  "scope": "publication-path-redaction",
+  "withheld_inputs": {
+    "results/receipts/a2-main-driver-dnf-seed0.json.gz": {
+      "original_sha256": "aca32b74eaf85a3d83441aadd80917cee7fb9e8d212f95c9034c1b9f3e7f1ef2",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed1.json.gz": {
+      "original_sha256": "2821a06ce44d8c75f1e5c89c8211132c034c4b209eddc7a73af0b2c95968a64b",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed10.json.gz": {
+      "original_sha256": "fa9d9b6f2bbabc00b55d54a7b311604544f6e2593e54a86f211e1b0aa9596133",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed11.json.gz": {
+      "original_sha256": "6b196ea8fd710b2b752c3fd5e5aa0676ac56a8382edab99aaefc2425eff4c56b",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed12.json.gz": {
+      "original_sha256": "f872f2f76cdb7dbdd57f989fa6e9ae68109da950f7a5e57855105f5d311100d9",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed13.json.gz": {
+      "original_sha256": "c804fc2205028258060c15d8f7a32f34328eb630c207776448ab2dfb64defce3",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed14.json.gz": {
+      "original_sha256": "158a10c05f96425438100f388445bf11c7ea9ae4446e7b2371d93c952d487dcb",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed15.json.gz": {
+      "original_sha256": "12648d8fe3508a2ac022fe9abe486aff853f10d6cdf8436d787f46da9cf092bd",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed16.json.gz": {
+      "original_sha256": "dfbfc25aa2400093e937781527b3c2cf96ac8dbe4e7a6eb41024d83615fcf770",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed17.json.gz": {
+      "original_sha256": "a07decd18949834f167675d2c887a537ac84a977ff0cae37d0bd5ec166387f94",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed18.json.gz": {
+      "original_sha256": "3ff292a24cf7a20940259109cc090ab0f340fcbf7a7da3756a2a73bad80bf48a",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed19.json.gz": {
+      "original_sha256": "2163f6c7a6ea8c79b3f55e5c1e4f2e0f95c459de79d7c632c8199661652892fa",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed2.json.gz": {
+      "original_sha256": "459dea0f740334d2cbb629479d9a14aa7ce4d228fa3b15ffda8b320e7b8cb1fa",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed3.json.gz": {
+      "original_sha256": "969154191ba6f98aa36fc8b33ce7a2eab4bd8b4505a63b5d8a7c0bfeafec42f0",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed4.json.gz": {
+      "original_sha256": "c22fc4a012342b681c799c3ef0c1f77dfcd9ae62eda5f0e052932670a8826b4c",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed42.json.gz": {
+      "original_sha256": "20c257b7cb320c674e35e8f6830b1085a4de822fcb5f18413c039a137f0bdd40",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed5.json.gz": {
+      "original_sha256": "9a84d08aac14fcd45b5d2cff979efcdae9cbba52d9ac34fad0f07a274441d12b",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed6.json.gz": {
+      "original_sha256": "a0fdcba2b92273d82655bac45dfa787639b977231a7854846c8c4e0c826d8d1a",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed7.json.gz": {
+      "original_sha256": "3baad012d0cf88a39328a82690b66057f28ffd16daf7b39b2fabd24cde2afece",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed8.json.gz": {
+      "original_sha256": "615e218dd7e3ff3c87a2385d010963cc996e475bf0d1066068d3daa3d0dcdd31",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-dnf-seed9.json.gz": {
+      "original_sha256": "85213fff6feb78e139ca10fd3f7885eadc5f068e95db0c7a904aafef8ea9678f",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed0.json.gz": {
+      "original_sha256": "cf708955fbaf73250e9c448dfe7f018bff5ea0c48eec585f5a6bf905158ce314",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed1.json.gz": {
+      "original_sha256": "55d56d6ededcc01ebc0b41504446ec08c61617bcb049d897e64b86087b01f1a7",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed10.json.gz": {
+      "original_sha256": "1c21c156da2511ce46ce61bb4f6f902d2c26e295d794e1930bf5417d670f6636",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed11.json.gz": {
+      "original_sha256": "3f70da46abe158dd58751c9fac4a4b51cfd8482765370a6ff9f43845d53dc72c",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed12.json.gz": {
+      "original_sha256": "18b9ee37f897f32b5928167a90181503dd4cf209077bc72896cc6b43c493b0a6",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed13.json.gz": {
+      "original_sha256": "144f23167d8e12b690204d96c388412d61a799cd609ad5192b627ba33f512c5f",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed14.json.gz": {
+      "original_sha256": "7634ac95ddbb3b632f9f9101bc47a27f73dc7a7e43144a208d687f184f89e2ea",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed15.json.gz": {
+      "original_sha256": "5ad4cfdf113e9cec5e08b520fd67106d397b7fd7b4757ee1399603c1f802b6d5",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed16.json.gz": {
+      "original_sha256": "3344453734c957653d922cfb0470c20daae3c043913b3f3b745295cdb0f375f8",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed17.json.gz": {
+      "original_sha256": "111c1ea364471c79ee289603b96405ffeddc38c371fd57c5ae611aeccc9dd69e",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed18.json.gz": {
+      "original_sha256": "17e2297e904ff5fbe89e15bf39a7f885f34852ba8a2cd9b47287e6225daab831",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed19.json.gz": {
+      "original_sha256": "a63ede711b403c3bc1b44593f5ee6db149721f423da5415a21569b48c8635054",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed2.json.gz": {
+      "original_sha256": "5946eeba6bd7ec8974b0714cda7b27b8fa1651848ab105860bcd21c3c7778f6b",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed3.json.gz": {
+      "original_sha256": "84a88740b8c4fa6a1132a493009be26bdf15aaddbba965417e47f932b36d7285",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed4.json.gz": {
+      "original_sha256": "c01858193df3a57869dcaffaa35fe547adbeb7ab004dfd29ac8fb9b1c98d56e0",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed42.json.gz": {
+      "original_sha256": "90017747ae85f135506694657cd50cb6eb4750064600209f2aaadf7391317947",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed5.json.gz": {
+      "original_sha256": "35dcebb234753149f19f2aa0e504373438222951cde57190e4436723502c0e3a",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed6.json.gz": {
+      "original_sha256": "ecbce3a7d95fc223a721bb3dc6ba13a081a7a159811d7ebf429a47d30b9c13b4",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed7.json.gz": {
+      "original_sha256": "b4e832abea875349b596ddd45760e1f5714d42d43502496d50b853215f5f8e19",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed8.json.gz": {
+      "original_sha256": "0f4c28375f9dc58bbf878d56a3dfb52f2fd643905b4f654872f1df707b1626c6",
+      "reason": "execution-receipt-workstation-paths"
+    },
+    "results/receipts/a2-main-driver-top3-seed9.json.gz": {
+      "original_sha256": "852300a459586837dc865f631d150e31ebf25679a42a69be0b6279c0a6198cc8",
+      "reason": "execution-receipt-workstation-paths"
+    }
+  }
+}

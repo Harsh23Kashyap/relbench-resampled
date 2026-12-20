@@ -11,6 +11,10 @@ The archived raw inputs and released third-party prediction files are withheld u
 
 The prepared sites use an absolute root base by default, with a configurable absolute prefix. Not-found assets and home links were checked from a nested missing address. Source downloads are linked from the site; the download output is generated after the release copy to avoid recursive self-archives.
 
+The publication mapping in RELEASE_COPY_PROVENANCE.json lets the website projector verify these exact published copies against their original validation-input hashes. It is not a replacement protocol seal, and the original package retains its strict original-hash checks.
+
+The public website projection does not revalidate private execution receipts. Its provenance lists their original hashes explicitly; raw result arrays and published result files remain checked. A missing unlisted input or a changed published input still stops the build.
+
 ## Original and release-copy hashes
 
 | File | Original SHA-256 | Release SHA-256 |
@@ -18,7 +22,7 @@ The prepared sites use an absolute root base by default, with a configurable abs
 | AMENDMENT-1.md | 66d1c04009d4e465aa26b66b528f6eeeff0577b77967cc3e90a64ae60c3bdfa4 | 3144c5130bec96a378bc3c2db1ffd1a2aab741aca6ac4c9f8348c15116fa87d6 |
 | AMENDMENT-2.md | 28db75cff6dadad82267d8139f28772ce578fec7a0295d1ad18a2a8107b903b5 | c77d63879530d7cad238cb61e78a3bc00a5f99575396aec55a4bb3d50459e133 |
 | PROTOCOL.md | dc5300bdd443fe310a69cc7bcd4489e26bd7d86e8067c7fd9905efeb0ac35a2d | 06857c58b6d220cf27e278093251b208eba6bdf4befda5f58b3fed9cfd720c0a |
-| README.md | b70e05e41351f11a97357c2ead87b64ea62c5248f407cc00f2a45bdedf3c459b | 8ccd3e16dd8fe78a411d4247d043ddb6a2df5833f885e02e98e4bbaf78fde9bd |
+| README.md | 70a89b535f1065ac884e50fef28a295ab797c8703f92182325b9d12781a4b162 | 4046b53b0daf639e112635d9b6f5035f0736880099371b22bed4b79129b677d4 |
 | environment/README.md | 20678b5a7847f2f3ef556915414dc0487eb59a746bb04188f0c9317b997ca51b | 26db5d88919c2a99e83b270df88383b0ca440d105fd90fb76aaca3654fc9458c |
 | results/amendment-2-validation.json | 952ab2f546600e697b557dd4ba7c619e341f401c4dd56f756d3a40cf008da477 | d73a367a25d87a753d39247ccb127b05aee10b4f2c48824a051fbafdc97e0203 |
 | results/dev/a2-pilot/preds/driver-top3/seed1000/stderr.txt | 68ae2ce78d1fe1b19363bf90c01103635dad2206e04fa56de8c14b6e19d0c30d | 29e0e718570bf0b6e4a7fc1a3fb1fcf2d25272b74d03fcb24d6e5721710f747d |

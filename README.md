@@ -94,6 +94,10 @@ Built by Harsh Kashyap.
 
 An independent study of RelBench: A Benchmark for Deep Learning on Relational Databases; not affiliated with or endorsed by its authors.
 
+Public-copy builds verify path-redacted inputs through RELEASE_COPY_PROVENANCE.json, which binds each historical validation-input hash to the exact published copy. This checks release bytes and does not revalidate or replace the original protocol seal. The original package, where no publication mapping is present, still requires its original input hashes.
+
+The public website projection does not revalidate private execution receipts. Its provenance lists their original hashes explicitly; raw result arrays and published result files remain checked. A missing unlisted input or a changed published input still stops the build.
+
 ## Running the scripts from this repository
 
 The scripts import one helper module, prt.integrity (file hashes and run receipts), which is included in vendor/prt/. Run them from the repository root with PYTHONPATH=vendor, for example `PYTHONPATH=vendor python3 -B scripts/<script>.py`. Where a command above sets PYTHONPATH=../../toolkit, use PYTHONPATH=vendor instead.
