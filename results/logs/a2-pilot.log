@@ -1,0 +1,28 @@
+{
+ "driver-top3": {
+  "n_seeds": 0,
+  "values": []
+ },
+ "driver-dnf": {
+  "n_seeds": 0,
+  "values": []
+ }
+}
+      159.50 real       241.37 user       180.07 sys
+          5567545344  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             6844056  page reclaims
+                3719  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 718  messages sent
+              240488  messages received
+                   0  signals received
+               10817  voluntary context switches
+             7643452  involuntary context switches
+          8944391609  instructions retired
+          3482474002  cycles elapsed
+           119702176  peak memory footprint

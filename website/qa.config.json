@@ -1,0 +1,117 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "relbench-resampled-prefs"
+ ],
+ "steps": [
+  {
+   "name": "pick a resolved gap",
+   "actions": [
+    {
+     "select": [
+      "#gap-pick",
+      "1"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#verdict",
+      "holds at 95%"
+     ]
+    },
+    {
+     "count": [
+      "#tasks tbody tr",
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "name": "pick the practical tie",
+   "actions": [
+    {
+     "select": [
+      "#gap-pick",
+      "2"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#verdict",
+      "practical tie"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "sort tasks by difference",
+   "actions": [
+    {
+     "click": "[data-sort='size']"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "[data-sort='size']",
+      "Largest"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open the application notes",
+   "actions": [
+    {
+     "click": "#checks details:nth-of-type(2) summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#checks details[open] p"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "reducedExpect": [
+   {
+    "visible": ".mo-wh__text"
+   }
+  ],
+  "play": "#walk",
+  "pausedExpect": [
+   {
+    "text": [
+     "#walk",
+     "Walk the 26 gaps"
+    ]
+   }
+  ]
+ },
+ "colorSchemes": [
+  "light",
+  "dark"
+ ],
+ "export": {
+  "before": [
+   {
+    "select": [
+     "#gap-pick",
+     "16"
+    ]
+   }
+  ],
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ },
+ "minTabStops": 8
+}

@@ -1,0 +1,46 @@
+{
+ "amendment": "AMENDMENT-2.md",
+ "run": "a2-pilot",
+ "dataset": "rel-f1",
+ "complete": true,
+ "primary_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "extra_seeds": [
+  42
+ ],
+ "primary": {
+  "driver-top3": {
+   "n_seeds": 0,
+   "values": []
+  },
+  "driver-dnf": {
+   "n_seeds": 0,
+   "values": []
+  }
+ },
+ "extra": {
+  "driver-top3": [],
+  "driver-dnf": []
+ },
+ "finished": "2026-12-15T15:00:32+05:30"
+}

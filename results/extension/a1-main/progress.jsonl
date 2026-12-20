@@ -1,0 +1,483 @@
+{"event": "task_loaded", "task": "rel-amazon/user-churn", "rows": 351885, "positives": 213400, "entities": 351885, "t": 1797298895.913256}
+{"event": "task_loaded", "task": "rel-amazon/item-churn", "rows": 166842, "positives": 61647, "entities": 166842, "t": 1797298911.408524}
+{"event": "task_loaded", "task": "rel-avito/user-visits", "rows": 36129, "positives": 30731, "entities": 36129, "t": 1797298914.490599}
+{"event": "task_loaded", "task": "rel-avito/user-clicks", "rows": 47996, "positives": 740, "entities": 47996, "t": 1797298918.499968}
+{"event": "task_loaded", "task": "rel-event/user-repeat", "rows": 246, "positives": 110, "entities": 246, "t": 1797298918.7899551}
+{"event": "task_loaded", "task": "rel-event/user-ignore", "rows": 1958, "positives": 255, "entities": 1958, "t": 1797298919.214012}
+{"event": "task_loaded", "task": "rel-f1/driver-dnf", "rows": 702, "positives": 495, "entities": 42, "t": 1797298919.528543}
+{"event": "task_loaded", "task": "rel-f1/driver-top3", "rows": 726, "positives": 128, "entities": 42, "t": 1797298919.852927}
+{"event": "task_loaded", "task": "rel-hm/user-churn", "rows": 74575, "positives": 61609, "entities": 74575, "t": 1797298926.0607202}
+{"event": "task_loaded", "task": "rel-stack/user-engagement", "rows": 88137, "positives": 2411, "entities": 88137, "t": 1797298933.747613}
+{"event": "task_loaded", "task": "rel-stack/user-badge", "rows": 255360, "positives": 6735, "entities": 255360, "t": 1797298958.151668}
+{"event": "task_loaded", "task": "rel-trial/study-outcome", "rows": 825, "positives": 483, "entities": 825, "t": 1797298958.521642}
+{"event": "rescoring_done", "entries": 27, "excluded": [], "t": 1797298958.5449421}
+{"event": "jobs_planned", "jobs": 49, "workers": 7, "t": 1797298958.5452318}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 500, "db": "rel-stack", "t": 1797299051.10689}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 500, "db": "rel-stack", "t": 1797299054.231165}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 500, "db": "rel-amazon", "t": 1797299116.843841}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 500, "db": "rel-amazon", "t": 1797299117.3388102}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 500, "db": "rel-amazon", "t": 1797299117.4044108}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 500, "db": "rel-amazon", "t": 1797299117.6191602}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 500, "db": "rel-amazon", "t": 1797299117.926826}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1000, "db": "rel-stack", "t": 1797299142.647095}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1000, "db": "rel-stack", "t": 1797299149.1577458}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1500, "db": "rel-stack", "t": 1797299234.3560698}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1500, "db": "rel-stack", "t": 1797299243.872371}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1000, "db": "rel-amazon", "t": 1797299273.7095208}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1000, "db": "rel-amazon", "t": 1797299274.7605948}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1000, "db": "rel-amazon", "t": 1797299274.869285}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1000, "db": "rel-amazon", "t": 1797299274.883491}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1000, "db": "rel-amazon", "t": 1797299275.47888}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2000, "db": "rel-stack", "t": 1797299325.839415}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2000, "db": "rel-stack", "t": 1797299339.065364}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2500, "db": "rel-stack", "t": 1797299418.3560371}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1500, "db": "rel-amazon", "t": 1797299431.0237749}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1500, "db": "rel-amazon", "t": 1797299432.729745}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1500, "db": "rel-amazon", "t": 1797299432.856472}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1500, "db": "rel-amazon", "t": 1797299433.161589}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1500, "db": "rel-amazon", "t": 1797299433.9552882}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2500, "db": "rel-stack", "t": 1797299434.7369978}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3000, "db": "rel-stack", "t": 1797299510.372391}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3000, "db": "rel-stack", "t": 1797299529.426508}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2000, "db": "rel-amazon", "t": 1797299588.069761}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 2000, "db": "rel-amazon", "t": 1797299590.2242172}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261212, "file": "draws-cluster-20261212-rel-amazon.npy", "seconds": 628.7, "db": "rel-amazon", "t": 1797299590.226645}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 2000, "db": "rel-amazon", "t": 1797299590.463292}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261210, "file": "draws-cluster-20261210-rel-amazon.npy", "seconds": 629.1, "db": "rel-amazon", "t": 1797299590.466363}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2000, "db": "rel-amazon", "t": 1797299590.674454}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 2000, "db": "rel-amazon", "t": 1797299591.909954}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261211, "file": "draws-cluster-20261211-rel-amazon.npy", "seconds": 630.5, "db": "rel-amazon", "t": 1797299591.912142}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3500, "db": "rel-stack", "t": 1797299601.940285}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 500, "db": "rel-avito", "t": 1797299610.936764}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3500, "db": "rel-stack", "t": 1797299624.396812}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1000, "db": "rel-avito", "t": 1797299630.1814542}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1500, "db": "rel-avito", "t": 1797299649.578018}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2000, "db": "rel-avito", "t": 1797299668.44768}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2500, "db": "rel-avito", "t": 1797299687.756935}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4000, "db": "rel-stack", "t": 1797299692.814728}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3000, "db": "rel-avito", "t": 1797299706.5772312}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4000, "db": "rel-stack", "t": 1797299718.339966}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3500, "db": "rel-avito", "t": 1797299725.4834108}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2500, "db": "rel-amazon", "t": 1797299743.832057}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4000, "db": "rel-avito", "t": 1797299745.605951}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2500, "db": "rel-amazon", "t": 1797299746.972482}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 500, "db": "rel-amazon", "t": 1797299748.372496}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 500, "db": "rel-amazon", "t": 1797299748.731613}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4500, "db": "rel-avito", "t": 1797299765.0455701}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5000, "db": "rel-avito", "t": 1797299784.331799}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4500, "db": "rel-stack", "t": 1797299784.812521}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5500, "db": "rel-avito", "t": 1797299803.3144588}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4500, "db": "rel-stack", "t": 1797299813.741819}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6000, "db": "rel-avito", "t": 1797299822.211808}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6500, "db": "rel-avito", "t": 1797299841.059926}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7000, "db": "rel-avito", "t": 1797299860.0135732}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5000, "db": "rel-stack", "t": 1797299875.008727}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7500, "db": "rel-avito", "t": 1797299879.14724}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8000, "db": "rel-avito", "t": 1797299897.983284}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3000, "db": "rel-amazon", "t": 1797299898.871315}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3000, "db": "rel-amazon", "t": 1797299902.557991}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1000, "db": "rel-amazon", "t": 1797299903.770328}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1000, "db": "rel-amazon", "t": 1797299904.005161}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5000, "db": "rel-stack", "t": 1797299906.901877}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8500, "db": "rel-avito", "t": 1797299916.581337}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9000, "db": "rel-avito", "t": 1797299935.917328}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9500, "db": "rel-avito", "t": 1797299955.732081}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5500, "db": "rel-stack", "t": 1797299965.679575}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 10000, "db": "rel-avito", "t": 1797299974.196703}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261209, "file": "draws-cluster-20261209-rel-avito.npy", "seconds": 382.0, "db": "rel-avito", "t": 1797299974.200562}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 500, "db": "rel-avito", "t": 1797299994.42225}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5500, "db": "rel-stack", "t": 1797300000.125385}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1000, "db": "rel-avito", "t": 1797300014.1974}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1500, "db": "rel-avito", "t": 1797300034.3982248}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3500, "db": "rel-amazon", "t": 1797300053.263834}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2000, "db": "rel-avito", "t": 1797300054.690167}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6000, "db": "rel-stack", "t": 1797300055.21218}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3500, "db": "rel-amazon", "t": 1797300057.552029}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1500, "db": "rel-amazon", "t": 1797300058.38067}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1500, "db": "rel-amazon", "t": 1797300058.484193}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2500, "db": "rel-avito", "t": 1797300074.608649}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6000, "db": "rel-stack", "t": 1797300093.089269}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3000, "db": "rel-avito", "t": 1797300094.359756}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3500, "db": "rel-avito", "t": 1797300114.158934}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4000, "db": "rel-avito", "t": 1797300133.5749052}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6500, "db": "rel-stack", "t": 1797300143.520641}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4500, "db": "rel-avito", "t": 1797300153.117694}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5000, "db": "rel-avito", "t": 1797300173.299538}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6500, "db": "rel-stack", "t": 1797300184.46284}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5500, "db": "rel-avito", "t": 1797300192.962178}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4000, "db": "rel-amazon", "t": 1797300204.8715441}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4000, "db": "rel-amazon", "t": 1797300209.3771808}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 2000, "db": "rel-amazon", "t": 1797300210.002173}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261214, "file": "draws-cluster-20261214-rel-amazon.npy", "seconds": 617.3, "db": "rel-amazon", "t": 1797300210.004659}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 2000, "db": "rel-amazon", "t": 1797300210.010259}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261213, "file": "draws-cluster-20261213-rel-amazon.npy", "seconds": 617.6, "db": "rel-amazon", "t": 1797300210.012225}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6000, "db": "rel-avito", "t": 1797300212.686201}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 500, "db": "rel-hm", "t": 1797300230.581098}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 500, "db": "rel-hm", "t": 1797300230.6222131}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7000, "db": "rel-stack", "t": 1797300231.973802}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6500, "db": "rel-avito", "t": 1797300232.583044}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1000, "db": "rel-hm", "t": 1797300250.953053}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1000, "db": "rel-hm", "t": 1797300251.076375}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7000, "db": "rel-avito", "t": 1797300252.588275}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1500, "db": "rel-hm", "t": 1797300270.9590158}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1500, "db": "rel-hm", "t": 1797300271.061301}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7500, "db": "rel-avito", "t": 1797300272.139623}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7000, "db": "rel-stack", "t": 1797300275.781183}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2000, "db": "rel-hm", "t": 1797300291.300102}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2000, "db": "rel-hm", "t": 1797300291.460972}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8000, "db": "rel-avito", "t": 1797300292.2100768}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2500, "db": "rel-hm", "t": 1797300311.200907}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2500, "db": "rel-hm", "t": 1797300311.413385}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8500, "db": "rel-avito", "t": 1797300311.7286131}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7500, "db": "rel-stack", "t": 1797300320.130993}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3000, "db": "rel-hm", "t": 1797300331.1000268}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9000, "db": "rel-avito", "t": 1797300331.252233}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3000, "db": "rel-hm", "t": 1797300331.411922}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9500, "db": "rel-avito", "t": 1797300352.699889}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3500, "db": "rel-hm", "t": 1797300353.057384}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3500, "db": "rel-hm", "t": 1797300353.422406}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4500, "db": "rel-amazon", "t": 1797300358.117097}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4500, "db": "rel-amazon", "t": 1797300363.703435}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7500, "db": "rel-stack", "t": 1797300370.4194272}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 10000, "db": "rel-avito", "t": 1797300374.581214}
+{"event": "draws_saved", "mode": "row", "seed": 20261209, "file": "draws-row-20261209-rel-avito.npy", "seconds": 400.1, "db": "rel-avito", "t": 1797300374.583999}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4000, "db": "rel-hm", "t": 1797300375.050836}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4000, "db": "rel-hm", "t": 1797300375.3628201}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4500, "db": "rel-hm", "t": 1797300396.017681}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4500, "db": "rel-hm", "t": 1797300396.31106}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8000, "db": "rel-stack", "t": 1797300412.817918}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5000, "db": "rel-hm", "t": 1797300415.9522061}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5000, "db": "rel-hm", "t": 1797300416.3408089}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5500, "db": "rel-hm", "t": 1797300435.626167}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5500, "db": "rel-hm", "t": 1797300436.0908}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6000, "db": "rel-hm", "t": 1797300456.816345}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6000, "db": "rel-hm", "t": 1797300457.519132}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8000, "db": "rel-stack", "t": 1797300463.882097}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 500, "db": "rel-stack", "t": 1797300466.7729971}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6500, "db": "rel-hm", "t": 1797300477.755137}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6500, "db": "rel-hm", "t": 1797300478.520766}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7000, "db": "rel-hm", "t": 1797300498.13902}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7000, "db": "rel-hm", "t": 1797300498.892857}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8500, "db": "rel-stack", "t": 1797300502.948572}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5000, "db": "rel-amazon", "t": 1797300512.841522}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7500, "db": "rel-hm", "t": 1797300518.5697641}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5000, "db": "rel-amazon", "t": 1797300518.627084}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7500, "db": "rel-hm", "t": 1797300519.354578}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8000, "db": "rel-hm", "t": 1797300539.160218}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8000, "db": "rel-hm", "t": 1797300540.0350358}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1000, "db": "rel-stack", "t": 1797300557.0778182}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8500, "db": "rel-stack", "t": 1797300557.388156}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8500, "db": "rel-hm", "t": 1797300559.9764018}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8500, "db": "rel-hm", "t": 1797300560.925836}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9000, "db": "rel-hm", "t": 1797300580.3294332}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9000, "db": "rel-hm", "t": 1797300581.662134}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9000, "db": "rel-stack", "t": 1797300593.5884778}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9500, "db": "rel-hm", "t": 1797300601.346335}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9500, "db": "rel-hm", "t": 1797300602.273659}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 10000, "db": "rel-hm", "t": 1797300621.218977}
+{"event": "draws_saved", "mode": "row", "seed": 20261209, "file": "draws-row-20261209-rel-hm.npy", "seconds": 410.9, "db": "rel-hm", "t": 1797300621.220951}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 10000, "db": "rel-hm", "t": 1797300622.1825678}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261209, "file": "draws-cluster-20261209-rel-hm.npy", "seconds": 411.9, "db": "rel-hm", "t": 1797300622.1857438}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1500, "db": "rel-stack", "t": 1797300646.798229}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9000, "db": "rel-stack", "t": 1797300650.428619}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5500, "db": "rel-amazon", "t": 1797300666.65281}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5500, "db": "rel-amazon", "t": 1797300673.382318}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9500, "db": "rel-stack", "t": 1797300682.5306492}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 500, "db": "rel-stack", "t": 1797300711.898807}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 500, "db": "rel-stack", "t": 1797300712.516469}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 2000, "db": "rel-stack", "t": 1797300737.0706391}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261210, "file": "draws-cluster-20261210-rel-stack.npy", "seconds": 361.2, "db": "rel-stack", "t": 1797300737.073295}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9500, "db": "rel-stack", "t": 1797300744.1948988}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 10000, "db": "rel-stack", "t": 1797300774.812712}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261209, "file": "draws-cluster-20261209-rel-stack.npy", "seconds": 1814.4, "db": "rel-stack", "t": 1797300774.8183649}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1000, "db": "rel-stack", "t": 1797300804.256905}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1000, "db": "rel-stack", "t": 1797300805.032753}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6000, "db": "rel-amazon", "t": 1797300822.482684}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6000, "db": "rel-amazon", "t": 1797300830.104356}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 500, "db": "rel-stack", "t": 1797300831.233623}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 10000, "db": "rel-stack", "t": 1797300839.3760698}
+{"event": "draws_saved", "mode": "row", "seed": 20261209, "file": "draws-row-20261209-rel-stack.npy", "seconds": 1879.0, "db": "rel-stack", "t": 1797300839.379321}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 500, "db": "rel-avito", "t": 1797300859.351416}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 500, "db": "rel-stack", "t": 1797300868.011474}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1000, "db": "rel-avito", "t": 1797300879.00421}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1500, "db": "rel-stack", "t": 1797300897.9232}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1500, "db": "rel-stack", "t": 1797300898.786017}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1500, "db": "rel-avito", "t": 1797300899.982555}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 2000, "db": "rel-avito", "t": 1797300920.9998982}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261210, "file": "draws-cluster-20261210-rel-avito.npy", "seconds": 81.3, "db": "rel-avito", "t": 1797300921.002058}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1000, "db": "rel-stack", "t": 1797300927.6029062}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 500, "db": "rel-avito", "t": 1797300941.3706188}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1000, "db": "rel-avito", "t": 1797300961.2733781}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1000, "db": "rel-stack", "t": 1797300964.870442}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1500, "db": "rel-avito", "t": 1797300982.117051}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6500, "db": "rel-amazon", "t": 1797300986.089377}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6500, "db": "rel-amazon", "t": 1797300994.77855}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 2000, "db": "rel-stack", "t": 1797300995.0001879}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261211, "file": "draws-cluster-20261211-rel-stack.npy", "seconds": 372.5, "db": "rel-stack", "t": 1797300995.002827}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 2000, "db": "rel-stack", "t": 1797300995.802655}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261212, "file": "draws-cluster-20261212-rel-stack.npy", "seconds": 372.3, "db": "rel-stack", "t": 1797300995.805009}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 2000, "db": "rel-avito", "t": 1797301002.889652}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261211, "file": "draws-cluster-20261211-rel-avito.npy", "seconds": 81.6, "db": "rel-avito", "t": 1797301002.897475}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 500, "db": "rel-avito", "t": 1797301015.443054}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 500, "db": "rel-avito", "t": 1797301016.047512}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 500, "db": "rel-avito", "t": 1797301022.891233}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1500, "db": "rel-stack", "t": 1797301024.020552}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1000, "db": "rel-avito", "t": 1797301034.629915}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1000, "db": "rel-avito", "t": 1797301035.290805}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1000, "db": "rel-avito", "t": 1797301041.744585}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1500, "db": "rel-avito", "t": 1797301053.15578}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1500, "db": "rel-avito", "t": 1797301053.861094}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1500, "db": "rel-stack", "t": 1797301058.2446332}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1500, "db": "rel-avito", "t": 1797301060.4808981}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 2000, "db": "rel-avito", "t": 1797301072.8782961}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261212, "file": "draws-cluster-20261212-rel-avito.npy", "seconds": 77.4, "db": "rel-avito", "t": 1797301072.8811798}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 2000, "db": "rel-avito", "t": 1797301073.764367}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261213, "file": "draws-cluster-20261213-rel-avito.npy", "seconds": 77.7, "db": "rel-avito", "t": 1797301073.77305}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 2000, "db": "rel-avito", "t": 1797301080.756097}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261214, "file": "draws-cluster-20261214-rel-avito.npy", "seconds": 77.6, "db": "rel-avito", "t": 1797301080.75824}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 500, "db": "rel-hm", "t": 1797301095.322792}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 500, "db": "rel-hm", "t": 1797301096.0814779}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 500, "db": "rel-hm", "t": 1797301103.088792}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1000, "db": "rel-hm", "t": 1797301116.81632}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 2000, "db": "rel-stack", "t": 1797301117.202859}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261213, "file": "draws-cluster-20261213-rel-stack.npy", "seconds": 378.3, "db": "rel-stack", "t": 1797301117.204771}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1000, "db": "rel-hm", "t": 1797301117.504461}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1000, "db": "rel-hm", "t": 1797301124.755745}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1500, "db": "rel-hm", "t": 1797301137.850466}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1500, "db": "rel-hm", "t": 1797301138.4098198}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 500, "db": "rel-hm", "t": 1797301138.592798}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1500, "db": "rel-hm", "t": 1797301145.507984}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7000, "db": "rel-amazon", "t": 1797301145.586519}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 2000, "db": "rel-stack", "t": 1797301152.113835}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261214, "file": "draws-cluster-20261214-rel-stack.npy", "seconds": 376.0, "db": "rel-stack", "t": 1797301152.116385}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7000, "db": "rel-amazon", "t": 1797301153.89451}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 2000, "db": "rel-hm", "t": 1797301158.252738}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261210, "file": "draws-cluster-20261210-rel-hm.npy", "seconds": 85.0, "db": "rel-hm", "t": 1797301158.254517}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 2000, "db": "rel-hm", "t": 1797301158.837825}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261211, "file": "draws-cluster-20261211-rel-hm.npy", "seconds": 84.8, "db": "rel-hm", "t": 1797301158.840333}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1000, "db": "rel-hm", "t": 1797301159.2039418}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 500, "db": "rel-event", "t": 1797301159.2590752}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 500, "db": "rel-event", "t": 1797301159.889929}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1000, "db": "rel-event", "t": 1797301160.29261}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1000, "db": "rel-event", "t": 1797301160.884029}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1500, "db": "rel-event", "t": 1797301161.2396202}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1500, "db": "rel-event", "t": 1797301161.926096}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2000, "db": "rel-event", "t": 1797301162.3013551}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2000, "db": "rel-event", "t": 1797301162.936021}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2500, "db": "rel-event", "t": 1797301163.321772}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2500, "db": "rel-event", "t": 1797301163.949439}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3000, "db": "rel-event", "t": 1797301164.3388731}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3000, "db": "rel-event", "t": 1797301164.967454}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3500, "db": "rel-event", "t": 1797301165.401113}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 2000, "db": "rel-hm", "t": 1797301165.913562}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261212, "file": "draws-cluster-20261212-rel-hm.npy", "seconds": 84.9, "db": "rel-hm", "t": 1797301165.915817}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3500, "db": "rel-event", "t": 1797301165.9794161}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4000, "db": "rel-event", "t": 1797301166.406239}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 500, "db": "rel-f1", "t": 1797301166.597329}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4000, "db": "rel-event", "t": 1797301166.9762719}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1000, "db": "rel-f1", "t": 1797301167.243448}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4500, "db": "rel-event", "t": 1797301167.397407}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1500, "db": "rel-f1", "t": 1797301167.889719}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4500, "db": "rel-event", "t": 1797301167.959769}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5000, "db": "rel-event", "t": 1797301168.359908}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2000, "db": "rel-f1", "t": 1797301168.529717}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5000, "db": "rel-event", "t": 1797301168.950033}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2500, "db": "rel-f1", "t": 1797301169.17199}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5500, "db": "rel-event", "t": 1797301169.330873}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3000, "db": "rel-f1", "t": 1797301169.810038}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5500, "db": "rel-event", "t": 1797301169.938241}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6000, "db": "rel-event", "t": 1797301170.300839}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3500, "db": "rel-f1", "t": 1797301170.446229}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6000, "db": "rel-event", "t": 1797301170.8923671}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4000, "db": "rel-f1", "t": 1797301171.074162}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6500, "db": "rel-event", "t": 1797301171.259187}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4500, "db": "rel-f1", "t": 1797301171.722419}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6500, "db": "rel-event", "t": 1797301171.8604538}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7000, "db": "rel-event", "t": 1797301172.241111}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5000, "db": "rel-f1", "t": 1797301172.358206}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 500, "db": "rel-hm", "t": 1797301172.715015}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7000, "db": "rel-event", "t": 1797301172.8785229}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5500, "db": "rel-f1", "t": 1797301173.011002}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7500, "db": "rel-event", "t": 1797301173.248319}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6000, "db": "rel-f1", "t": 1797301173.6509628}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7500, "db": "rel-event", "t": 1797301173.8838458}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8000, "db": "rel-event", "t": 1797301174.267318}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6500, "db": "rel-f1", "t": 1797301174.329678}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8000, "db": "rel-event", "t": 1797301174.882664}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7000, "db": "rel-f1", "t": 1797301174.987338}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8500, "db": "rel-event", "t": 1797301175.275945}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7500, "db": "rel-f1", "t": 1797301175.62258}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8500, "db": "rel-event", "t": 1797301175.850626}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9000, "db": "rel-event", "t": 1797301176.252052}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8000, "db": "rel-f1", "t": 1797301176.270785}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9000, "db": "rel-event", "t": 1797301176.843654}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8500, "db": "rel-f1", "t": 1797301176.914521}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9500, "db": "rel-event", "t": 1797301177.252009}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9000, "db": "rel-f1", "t": 1797301177.552626}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9500, "db": "rel-event", "t": 1797301177.842315}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9500, "db": "rel-f1", "t": 1797301178.1925068}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 10000, "db": "rel-event", "t": 1797301178.245672}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261209, "file": "draws-cluster-20261209-rel-event.npy", "seconds": 20.0, "db": "rel-event", "t": 1797301178.247952}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 10000, "db": "rel-event", "t": 1797301178.8229609}
+{"event": "draws_saved", "mode": "row", "seed": 20261209, "file": "draws-row-20261209-rel-event.npy", "seconds": 20.0, "db": "rel-event", "t": 1797301178.825265}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 10000, "db": "rel-f1", "t": 1797301178.837046}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261209, "file": "draws-cluster-20261209-rel-f1.npy", "seconds": 12.9, "db": "rel-f1", "t": 1797301178.8391402}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 500, "db": "rel-f1", "t": 1797301178.9659588}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 500, "db": "rel-trial", "t": 1797301179.21773}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 500, "db": "rel-trial", "t": 1797301179.241175}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1000, "db": "rel-trial", "t": 1797301179.620587}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1500, "db": "rel-hm", "t": 1797301179.631051}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1000, "db": "rel-trial", "t": 1797301179.660911}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1000, "db": "rel-f1", "t": 1797301179.6671412}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 1500, "db": "rel-trial", "t": 1797301180.012929}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1500, "db": "rel-trial", "t": 1797301180.057028}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 1500, "db": "rel-f1", "t": 1797301180.364861}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2000, "db": "rel-trial", "t": 1797301180.418286}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2000, "db": "rel-trial", "t": 1797301180.4630961}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 2500, "db": "rel-trial", "t": 1797301180.824446}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2500, "db": "rel-trial", "t": 1797301180.872393}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2000, "db": "rel-f1", "t": 1797301181.0885131}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3000, "db": "rel-trial", "t": 1797301181.228549}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3000, "db": "rel-trial", "t": 1797301181.2766259}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 3500, "db": "rel-trial", "t": 1797301181.631545}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3500, "db": "rel-trial", "t": 1797301181.683678}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 2500, "db": "rel-f1", "t": 1797301181.809607}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4000, "db": "rel-trial", "t": 1797301182.0690272}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4000, "db": "rel-trial", "t": 1797301182.10686}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 4500, "db": "rel-trial", "t": 1797301182.499651}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4500, "db": "rel-trial", "t": 1797301182.5516841}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3000, "db": "rel-f1", "t": 1797301182.573848}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5000, "db": "rel-trial", "t": 1797301182.987745}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5000, "db": "rel-trial", "t": 1797301182.997903}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 3500, "db": "rel-f1", "t": 1797301183.353821}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 5500, "db": "rel-trial", "t": 1797301183.407874}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5500, "db": "rel-trial", "t": 1797301183.4180841}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6000, "db": "rel-trial", "t": 1797301183.799981}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6000, "db": "rel-trial", "t": 1797301183.825234}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4000, "db": "rel-f1", "t": 1797301184.088362}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 6500, "db": "rel-trial", "t": 1797301184.210109}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6500, "db": "rel-trial", "t": 1797301184.235997}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7000, "db": "rel-trial", "t": 1797301184.620085}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7000, "db": "rel-trial", "t": 1797301184.6374989}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 4500, "db": "rel-f1", "t": 1797301184.817982}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7500, "db": "rel-trial", "t": 1797301185.0279229}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7500, "db": "rel-trial", "t": 1797301185.041373}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8000, "db": "rel-trial", "t": 1797301185.423499}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8000, "db": "rel-trial", "t": 1797301185.4408529}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5000, "db": "rel-f1", "t": 1797301185.537021}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8500, "db": "rel-trial", "t": 1797301185.839833}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8500, "db": "rel-trial", "t": 1797301185.8436182}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9000, "db": "rel-trial", "t": 1797301186.238849}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 5500, "db": "rel-f1", "t": 1797301186.2473412}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9000, "db": "rel-trial", "t": 1797301186.253165}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9500, "db": "rel-trial", "t": 1797301186.6423712}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9500, "db": "rel-trial", "t": 1797301186.672222}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6000, "db": "rel-f1", "t": 1797301186.969562}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 10000, "db": "rel-trial", "t": 1797301187.0666208}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261209, "file": "draws-cluster-20261209-rel-trial.npy", "seconds": 8.2, "db": "rel-trial", "t": 1797301187.069236}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 10000, "db": "rel-trial", "t": 1797301187.0858428}
+{"event": "draws_saved", "mode": "row", "seed": 20261209, "file": "draws-row-20261209-rel-trial.npy", "seconds": 8.2, "db": "rel-trial", "t": 1797301187.087914}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 6500, "db": "rel-f1", "t": 1797301187.706762}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 500, "db": "rel-event", "t": 1797301188.073929}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 500, "db": "rel-event", "t": 1797301188.086431}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7000, "db": "rel-f1", "t": 1797301188.436835}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1000, "db": "rel-event", "t": 1797301189.062845}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1000, "db": "rel-event", "t": 1797301189.075399}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7500, "db": "rel-f1", "t": 1797301189.1608698}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8000, "db": "rel-f1", "t": 1797301189.908401}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1500, "db": "rel-event", "t": 1797301190.099019}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1500, "db": "rel-event", "t": 1797301190.111718}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8500, "db": "rel-f1", "t": 1797301190.6452138}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 2000, "db": "rel-event", "t": 1797301191.10542}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261210, "file": "draws-cluster-20261210-rel-event.npy", "seconds": 4.0, "db": "rel-event", "t": 1797301191.107925}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 2000, "db": "rel-event", "t": 1797301191.149674}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261211, "file": "draws-cluster-20261211-rel-event.npy", "seconds": 4.1, "db": "rel-event", "t": 1797301191.1518772}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9000, "db": "rel-f1", "t": 1797301191.4122088}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9500, "db": "rel-f1", "t": 1797301192.22638}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 500, "db": "rel-event", "t": 1797301192.270902}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 500, "db": "rel-event", "t": 1797301192.3080041}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 10000, "db": "rel-f1", "t": 1797301193.068699}
+{"event": "draws_saved", "mode": "row", "seed": 20261209, "file": "draws-row-20261209-rel-f1.npy", "seconds": 14.8, "db": "rel-f1", "t": 1797301193.072396}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1000, "db": "rel-hm", "t": 1797301193.2955031}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1000, "db": "rel-event", "t": 1797301193.3393438}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1000, "db": "rel-event", "t": 1797301193.435329}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 500, "db": "rel-event", "t": 1797301194.072269}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1500, "db": "rel-event", "t": 1797301194.339962}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1500, "db": "rel-event", "t": 1797301194.453571}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1000, "db": "rel-event", "t": 1797301195.2118242}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 2000, "db": "rel-event", "t": 1797301195.490988}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261213, "file": "draws-cluster-20261213-rel-event.npy", "seconds": 4.3, "db": "rel-event", "t": 1797301195.493265}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 2000, "db": "rel-event", "t": 1797301195.528607}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261212, "file": "draws-cluster-20261212-rel-event.npy", "seconds": 4.4, "db": "rel-event", "t": 1797301195.531806}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 500, "db": "rel-f1", "t": 1797301196.143423}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 500, "db": "rel-f1", "t": 1797301196.202524}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1500, "db": "rel-event", "t": 1797301196.209924}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1000, "db": "rel-f1", "t": 1797301196.802927}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1000, "db": "rel-f1", "t": 1797301196.850218}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 2000, "db": "rel-event", "t": 1797301197.2170398}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261214, "file": "draws-cluster-20261214-rel-event.npy", "seconds": 4.1, "db": "rel-event", "t": 1797301197.218863}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1500, "db": "rel-f1", "t": 1797301197.448386}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1500, "db": "rel-f1", "t": 1797301197.513897}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 500, "db": "rel-f1", "t": 1797301197.894363}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 2000, "db": "rel-f1", "t": 1797301198.1102211}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261210, "file": "draws-cluster-20261210-rel-f1.npy", "seconds": 2.6, "db": "rel-f1", "t": 1797301198.113162}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 2000, "db": "rel-f1", "t": 1797301198.1750028}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261211, "file": "draws-cluster-20261211-rel-f1.npy", "seconds": 2.6, "db": "rel-f1", "t": 1797301198.1767209}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1000, "db": "rel-f1", "t": 1797301198.536133}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 500, "db": "rel-f1", "t": 1797301198.777853}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 500, "db": "rel-f1", "t": 1797301198.8502982}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1500, "db": "rel-f1", "t": 1797301199.183429}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1000, "db": "rel-f1", "t": 1797301199.441847}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1000, "db": "rel-f1", "t": 1797301199.49695}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 2000, "db": "rel-f1", "t": 1797301199.8471732}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261212, "file": "draws-cluster-20261212-rel-f1.npy", "seconds": 2.6, "db": "rel-f1", "t": 1797301199.849254}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1500, "db": "rel-f1", "t": 1797301200.100564}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1500, "db": "rel-f1", "t": 1797301200.123741}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 500, "db": "rel-trial", "t": 1797301200.256128}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 2000, "db": "rel-hm", "t": 1797301200.2995698}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261213, "file": "draws-cluster-20261213-rel-hm.npy", "seconds": 82.8, "db": "rel-hm", "t": 1797301200.301389}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1000, "db": "rel-trial", "t": 1797301200.6542568}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 500, "db": "rel-trial", "t": 1797301200.701932}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 2000, "db": "rel-f1", "t": 1797301200.750588}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261213, "file": "draws-cluster-20261213-rel-f1.npy", "seconds": 2.6, "db": "rel-f1", "t": 1797301200.753128}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 2000, "db": "rel-f1", "t": 1797301200.772911}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261214, "file": "draws-cluster-20261214-rel-f1.npy", "seconds": 2.6, "db": "rel-f1", "t": 1797301200.774297}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 1500, "db": "rel-trial", "t": 1797301201.055868}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1000, "db": "rel-trial", "t": 1797301201.09538}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 500, "db": "rel-trial", "t": 1797301201.1525362}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 500, "db": "rel-trial", "t": 1797301201.171749}
+{"event": "resamples", "mode": "cluster", "seed": 20261210, "done": 2000, "db": "rel-trial", "t": 1797301201.4519548}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261210, "file": "draws-cluster-20261210-rel-trial.npy", "seconds": 1.6, "db": "rel-trial", "t": 1797301201.45343}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 1500, "db": "rel-trial", "t": 1797301201.490491}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1000, "db": "rel-trial", "t": 1797301201.55845}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1000, "db": "rel-trial", "t": 1797301201.584068}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 500, "db": "rel-trial", "t": 1797301201.844943}
+{"event": "resamples", "mode": "cluster", "seed": 20261211, "done": 2000, "db": "rel-trial", "t": 1797301201.889111}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261211, "file": "draws-cluster-20261211-rel-trial.npy", "seconds": 1.6, "db": "rel-trial", "t": 1797301201.890659}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 1500, "db": "rel-trial", "t": 1797301201.9537332}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 1500, "db": "rel-trial", "t": 1797301201.979131}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1000, "db": "rel-trial", "t": 1797301202.2409222}
+{"event": "resamples", "mode": "cluster", "seed": 20261212, "done": 2000, "db": "rel-trial", "t": 1797301202.360388}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261212, "file": "draws-cluster-20261212-rel-trial.npy", "seconds": 1.6, "db": "rel-trial", "t": 1797301202.361964}
+{"event": "resamples", "mode": "cluster", "seed": 20261213, "done": 2000, "db": "rel-trial", "t": 1797301202.381483}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261213, "file": "draws-cluster-20261213-rel-trial.npy", "seconds": 1.6, "db": "rel-trial", "t": 1797301202.382872}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1500, "db": "rel-trial", "t": 1797301202.631673}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 2000, "db": "rel-trial", "t": 1797301203.024916}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261214, "file": "draws-cluster-20261214-rel-trial.npy", "seconds": 1.6, "db": "rel-trial", "t": 1797301203.026289}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 1500, "db": "rel-hm", "t": 1797301212.5430799}
+{"event": "resamples", "mode": "cluster", "seed": 20261214, "done": 2000, "db": "rel-hm", "t": 1797301230.8103302}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261214, "file": "draws-cluster-20261214-rel-hm.npy", "seconds": 78.4, "db": "rel-hm", "t": 1797301230.811624}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 7500, "db": "rel-amazon", "t": 1797301276.3195462}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 7500, "db": "rel-amazon", "t": 1797301281.901391}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8000, "db": "rel-amazon", "t": 1797301369.819385}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8000, "db": "rel-amazon", "t": 1797301376.157336}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 8500, "db": "rel-amazon", "t": 1797301463.339574}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 8500, "db": "rel-amazon", "t": 1797301470.507829}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9000, "db": "rel-amazon", "t": 1797301561.413594}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9000, "db": "rel-amazon", "t": 1797301569.2036648}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 9500, "db": "rel-amazon", "t": 1797301654.422744}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 9500, "db": "rel-amazon", "t": 1797301662.946304}
+{"event": "resamples", "mode": "row", "seed": 20261209, "done": 10000, "db": "rel-amazon", "t": 1797301748.791299}
+{"event": "draws_saved", "mode": "row", "seed": 20261209, "file": "draws-row-20261209-rel-amazon.npy", "seconds": 2787.7, "db": "rel-amazon", "t": 1797301748.793625}
+{"event": "resamples", "mode": "cluster", "seed": 20261209, "done": 10000, "db": "rel-amazon", "t": 1797301757.966304}
+{"event": "draws_saved", "mode": "cluster", "seed": 20261209, "file": "draws-cluster-20261209-rel-amazon.npy", "seconds": 2796.9, "db": "rel-amazon", "t": 1797301757.968641}

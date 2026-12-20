@@ -1,0 +1,7 @@
+# validate
+
+- `validate_extension.py [run] [--out path]`: second implementation of the extension; imports nothing from src/ or scripts/, recomputes every endpoint from raw files and stored draws, and runs 9 planted corruptions that must each fail. Needs the environment venv and the cached inputs.
+- `clean_rerun.sh` and `compare_rerun.py`: fresh-venv rerun and its field-by-field and byte-for-byte comparison (results/rerun.json).
+- `validate_amendment2.py [run] [--out path]`: second implementation of the AMENDMENT-2 summary; imports nothing from src/ or scripts/, recomputes every test AUROC from the prediction CSVs and the local test labels, the seed membership, receipts, the per-task mean, SD, t interval and outcome, and the descriptive secondary measures, then runs 15 planted corruptions that must each fail. Run with `environment/gnn/.venv/bin/python` from the package root after a2-main has written results/extension-run-a2-main.json.
+- `a2_build_rerun_env.sh`, `a2_clean_rerun.py`, `a2_rerun_chain.sh`, `compare_a2_rerun.py`: the AMENDMENT-2 clean rerun (seeds 0, 1 and 42 on both tasks, fresh venv `.venv-a2-rerun-1` outside environment/ and deleted after, a new empty example cache) and its per-seed comparison at 0.0001 AUROC (results/rerun-a2.json). results/rerun.json stays the AMENDMENT-1 record.
+- `check_claims.py`: re-reads every claims.json display value from its JSON pointer. Standard library only: `python3 validate/check_claims.py`.

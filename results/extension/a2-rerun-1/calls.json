@@ -1,0 +1,54 @@
+{
+ "run": "a2-rerun-1",
+ "python": "./.venv-a2-rerun-1/bin/python",
+ "calls": [
+  {
+   "task": "driver-top3",
+   "seed": 0,
+   "exit_code": 0,
+   "seconds": 74.0,
+   "receipt": "results/receipts/a2-rerun-1-driver-top3-seed0.json.gz",
+   "command": "./.venv-a2-rerun-1/bin/python examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 0 --cache_dir ./.a2-rerun-1-gnncache --pred_dir ./results/extension/a2-rerun-1/preds/driver-top3/seed0"
+  },
+  {
+   "task": "driver-dnf",
+   "seed": 0,
+   "exit_code": 0,
+   "seconds": 240.9,
+   "receipt": "results/receipts/a2-rerun-1-driver-dnf-seed0.json.gz",
+   "command": "./.venv-a2-rerun-1/bin/python examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 0 --cache_dir ./.a2-rerun-1-gnncache --pred_dir ./results/extension/a2-rerun-1/preds/driver-dnf/seed0"
+  },
+  {
+   "task": "driver-top3",
+   "seed": 1,
+   "exit_code": 0,
+   "seconds": 61.8,
+   "receipt": "results/receipts/a2-rerun-1-driver-top3-seed1.json.gz",
+   "command": "./.venv-a2-rerun-1/bin/python examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 1 --cache_dir ./.a2-rerun-1-gnncache --pred_dir ./results/extension/a2-rerun-1/preds/driver-top3/seed1"
+  },
+  {
+   "task": "driver-dnf",
+   "seed": 1,
+   "exit_code": 0,
+   "seconds": 242.2,
+   "receipt": "results/receipts/a2-rerun-1-driver-dnf-seed1.json.gz",
+   "command": "./.venv-a2-rerun-1/bin/python examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 1 --cache_dir ./.a2-rerun-1-gnncache --pred_dir ./results/extension/a2-rerun-1/preds/driver-dnf/seed1"
+  },
+  {
+   "task": "driver-top3",
+   "seed": 42,
+   "exit_code": 0,
+   "seconds": 64.4,
+   "receipt": "results/receipts/a2-rerun-1-driver-top3-seed42.json.gz",
+   "command": "./.venv-a2-rerun-1/bin/python examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 42 --cache_dir ./.a2-rerun-1-gnncache --pred_dir ./results/extension/a2-rerun-1/preds/driver-top3/seed42"
+  },
+  {
+   "task": "driver-dnf",
+   "seed": 42,
+   "exit_code": 0,
+   "seconds": 242.9,
+   "receipt": "results/receipts/a2-rerun-1-driver-dnf-seed42.json.gz",
+   "command": "./.venv-a2-rerun-1/bin/python examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 42 --cache_dir ./.a2-rerun-1-gnncache --pred_dir ./results/extension/a2-rerun-1/preds/driver-dnf/seed42"
+  }
+ ]
+}

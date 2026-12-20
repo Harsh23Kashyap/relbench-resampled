@@ -1,0 +1,118 @@
+{
+ "pairs": [
+  {
+   "name": "light body ink on stone",
+   "fg": "#26251e",
+   "bg": "#dfdedb",
+   "kind": "text"
+  },
+  {
+   "name": "light ink on slab band",
+   "fg": "#26251e",
+   "bg": "#d3d2ce",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on stone",
+   "fg": "#57564f",
+   "bg": "#dfdedb",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on slab band",
+   "fg": "#57564f",
+   "bg": "#d3d2ce",
+   "kind": "text"
+  },
+  {
+   "name": "light link madder on stone",
+   "fg": "#8b234c",
+   "bg": "#dfdedb",
+   "kind": "text"
+  },
+  {
+   "name": "light link madder on slab",
+   "fg": "#8b234c",
+   "bg": "#d3d2ce",
+   "kind": "text"
+  },
+  {
+   "name": "light button label on madder",
+   "fg": "#f4f3f1",
+   "bg": "#8b234c",
+   "kind": "text"
+  },
+  {
+   "name": "light cut madder on stone",
+   "fg": "#8b234c",
+   "bg": "#dfdedb",
+   "kind": "ui"
+  },
+  {
+   "name": "light unresolved link graphite on stone",
+   "fg": "#57564f",
+   "bg": "#dfdedb",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring on slab",
+   "fg": "#8b234c",
+   "bg": "#d3d2ce",
+   "kind": "ui"
+  },
+  {
+   "name": "dark body ink on charcoal",
+   "fg": "#dfdedb",
+   "bg": "#26251e",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on band",
+   "fg": "#dfdedb",
+   "bg": "#313029",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on charcoal",
+   "fg": "#a9a8a2",
+   "bg": "#26251e",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on band",
+   "fg": "#a9a8a2",
+   "bg": "#313029",
+   "kind": "text"
+  },
+  {
+   "name": "dark link on charcoal",
+   "fg": "#f49ab4",
+   "bg": "#26251e",
+   "kind": "text"
+  },
+  {
+   "name": "dark link on band",
+   "fg": "#f49ab4",
+   "bg": "#313029",
+   "kind": "text"
+  },
+  {
+   "name": "dark button label on accent",
+   "fg": "#26251e",
+   "bg": "#f49ab4",
+   "kind": "text"
+  },
+  {
+   "name": "dark cut on charcoal",
+   "fg": "#f49ab4",
+   "bg": "#26251e",
+   "kind": "ui"
+  },
+  {
+   "name": "dark unresolved link on charcoal",
+   "fg": "#a9a8a2",
+   "bg": "#26251e",
+   "kind": "ui"
+  }
+ ]
+}

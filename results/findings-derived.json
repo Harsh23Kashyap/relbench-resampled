@@ -1,0 +1,115 @@
+{
+ "label": "authored diagnostic",
+ "source": "results/extension/a1-main/endpoints.json and draw files; leaderboard.json at relbench commit 19d50137",
+ "names_in_board_order": [
+  "Kapso (Leeroo Team)",
+  "amityai-lbm-v0.2",
+  "reldfs-v4 (relational DFS + LightGBM + TabPFN v2 on 3 tasks)",
+  "reldfs-v3 (relational DFS + LightGBM + TabPFN v2 on 3 tasks)",
+  "MoREGT",
+  "Structural_Optimizer_RDL",
+  "KumoRelational",
+  "RT-J",
+  "Temp-RDL (Attention)",
+  "amityai-lbm-v0.1",
+  "RT-PluRel",
+  "Temp-RDL (Mean pooling)",
+  "GelGT",
+  "RT",
+  "InRTL",
+  "reldfs",
+  "RDB-PFN",
+  "RT-J (few-shot)",
+  "GNN + LightGBM",
+  "Rel-MOSS",
+  "RT-PluRel (few-shot)",
+  "LEDGER",
+  "GNN",
+  "Entity Mean",
+  "LightGBM",
+  "Entity Median",
+  "Majority"
+ ],
+ "published_board_means": {
+  "393": 0.8118914495750231,
+  "444": 0.8024468275392328,
+  "441": 0.8022729746836698,
+  "440": 0.795321485722325,
+  "443": 0.793878421014564,
+  "439": 0.7927522212570635,
+  "421": 0.7926012158063159,
+  "409": 0.7901578546776085,
+  "438": 0.7872552952292028,
+  "435": 0.7862161099375827,
+  "411": 0.785332103093642,
+  "437": 0.7835421764391782,
+  "420": 0.7831761264732978,
+  "398": 0.7775578830169683,
+  "405": 0.7771714336440652,
+  "406": 0.7741501502112361,
+  "424": 0.7506018009972052,
+  "408": 0.7445123498503398,
+  "392": 0.7389009820876878,
+  "401": 0.7367222955141249,
+  "410": 0.7298279588779479,
+  "403": 0.728856926361901,
+  "380": 0.7282530873424157,
+  "381": 0.6578734979693927,
+  "390": 0.6305875827337396,
+  "383": 0.5944174737754412,
+  "388": 0.5
+ },
+ "gaps_ranks_2_to_23": {
+  "resolved": 2,
+  "of": 21
+ },
+ "gaps_ranks_2_to_13": {
+  "resolved": 1,
+  "of": 11
+ },
+ "gaps_outside_ranks_2_to_13": {
+  "resolved": 6,
+  "of": 15
+ },
+ "blocks_between_resolved_gaps": [
+  1,
+  2,
+  13,
+  7,
+  1,
+  1,
+  1,
+  1
+ ],
+ "largest_block": 13,
+ "practical_tie_gaps": [
+  {
+   "upper_issue": 444,
+   "lower_issue": 441
+  }
+ ],
+ "resolved_gap_positions": [
+  1,
+  3,
+  16,
+  23,
+  24,
+  25,
+  26
+ ],
+ "gnn_driver_dnf_auroc_sd": {
+  "cluster": 0.047533032999400614,
+  "row": 0.021206523020759132,
+  "paper_seed_sd_rdl": 0.0027,
+  "cluster_over_paper_seed_sd": 17.604827036815042
+ },
+ "validation": {
+  "corruptions_rejected": 9,
+  "corruptions_total": 9,
+  "passed": true
+ },
+ "gnn_vs_lightgbm_resolved": {
+  "resolved": 8,
+  "of": 12
+ }
+}

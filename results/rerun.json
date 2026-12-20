@@ -1,0 +1,42 @@
+{
+ "label": "clean rerun",
+ "environment": "fresh venv .venv-rerun-1 built by uv sync --frozen from environment/uv.lock with UV_NO_CACHE=1 and --no-cache; PYTHONDONTWRITEBYTECODE=1 and an empty PYTHONPYCACHEPREFIX so no earlier bytecode is read; new run directory results/extension/a1-rerun-1; inputs re-read from the hash-locked cache files",
+ "commands": [
+  "cd ../../toolkit && PRT_HEAVY_GB=4 python3 -m prt heavy -- bash ./validate/clean_rerun.sh",
+  "./.venv-rerun-1/bin/python ./scripts/run_extension_a1.py a1-rerun-1"
+ ],
+ "compared_against": "results/extension/a1-main",
+ "compared": [
+  "results/extension/a1-rerun-1/endpoints.json (every field)",
+  "results/extension/a1-rerun-1/rescoring.json (every field)",
+  "results/extension/a1-rerun-1/input-check.json (every field)",
+  "run.json (all fields except seconds and run name)",
+  "49 draw files byte for byte (49 identical)"
+ ],
+ "excluded_fields": [
+  "run.json seconds",
+  "run.json run",
+  "progress.jsonl (timings)"
+ ],
+ "tolerances": {
+  "floats": 1e-12,
+  "integers, strings, booleans": "exact",
+  "draw files": "sha256 equal"
+ },
+ "rerun_exit_code": 0,
+ "rerun_seconds": 5055.9,
+ "build_log": "results/logs/rerun-1-build.log",
+ "primary_main": {
+  "resolved_adjacent_gaps": 7,
+  "of": 26,
+  "band": "tiers: hypothesis supported"
+ },
+ "primary_rerun": {
+  "resolved_adjacent_gaps": 7,
+  "of": 26,
+  "band": "tiers: hypothesis supported"
+ },
+ "matched": true,
+ "differences": [],
+ "n_differences": 0
+}

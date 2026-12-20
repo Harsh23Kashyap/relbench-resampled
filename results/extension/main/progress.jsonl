@@ -1,0 +1,13 @@
+{"event": "task_loaded", "task": "rel-amazon/user-churn", "rows": 351885, "positives": 213400, "entities": 351885, "t": 1796810797.80288}
+{"event": "task_loaded", "task": "rel-amazon/item-churn", "rows": 166842, "positives": 61647, "entities": 166842, "t": 1796810851.575923}
+{"event": "task_loaded", "task": "rel-avito/user-visits", "rows": 36129, "positives": 30731, "entities": 36129, "t": 1796810862.25154}
+{"event": "task_loaded", "task": "rel-avito/user-clicks", "rows": 47996, "positives": 740, "entities": 47996, "t": 1796810887.401674}
+{"event": "task_loaded", "task": "rel-event/user-repeat", "rows": 246, "positives": 110, "entities": 246, "t": 1796810888.613583}
+{"event": "task_loaded", "task": "rel-event/user-ignore", "rows": 1958, "positives": 255, "entities": 1958, "t": 1796810890.825461}
+{"event": "task_loaded", "task": "rel-f1/driver-dnf", "rows": 702, "positives": 495, "entities": 42, "t": 1796810893.378674}
+{"event": "task_loaded", "task": "rel-f1/driver-top3", "rows": 726, "positives": 128, "entities": 42, "t": 1796810893.8253171}
+{"event": "task_loaded", "task": "rel-hm/user-churn", "rows": 74575, "positives": 61609, "entities": 74575, "t": 1796810903.614882}
+{"event": "task_loaded", "task": "rel-stack/user-engagement", "rows": 88137, "positives": 2411, "entities": 88137, "t": 1796810967.1376362}
+{"event": "task_loaded", "task": "rel-stack/user-badge", "rows": 255360, "positives": 6735, "entities": 255360, "t": 1796811054.8834162}
+{"event": "task_loaded", "task": "rel-trial/study-outcome", "rows": 825, "positives": 483, "entities": 825, "t": 1796811055.283013}
+{"event": "rescoring_done", "entries": 27, "excluded": [], "t": 1796811055.384542}

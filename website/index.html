@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>RelBench resampled: leaderboard gaps under test-entity resampling</title>
+<meta name="description" content="The RelBench classification leaderboard re-scored from its released files, its test entities resampled, and the reference GNN retrained over 20 seeds.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RelBench resampled: which leaderboard places hold">
+<meta property="og:description" content="All 27 classification entries re-scored exactly, then resampled by test entity: 7 of 26 neighbouring gaps hold at 95%.">
+<meta property="og:image" content="%SITE_URL%share.jpg">
+%CANONICAL%
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#dfdedb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#26251e" media="(prefers-color-scheme: dark)">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="stylesheet" href="/assets/system.css">
+<link rel="stylesheet" href="/assets/motion/motion.css">
+<link rel="stylesheet" href="/assets/layout/layout.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="preload" href="/assets/moments/word-highlight/moment.css" as="style">
+<link rel="modulepreload" href="/assets/moments/moments.js" fetchpriority="low">
+<link rel="modulepreload" href="/assets/moments/lib.js" fetchpriority="low">
+<link rel="modulepreload" href="/assets/moments/word-highlight/moment.js" fetchpriority="low">
+</head>
+<body>
+
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="nav__logo" href="#main"><span class="mark" data-mark="arc" aria-hidden="true"></span>RelBench resampled</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#paper">Paper</a></div>
+      <div class="nav__item"><a class="nav__link" href="#reproduction">Replay</a></div>
+      <div class="nav__item"><a class="nav__link" href="#retrain">Seeds</a></div>
+      <div class="nav__item"><a class="nav__link" href="#board">Board</a></div>
+      <div class="nav__item"><a class="nav__link" href="#checks">Checks</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#compare">Compare two neighbours</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker">RelBench, NeurIPS 2024: graph models led LightGBM on 11 of 12 tasks</p>
+        <h1 id="hero-h">RelBench board, resampled by entity</h1>
+        <p class="hero__lead" data-enter-media>Which RelBench places survive a resample of the test entities? Of 26 neighbouring gaps on the board, 7 hold at 95%.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#compare">Compare two neighbours<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#paper">See the paper's result</a></div>
+        <dl class="hero-facts">
+          <div><dt>Gaps that hold</dt><dd>7 of 26</dd></div>
+          <div><dt>Row-level control</dt><dd>7 of 26</dd></div>
+          <div><dt>Ranks 2 to 23</dt><dd>2 of 21</dd></div>
+        </dl>
+      </div>
+      <div class="hero__media span-6 start-7 ladder-frame" data-ui>
+        <!--fig:ladder-hero-->
+        <!--fig:ladder-phone-->
+        <div class="ly-float ly-float--tl">
+          <div class="ly-float__row"><span>Ranks 2 and 3</span><span>practical tie</span></div>
+          <div class="ly-float__title">0.0002 apart, 95% interval -0.0038 to 0.0046</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="paper" style="--hm: 1" aria-labelledby="paper-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="paper-h">What RelBench measures</h2>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-5 prose">
+          <p>RelBench is a benchmark of 7 relational databases and 30 prediction tasks, each split by time. Relational deep learning turns every table into a node type, every row into a node and every primary to foreign key link into an edge, then trains a graph neural network on that graph.</p>
+          <p>The baseline, LightGBM, sees only the entity table's own columns. Over 5 training runs the paper puts relational deep learning ahead on 11 of the 12 classification tasks. The exception is rel-trial/study-outcome, where LightGBM leads 70.09 against 68.60.</p>
+          <p>The rel-f1 database beside this text has 9 tables. In its driver-dnf task the entity is a driver, and one test row asks whether that driver fails to finish a race in the next month.</p>
+        </div>
+        <figure class="span-6 start-7 panel-card schema-frame scroll-region" data-ui role="region" aria-label="The rel-f1 schema" tabindex="0">
+          <!--fig:schema-->
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reproduction" style="--hm: 1" aria-labelledby="repro-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="repro-h">The released files reproduce the board</h2>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-5 prose">
+          <p><strong>Replicated:</strong> every released prediction file, scored again with sklearn against the hosted test labels. All 324 published AUROCs (27 entries by 12 tasks) come back with a largest difference of 0.</p>
+          <p>Against the paper's own 5-run table, 5 of 6 development values sit within 3 standard deviations. The exception is the released GNN on rel-f1/driver-top3: 68.01 against the paper's 75.54 plus or minus 0.63 (AUROC times 100, as the paper's tables print it), a 7.53-point gap, 11.95 times the paper's between-run standard deviation. The ratio is descriptive, and the replay alone cannot say why; the next section retrains that model.</p>
+          <details>
+            <summary>Reproduction details</summary>
+            <p>The two reference runs are the leaderboard's GNN and LightGBM examples with default flags, one run each. The second implementation in validate/ recomputed all 324 values from the raw zips and test.parquet files without importing the analysis code.</p>
+          </details>
+          <details id="readout">
+            <summary>Driver-top3 without retraining, all 27 entries</summary>
+            <p>Re-scored as released, 20 of 27 entries score at or above the paper's RDL mean of 75.54 on driver-top3 (highest 93.79), so the hosted labels do not hold every entry below it. The two entries with a Table 6 counterpart sit 7.53 (GNN) and 8.99 (LightGBM) points below their paper means. This read-out is post hoc.</p>
+          </details>
+          <script>if (matchMedia("(min-width: 640px)").matches) document.getElementById("readout").open = true;</script>
+        </div>
+        <div class="span-6 start-7 panel-card" data-ui>
+          <div class="scroll-region" role="region" aria-label="Published against re-scored AUROC" tabindex="0">
+          <table class="repro" aria-label="Published against re-scored AUROC for the two reference runs and the whole board">
+            <thead><tr><th scope="col">Run and task</th><th scope="col">Published</th><th scope="col">Re-scored</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">GNN<span>rel-f1/driver-dnf</span></th><td>0.7260674376616405</td><td>0.7260674376616405</td></tr>
+              <tr><th scope="row">LightGBM<span>rel-trial/study-outcome</span></th><td>0.6885450340827916</td><td>0.6885450340827916</td></tr>
+              <tr><th scope="row">All entries<span>27 entries by 12 tasks</span></th><td>324 values</td><td>324 equal</td></tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="retrain" style="--hm: 2" aria-labelledby="retrain-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="retrain-h">Twenty retrains of the rel-f1 GNN</h2>
+        <p><strong>Extended and measured:</strong> the leaderboard's own GNN example, retrained under its default flags with 20 training seeds on driver-top3, and on driver-dnf as the control.</p>
+      </div>
+      <figure class="seeds-frame" data-ui>
+        <!--fig:seeds-->
+        <!--fig:seeds-mid-->
+        <!--fig:seeds-phone-->
+      </figure>
+      <div class="grid grid--top retrain-body">
+        <div class="span-5 prose">
+          <p>On driver-top3 the 20 seeds give 77.33 (95% 76.22 to 78.43, SD 2.36), against the paper's 75.54 plus or minus 0.63. Of the 20 seeds, 0 fall at or below the released leaderboard file's 68.01.</p>
+          <p>That file sits 9.32 points below the 20-seed mean, 3.95 training-seed SDs. These runs exceed the paper's mean, while the released file lies below every observed seed. They use current code on CPU with the hosted labels; they do not recreate the paper's original code, data snapshot or hardware. How the released file was produced is untested here.</p>
+        </div>
+        <div class="span-6 start-7 prose retrain-notes">
+          <p>On the control, driver-dnf, the same 20 seeds give 72.57 (95% 71.97 to 73.17), consistent with the paper's 72.62 plus or minus 0.27. The released file's 72.61 sits inside the seed spread, with 12 of 20 seeds at or below it.</p>
+          <details>
+            <summary>Seed 42 and the two spreads</summary>
+            <p>A CPU rerun of the leaderboard file's own seed, 42, under the default flags gives 80.60 on driver-top3, 12.59 points above the released file, and 72.83 on driver-dnf, 0.22 points from it; neither rerun reproduces its released file exactly.</p>
+            <p>On one scale (AUROC times 100), the training-seed SD is 2.36 on driver-top3 and 1.29 on driver-dnf, 3.7 and 4.8 times the paper's 5-run SDs. The released file's test-entity SD is 7.90 and 4.75, 3.3 and 3.7 times the training-seed SD. These ratios are descriptive.</p>
+          </details>
+          <details>
+            <summary>Checks on the retrain</summary>
+            <p>The retrain's protocol was hash-sealed locally before any seed ran. A second implementation recomputed its summary from the prediction files: 724 of 724 checks passed and 15 of 15 planted corruptions were rejected. A clean rerun of seeds 0, 1 and 42 on both tasks in a fresh environment matched with 0 differences, and all 6 prediction files were byte-identical.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="statement" data-moment="word-highlight" aria-labelledby="statement-h">
+    <div class="wrap">
+      <h2 class="t-label" id="statement-h">Board ranks 2 to 23</h2>
+      <p class="mo-wh__text" role="group">Between ranks 2 and 23, 2 of 21 neighbouring gaps hold once the test entities are resampled. The test window leaves that stretch <strong>partially resolved</strong>, with one practical tie.</p>
+    </div>
+  </section>
+
+  <section class="section" id="board" style="--hm: 1" aria-labelledby="board-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="board-h">Where the 7 cuts fall</h2>
+        <p><strong>Extended and measured:</strong> a paired bootstrap that redraws test entities as clusters, 10,000 times, shared by every entry. The 7 cuts split the 27 entries into consecutive runs of 1, 2, 13 and 7, then 4 single baselines; a run is descriptive and is not a tie.</p>
+      </div>
+      <div class="scroll-region board-frame" data-ui role="region" aria-label="The full board with rank intervals" tabindex="0">
+        <!--fig:board-->
+      </div>
+      <details class="board-notes">
+        <summary>Extension method</summary>
+        <p>One draw picks test entities with replacement, the same draw for every entry and for every task on the same database. Each entry's board mean is the plain mean of its 12 task AUROCs, as on the leaderboard. A gap holds when its 95% percentile interval excludes zero. The protocol was hash-sealed locally before any resample existed. Read with the rank intervals, the 26 gaps are 7 separated, 1 practical tie within this study's own tolerance of plus or minus 0.005, and 18 indeterminate. Simultaneous 95% intervals over all 351 entry pairs (max-|t|, critical value 3.67) separate 240 pairs and keep 5 of the 26 adjacent gaps apart; these two readings are post hoc. Only neighbours are tested per gap, so two entries far apart inside one run can still differ.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="compare" style="--hm: 2" aria-labelledby="compare-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="compare-h">Compare two neighbours</h2>
+      </div>
+      <div class="grid grid--top app">
+        <div class="span-5 app__side">
+          <p class="app-intro">In the application, pick two neighbours on the board, read their gap against zero, the tie band and the simultaneous interval, check each task, and save the record for the bundled checker.</p>
+          <p id="status" class="t-small muted" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+          <div id="error" class="app-error" hidden>
+            <p>The saved results could not be loaded. Check the connection, then press Retry.</p>
+            <button id="retry" class="btn btn--secondary" type="button">Retry</button>
+          </div>
+          <div id="app" class="app__controls" hidden>
+          <label class="field-label" for="gap-pick">Neighbours</label>
+          <select id="gap-pick" class="app-select"></select>
+          <p class="app-verdict" id="verdict"></p>
+          <dl class="pair-list app-facts" id="facts"></dl>
+          <div class="app-actions">
+            <button class="btn btn--primary" id="export" type="button" disabled>Download the gap record</button>
+            <button class="btn btn--secondary" id="walk" type="button">Walk the 26 gaps</button>
+          </div>
+          <p class="t-small muted" id="export-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="span-6 start-7 panel-card app__window" data-ui>
+          <figure class="gap-axis" id="gap-axis"></figure>
+          <details class="tasks-wrap" id="tasks-wrap" open>
+          <summary>Task by task</summary>
+          <div class="app-sort" role="group" aria-label="Order the tasks">
+            <button type="button" class="chip" data-sort="db" aria-pressed="true">Database order</button>
+            <button type="button" class="chip" data-sort="size" aria-pressed="false">Largest difference</button>
+          </div>
+          <div class="scroll-region" role="region" aria-label="Task by task AUROC for the two entries" tabindex="0">
+            <table class="tasks" id="tasks"></table>
+          </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2" id="checks" aria-labelledby="checks-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="checks-h">Validation of the 7 of 26 count</h2>
+        </div>
+        <div class="grid grid--top">
+          <ul class="span-5 vlist">
+            <li><span class="vlist__name">Second implementation</span><p>Written apart from the analysis code, it rejected 9 of 9 planted corruptions and matched every endpoint within 1e-12.</p></li>
+            <li><span class="vlist__name">Clean rerun</span><p>A fresh environment built from the lock file matched the first run with 0 differences, all 49 draw files byte for byte.</p></li>
+            <li class="vlist__extra"><span class="vlist__name">Other counts</span><p>Holm adjusted over the 26 gaps, 5 hold. The GNN and LightGBM were used before the seal; leaving out every gap that touches them, 4 of 22 hold. Per task the row-level control gives 100 of 312 against 95 clustered.</p></li>
+          </ul>
+          <figure class="span-6 start-7 panel-card checks-counts" data-ui>
+            <!--fig:checks-->
+            <!--fig:checks-narrow-->
+          </figure>
+        </div>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-5 prose">
+          <h3>The paper's own comparison</h3>
+          <p>With the single released runs, the GNN beats LightGBM on 8 of 12 tasks at 95%. On rel-f1/driver-dnf the gap is 0.0006 and on rel-trial/study-outcome it is -0.0192, both intervals across zero. These runs cannot separate the two methods there; that is not a reversal of the paper's 5-run result.</p>
+          <details>
+            <summary>Clustered against row-level spread</summary>
+            <p>On rel-f1/driver-dnf, 702 test rows come from 42 drivers. The GNN's AUROC has a clustered resampling standard deviation of 0.048 against 0.021 row-level, about 18 times the paper's 5-run training standard deviation of 0.0027. The two spreads have different sources, so this ratio is descriptive and describes this task only.</p>
+            <p>On most tasks the two bootstraps resample the same thing: 10 of the 12 classification tasks have one test row per entity, so an entity cluster is a row there; only rel-f1/driver-dnf (702 rows, 42 drivers) and rel-f1/driver-top3 (726 rows, 42 drivers) repeat entities. On those two tasks the clustered standard deviation is a median 1.95 and 2.73 times the row-level one across entries; on the other 10 tasks the median ratio lies between 0.99 and 1.02.</p>
+          </details>
+          <details>
+            <summary>Methods and limits</summary>
+            <p>The intervals cover one source of uncertainty, which entities fall in the fixed test window. They do not cover training seeds, since each released entry is a single run; the retraining section measures that spread for one model on two tasks. The primary count is not adjusted for 26 comparisons; the Holm count is. The board mean weights the 12 tasks equally, as the leaderboard does. Classification board and test split only.</p>
+          </details>
+          <details>
+            <summary>How the application and evidence work</summary>
+            <p>Each pair comes from results/extension/a1-main/endpoints.json through data.json, which the build writes only after the validation record and the clean rerun pass, and which build/check_projection.py compares back field by field. The task rows show point differences of the published AUROCs, with no interval: the sealed analysis tests board-mean gaps between neighbours, and task gaps only between neighbours on each task's own board. The saved record carries the data hash and the claim ids; tools/check_export.py re-reads every value from the results files.</p>
+            <p>Every figure in this text comes from claims.json, each with its JSON pointer into the results files. The board and the application read data.json, written from the validated results. Labels: released-output replay for the re-scoring; actual local execution, a second implementation and a clean rerun for the resampling and for the retrain; post hoc for the gap classes, the simultaneous intervals and the driver-top3 read-out.</p>
+          </details>
+          <details>
+            <summary>Sources and licences</summary>
+            <p>Paper: Robinson and others, RelBench, NeurIPS 2024 Datasets and Benchmarks, <a class="link" href="https://arxiv.org/abs/2407.20060">arXiv 2407.20060</a>. Code, leaderboard, evaluator and the GNN example we retrained: <a class="link" href="https://github.com/stanford-star/relbench">stanford-star/relbench</a>, Apache-2.0. Prediction files: the leaderboard's linked submissions. Test labels: the hosted RelBench release on Hugging Face. Entry names are shown as the leaderboard lists them; the files hold predictions only, so no text needed redacting. Type: Instrument Sans, SIL Open Font License. Page system: tasteskill, MIT. Icons: Lucide, ISC.</p>
+          </details>
+        </div>
+        <figure class="span-6 start-7 panel-card scroll-region" data-ui role="region" aria-label="GNN minus LightGBM by task" tabindex="0">
+          <!--fig:gnn-lgbm-->
+          <!--fig:gnn-lgbm-phone-->
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--statement" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Compare two neighbours</h2>
+        <p>Pick any of the 26 gaps, read its interval and save the record.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="#compare">Compare two neighbours<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <a class="nav__logo" href="#main"><span class="mark" data-mark="arc" aria-hidden="true"></span>RelBench resampled</a>
+          <p class="footer__lede">A re-scoring and resampling study of one public leaderboard.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Study</h3><ul><li><a href="#paper">Paper</a></li><li><a href="#reproduction">Reproduction</a></li><li><a href="#retrain">Retraining</a></li><li><a href="#board">Board</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Application</h3><ul><li><a href="#compare">Compare</a></li><li><a href="#checks">Checks</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Sources</h3><ul><li><a href="https://arxiv.org/abs/2407.20060">Paper</a></li><li><a href="https://github.com/stanford-star/relbench">Code</a></li><li><a href="source/index.html">Source and saved evidence</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <p>Built by Harsh Kashyap.</p>
+        <p>An independent study of RelBench: A Benchmark for Deep Learning on Relational Databases; not affiliated with or endorsed by its authors.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="#compare">Compare two neighbours</a>
+</nav>
+<script type="module" src="/src/main.ts"></script>
+<script type="module" src="/assets/system.js"></script>
+<script type="module" src="/assets/motion/motion.js"></script>
+<script type="module" src="/assets/layout/layout.js"></script>
+</body>
+</html>

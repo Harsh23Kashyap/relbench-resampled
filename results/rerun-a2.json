@@ -1,0 +1,149 @@
+{
+ "label": "clean rerun (AMENDMENT-2)",
+ "environment": "fresh venv .venv-a2-rerun-1 outside environment/, built by uv sync --frozen --no-cache from environment/gnn/uv.lock with UV_NO_CACHE=1 and PYTHONDONTWRITEBYTECODE=1 (results/logs/a2-rerun-1-build.log); a new empty --cache_dir for the example's materialised graph and text embeddings, deleted after; new run directory results/extension/a2-rerun-1; the hash-locked downloads in cache/hf read as inputs",
+ "commands": [
+  "cd ../../toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- bash ./validate/a2_build_rerun_env.sh",
+  "cd ../../toolkit && PRT_HEAVY_GB=6 python3 -m prt heavy -- bash ./validate/a2_rerun_chain.sh",
+  "./.venv-a2-rerun-1/bin/python examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 0 --cache_dir ./.a2-rerun-1-gnncache --pred_dir ./results/extension/a2-rerun-1/preds/driver-top3/seed0",
+  "./.venv-a2-rerun-1/bin/python examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 0 --cache_dir ./.a2-rerun-1-gnncache --pred_dir ./results/extension/a2-rerun-1/preds/driver-dnf/seed0",
+  "./.venv-a2-rerun-1/bin/python examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 1 --cache_dir ./.a2-rerun-1-gnncache --pred_dir ./results/extension/a2-rerun-1/preds/driver-top3/seed1",
+  "./.venv-a2-rerun-1/bin/python examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 1 --cache_dir ./.a2-rerun-1-gnncache --pred_dir ./results/extension/a2-rerun-1/preds/driver-dnf/seed1",
+  "./.venv-a2-rerun-1/bin/python examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 42 --cache_dir ./.a2-rerun-1-gnncache --pred_dir ./results/extension/a2-rerun-1/preds/driver-top3/seed42",
+  "./.venv-a2-rerun-1/bin/python examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 42 --cache_dir ./.a2-rerun-1-gnncache --pred_dir ./results/extension/a2-rerun-1/preds/driver-dnf/seed42"
+ ],
+ "compared_against": "results/extension/a2-main",
+ "compared": [
+  "test AUROC per (task, seed) on the local test labels",
+  "key bijection of each rerun CSV with the test table"
+ ],
+ "reported_not_compared": [
+  "CSV byte equality",
+  "largest absolute prediction difference",
+  "seconds"
+ ],
+ "excluded_fields": [
+  "timings",
+  "absolute paths in receipts"
+ ],
+ "tolerances": {
+  "test AUROC per seed": 0.0001,
+  "a2-main done record against its own CSV": 1e-12
+ },
+ "seeds": [
+  0,
+  1,
+  42
+ ],
+ "tasks": [
+  "driver-dnf",
+  "driver-top3"
+ ],
+ "gnn_cache_deleted": true,
+ "rows": [
+  {
+   "task": "driver-top3",
+   "seed": 0,
+   "rerun_exit_code": 0,
+   "rerun_test_auroc": 0.7529329535953178,
+   "main_test_auroc_recomputed": 0.7529329535953178,
+   "main_test_auroc_done_record": 0.7529329535953178,
+   "abs_difference": 0.0,
+   "rerun_key_bijection": true,
+   "main_key_bijection": true,
+   "csv_byte_identical": true,
+   "max_abs_prediction_difference": 0.0,
+   "rows_compared": 726,
+   "rerun_seconds": 74.0,
+   "main_seconds": 60.1,
+   "matched": true
+  },
+  {
+   "task": "driver-dnf",
+   "seed": 0,
+   "rerun_exit_code": 0,
+   "rerun_test_auroc": 0.7199677938808373,
+   "main_test_auroc_recomputed": 0.7199677938808373,
+   "main_test_auroc_done_record": 0.7199677938808373,
+   "abs_difference": 0.0,
+   "rerun_key_bijection": true,
+   "main_key_bijection": true,
+   "csv_byte_identical": true,
+   "max_abs_prediction_difference": 0.0,
+   "rows_compared": 702,
+   "rerun_seconds": 240.9,
+   "main_seconds": 269.1,
+   "matched": true
+  },
+  {
+   "task": "driver-top3",
+   "seed": 1,
+   "rerun_exit_code": 0,
+   "rerun_test_auroc": 0.7983316785117056,
+   "main_test_auroc_recomputed": 0.7983316785117056,
+   "main_test_auroc_done_record": 0.7983316785117056,
+   "abs_difference": 0.0,
+   "rerun_key_bijection": true,
+   "main_key_bijection": true,
+   "csv_byte_identical": true,
+   "max_abs_prediction_difference": 0.0,
+   "rows_compared": 726,
+   "rerun_seconds": 61.8,
+   "main_seconds": 61.6,
+   "matched": true
+  },
+  {
+   "task": "driver-dnf",
+   "seed": 1,
+   "rerun_exit_code": 0,
+   "rerun_test_auroc": 0.719645732689211,
+   "main_test_auroc_recomputed": 0.719645732689211,
+   "main_test_auroc_done_record": 0.719645732689211,
+   "abs_difference": 0.0,
+   "rerun_key_bijection": true,
+   "main_key_bijection": true,
+   "csv_byte_identical": true,
+   "max_abs_prediction_difference": 0.0,
+   "rows_compared": 702,
+   "rerun_seconds": 242.2,
+   "main_seconds": 271.5,
+   "matched": true
+  },
+  {
+   "task": "driver-top3",
+   "seed": 42,
+   "rerun_exit_code": 0,
+   "rerun_test_auroc": 0.8060396634615383,
+   "main_test_auroc_recomputed": 0.8060396634615383,
+   "main_test_auroc_done_record": 0.8060396634615383,
+   "abs_difference": 0.0,
+   "rerun_key_bijection": true,
+   "main_key_bijection": true,
+   "csv_byte_identical": true,
+   "max_abs_prediction_difference": 0.0,
+   "rows_compared": 726,
+   "rerun_seconds": 64.4,
+   "main_seconds": 56.7,
+   "matched": true
+  },
+  {
+   "task": "driver-dnf",
+   "seed": 42,
+   "rerun_exit_code": 0,
+   "rerun_test_auroc": 0.7283121065729761,
+   "main_test_auroc_recomputed": 0.7283121065729761,
+   "main_test_auroc_done_record": 0.7283121065729761,
+   "abs_difference": 0.0,
+   "rerun_key_bijection": true,
+   "main_key_bijection": true,
+   "csv_byte_identical": true,
+   "max_abs_prediction_difference": 0.0,
+   "rows_compared": 702,
+   "rerun_seconds": 242.9,
+   "main_seconds": 238.8,
+   "matched": true
+  }
+ ],
+ "matched": true,
+ "differences": [],
+ "n_differences": 0
+}

@@ -1,0 +1,4 @@
+./.venv-a2-rerun-1/lib/python3.12/site-packages/torch_frame/data/stats.py:177: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  ser = pd.to_datetime(ser, format=time_format)
+./.venv-a2-rerun-1/lib/python3.12/site-packages/torch_frame/data/mapper.py:291: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  ser = pd.to_datetime(ser, format=self.format, errors='coerce')

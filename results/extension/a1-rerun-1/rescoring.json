@@ -1,0 +1,2274 @@
+{
+ "checks": [
+  {
+   "issue": 380,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.6051869901121383,
+   "ours": 0.6051869901121383,
+   "published": 0.6051869901121383
+  },
+  {
+   "issue": 381,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.6065608446287766,
+   "ours": 0.6065608446287766,
+   "published": 0.6065608446287766
+  },
+  {
+   "issue": 383,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.6051869901121383,
+   "ours": 0.6051869901121383,
+   "published": 0.6051869901121383
+  },
+  {
+   "issue": 388,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 390,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.5249564459408598,
+   "ours": 0.5249564459408598,
+   "published": 0.5249564459408598
+  },
+  {
+   "issue": 392,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.6833629945948422,
+   "ours": 0.6833629945948423,
+   "published": 0.6833629945948422
+  },
+  {
+   "issue": 393,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.7155089625654834,
+   "ours": 0.7155089625654835,
+   "published": 0.7155089625654834
+  },
+  {
+   "issue": 398,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.712984600239051,
+   "ours": 0.712984600239051,
+   "published": 0.712984600239051
+  },
+  {
+   "issue": 401,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.6227390057672905,
+   "ours": 0.6227390057672905,
+   "published": 0.6227390057672905
+  },
+  {
+   "issue": 403,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.6662035239826996,
+   "ours": 0.6662035239826996,
+   "published": 0.6662035239826996
+  },
+  {
+   "issue": 405,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.7007714065980911,
+   "ours": 0.7007714065980911,
+   "published": 0.7007714065980911
+  },
+  {
+   "issue": 406,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.7074812733347976,
+   "ours": 0.7074812733347976,
+   "published": 0.7074812733347976
+  },
+  {
+   "issue": 408,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.6719680053588337,
+   "ours": 0.6719680053588337,
+   "published": 0.6719680053588337
+  },
+  {
+   "issue": 409,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.7146409806765872,
+   "ours": 0.7146409806765873,
+   "published": 0.7146409806765872
+  },
+  {
+   "issue": 410,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.6624066732280528,
+   "ours": 0.6624066732280527,
+   "published": 0.6624066732280528
+  },
+  {
+   "issue": 411,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.7133513096384191,
+   "ours": 0.7133513096384192,
+   "published": 0.7133513096384191
+  },
+  {
+   "issue": 420,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.695136979350008,
+   "ours": 0.695136979350008,
+   "published": 0.695136979350008
+  },
+  {
+   "issue": 421,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.6949578634256045,
+   "ours": 0.6949578634256045,
+   "published": 0.6949578634256045
+  },
+  {
+   "issue": 424,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.6596218911342073,
+   "ours": 0.6596218911342074,
+   "published": 0.6596218911342073
+  },
+  {
+   "issue": 435,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.7042685144087855,
+   "ours": 0.7042685144087855,
+   "published": 0.7042685144087855
+  },
+  {
+   "issue": 437,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.7031209575815732,
+   "ours": 0.7031209575815732,
+   "published": 0.7031209575815732
+  },
+  {
+   "issue": 438,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.7039843944033674,
+   "ours": 0.7039843944033674,
+   "published": 0.7039843944033674
+  },
+  {
+   "issue": 439,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.708121181097537,
+   "ours": 0.708121181097537,
+   "published": 0.708121181097537
+  },
+  {
+   "issue": 440,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.7074812733347976,
+   "ours": 0.7074812733347976,
+   "published": 0.7074812733347976
+  },
+  {
+   "issue": 441,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.7090302542586719,
+   "ours": 0.7090302542586719,
+   "published": 0.7090302542586719
+  },
+  {
+   "issue": 443,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.7075195044283434,
+   "ours": 0.7075195044283434,
+   "published": 0.7075195044283434
+  },
+  {
+   "issue": 444,
+   "task": "rel-amazon/user-churn",
+   "evaluator": 0.7114066514026351,
+   "ours": 0.711406651402635,
+   "published": 0.7114066514026351
+  },
+  {
+   "issue": 380,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8076981211175235,
+   "ours": 0.8076981211175234,
+   "published": 0.8076981211175235
+  },
+  {
+   "issue": 381,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.7437090174224794,
+   "ours": 0.7437090174224794,
+   "published": 0.7437090174224794
+  },
+  {
+   "issue": 383,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.6853167569560588,
+   "ours": 0.6853167569560588,
+   "published": 0.6853167569560588
+  },
+  {
+   "issue": 388,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 390,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.6259194797502536,
+   "ours": 0.6259194797502536,
+   "published": 0.6259194797502536
+  },
+  {
+   "issue": 392,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8076981211175235,
+   "ours": 0.8076981211175234,
+   "published": 0.8076981211175235
+  },
+  {
+   "issue": 393,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8312954987414322,
+   "ours": 0.8312954987414322,
+   "published": 0.8312954987414322
+  },
+  {
+   "issue": 398,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.829553756282021,
+   "ours": 0.8295537562820211,
+   "published": 0.829553756282021
+  },
+  {
+   "issue": 401,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.7557044407562314,
+   "ours": 0.7557044407562313,
+   "published": 0.7557044407562314
+  },
+  {
+   "issue": 403,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.797125592135749,
+   "ours": 0.7971255921357489,
+   "published": 0.797125592135749
+  },
+  {
+   "issue": 405,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8212886339533183,
+   "ours": 0.8212886339533183,
+   "published": 0.8212886339533183
+  },
+  {
+   "issue": 406,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8167719685735145,
+   "ours": 0.8167719685735146,
+   "published": 0.8167719685735145
+  },
+  {
+   "issue": 408,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.7861460077425211,
+   "ours": 0.7861460077425211,
+   "published": 0.7861460077425211
+  },
+  {
+   "issue": 409,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8316208021739189,
+   "ours": 0.8316208021739188,
+   "published": 0.8316208021739189
+  },
+  {
+   "issue": 410,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.744049296592277,
+   "ours": 0.7440492965922769,
+   "published": 0.744049296592277
+  },
+  {
+   "issue": 411,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8319317988019121,
+   "ours": 0.8319317988019121,
+   "published": 0.8319317988019121
+  },
+  {
+   "issue": 420,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8188439815768593,
+   "ours": 0.8188439815768592,
+   "published": 0.8188439815768593
+  },
+  {
+   "issue": 421,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8254021045491523,
+   "ours": 0.8254021045491523,
+   "published": 0.8254021045491523
+  },
+  {
+   "issue": 424,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8015189340913611,
+   "ours": 0.801518934091361,
+   "published": 0.8015189340913611
+  },
+  {
+   "issue": 435,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8242166811161475,
+   "ours": 0.8242166811161475,
+   "published": 0.8242166811161475
+  },
+  {
+   "issue": 437,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8251898178405034,
+   "ours": 0.8251898178405035,
+   "published": 0.8251898178405034
+  },
+  {
+   "issue": 438,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8269753018446193,
+   "ours": 0.8269753018446193,
+   "published": 0.8269753018446193
+  },
+  {
+   "issue": 439,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8280362393937631,
+   "ours": 0.8280362393937631,
+   "published": 0.8280362393937631
+  },
+  {
+   "issue": 440,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8260476967310387,
+   "ours": 0.8260476967310387,
+   "published": 0.8260476967310387
+  },
+  {
+   "issue": 441,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8290112698857387,
+   "ours": 0.8290112698857387,
+   "published": 0.8290112698857387
+  },
+  {
+   "issue": 443,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8153170626713095,
+   "ours": 0.8153170626713095,
+   "published": 0.8153170626713095
+  },
+  {
+   "issue": 444,
+   "task": "rel-amazon/item-churn",
+   "evaluator": 0.8321442223657652,
+   "ours": 0.8321442223657652,
+   "published": 0.8321442223657652
+  },
+  {
+   "issue": 380,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.602871576733647,
+   "ours": 0.602871576733647,
+   "published": 0.602871576733647
+  },
+  {
+   "issue": 381,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6056747347686577,
+   "ours": 0.6056747347686577,
+   "published": 0.6056747347686577
+  },
+  {
+   "issue": 383,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.602871576733647,
+   "ours": 0.602871576733647,
+   "published": 0.602871576733647
+  },
+  {
+   "issue": 388,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 390,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.531499176862116,
+   "ours": 0.5314991768621159,
+   "published": 0.531499176862116
+  },
+  {
+   "issue": 392,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6616421700554269,
+   "ours": 0.6616421700554269,
+   "published": 0.6616421700554269
+  },
+  {
+   "issue": 393,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6777924268662243,
+   "ours": 0.6777924268662242,
+   "published": 0.6777924268662243
+  },
+  {
+   "issue": 398,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6621276150604158,
+   "ours": 0.6621276150604158,
+   "published": 0.6621276150604158
+  },
+  {
+   "issue": 401,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6261601571074699,
+   "ours": 0.6261601571074699,
+   "published": 0.6261601571074699
+  },
+  {
+   "issue": 403,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6491323393547679,
+   "ours": 0.649132339354768,
+   "published": 0.6491323393547679
+  },
+  {
+   "issue": 405,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6637453049215057,
+   "ours": 0.6637453049215057,
+   "published": 0.6637453049215057
+  },
+  {
+   "issue": 406,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6696129451310093,
+   "ours": 0.6696129451310092,
+   "published": 0.6696129451310093
+  },
+  {
+   "issue": 408,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6408984798940582,
+   "ours": 0.6408984798940582,
+   "published": 0.6408984798940582
+  },
+  {
+   "issue": 409,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6689467102389354,
+   "ours": 0.6689467102389354,
+   "published": 0.6689467102389354
+  },
+  {
+   "issue": 410,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6143835953111347,
+   "ours": 0.6143835953111348,
+   "published": 0.6143835953111347
+  },
+  {
+   "issue": 411,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6675031430331364,
+   "ours": 0.6675031430331364,
+   "published": 0.6675031430331364
+  },
+  {
+   "issue": 420,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6712490060489635,
+   "ours": 0.6712490060489636,
+   "published": 0.6712490060489635
+  },
+  {
+   "issue": 421,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6703517298735713,
+   "ours": 0.6703517298735713,
+   "published": 0.6703517298735713
+  },
+  {
+   "issue": 424,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.662798802150427,
+   "ours": 0.662798802150427,
+   "published": 0.662798802150427
+  },
+  {
+   "issue": 435,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6735545872489807,
+   "ours": 0.6735545872489807,
+   "published": 0.6735545872489807
+  },
+  {
+   "issue": 437,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6697182283166159,
+   "ours": 0.669718228316616,
+   "published": 0.6697182283166159
+  },
+  {
+   "issue": 438,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6676463589095779,
+   "ours": 0.667646358909578,
+   "published": 0.6676463589095779
+  },
+  {
+   "issue": 439,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6696093312020215,
+   "ours": 0.6696093312020215,
+   "published": 0.6696093312020215
+  },
+  {
+   "issue": 440,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6696129451310093,
+   "ours": 0.6696129451310092,
+   "published": 0.6696129451310093
+  },
+  {
+   "issue": 441,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6810397063312262,
+   "ours": 0.6810397063312262,
+   "published": 0.6810397063312262
+  },
+  {
+   "issue": 443,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.659236984270481,
+   "ours": 0.659236984270481,
+   "published": 0.659236984270481
+  },
+  {
+   "issue": 444,
+   "task": "rel-avito/user-visits",
+   "evaluator": 0.6773248495601839,
+   "ours": 0.6773248495601839,
+   "published": 0.6773248495601839
+  },
+  {
+   "issue": 380,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6656486492205766,
+   "ours": 0.6656486492205766,
+   "published": 0.6656486492205766
+  },
+  {
+   "issue": 381,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.5557263427724323,
+   "ours": 0.5557263427724322,
+   "published": 0.5557263427724323
+  },
+  {
+   "issue": 383,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.5253106283657961,
+   "ours": 0.525310628365796,
+   "published": 0.5253106283657961
+  },
+  {
+   "issue": 388,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 390,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.5475904818607333,
+   "ours": 0.5475904818607332,
+   "published": 0.5475904818607333
+  },
+  {
+   "issue": 392,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6544548325623745,
+   "ours": 0.6544548325623745,
+   "published": 0.6544548325623745
+  },
+  {
+   "issue": 393,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.7021014920456261,
+   "ours": 0.7021014920456261,
+   "published": 0.7021014920456261
+  },
+  {
+   "issue": 398,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6859330604093175,
+   "ours": 0.6859330604093173,
+   "published": 0.6859330604093175
+  },
+  {
+   "issue": 401,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.655804553919079,
+   "ours": 0.6558045539190791,
+   "published": 0.655804553919079
+  },
+  {
+   "issue": 403,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.656154888382542,
+   "ours": 0.656154888382542,
+   "published": 0.656154888382542
+  },
+  {
+   "issue": 405,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6746603033963369,
+   "ours": 0.6746603033963369,
+   "published": 0.6746603033963369
+  },
+  {
+   "issue": 406,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6506074303734918,
+   "ours": 0.6506074303734918,
+   "published": 0.6506074303734918
+  },
+  {
+   "issue": 408,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.5138577855407465,
+   "ours": 0.5138577855407465,
+   "published": 0.5138577855407465
+  },
+  {
+   "issue": 409,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6681046651018719,
+   "ours": 0.6681046651018718,
+   "published": 0.6681046651018719
+  },
+  {
+   "issue": 410,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.4620224973576929,
+   "ours": 0.4620224973576929,
+   "published": 0.4620224973576929
+  },
+  {
+   "issue": 411,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6589370890697707,
+   "ours": 0.6589370890697707,
+   "published": 0.6589370890697707
+  },
+  {
+   "issue": 420,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6835070850433977,
+   "ours": 0.6835070850433979,
+   "published": 0.6835070850433977
+  },
+  {
+   "issue": 421,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6805397655781733,
+   "ours": 0.6805397655781734,
+   "published": 0.6805397655781733
+  },
+  {
+   "issue": 424,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6446815276424216,
+   "ours": 0.6446815276424215,
+   "published": 0.6446815276424216
+  },
+  {
+   "issue": 435,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6599590957132857,
+   "ours": 0.6599590957132857,
+   "published": 0.6599590957132857
+  },
+  {
+   "issue": 437,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6714838870739709,
+   "ours": 0.6714838870739709,
+   "published": 0.6714838870739709
+  },
+  {
+   "issue": 438,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.66929171585247,
+   "ours": 0.66929171585247,
+   "published": 0.66929171585247
+  },
+  {
+   "issue": 439,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.678805436975828,
+   "ours": 0.6788054369758281,
+   "published": 0.678805436975828
+  },
+  {
+   "issue": 440,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6506074303734918,
+   "ours": 0.6506074303734918,
+   "published": 0.6506074303734918
+  },
+  {
+   "issue": 441,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6949245827213704,
+   "ours": 0.6949245827213705,
+   "published": 0.6949245827213704
+  },
+  {
+   "issue": 443,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6615789815335904,
+   "ours": 0.6615789815335905,
+   "published": 0.6615789815335904
+  },
+  {
+   "issue": 444,
+   "task": "rel-avito/user-clicks",
+   "evaluator": 0.6904556664333201,
+   "ours": 0.69045566643332,
+   "published": 0.6904556664333201
+  },
+  {
+   "issue": 380,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.6856617647058822,
+   "ours": 0.6856617647058824,
+   "published": 0.6856617647058822
+  },
+  {
+   "issue": 381,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.7203877005347594,
+   "ours": 0.7203877005347593,
+   "published": 0.7203877005347594
+  },
+  {
+   "issue": 383,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.6856617647058822,
+   "ours": 0.6856617647058824,
+   "published": 0.6856617647058822
+  },
+  {
+   "issue": 388,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 390,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.6892379679144386,
+   "ours": 0.6892379679144385,
+   "published": 0.6892379679144386
+  },
+  {
+   "issue": 392,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.7661096256684492,
+   "ours": 0.7661096256684492,
+   "published": 0.7661096256684492
+  },
+  {
+   "issue": 393,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.8115641711229946,
+   "ours": 0.8115641711229946,
+   "published": 0.8115641711229946
+  },
+  {
+   "issue": 398,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.7897058823529411,
+   "ours": 0.7897058823529411,
+   "published": 0.7897058823529411
+  },
+  {
+   "issue": 401,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.7080882352941177,
+   "ours": 0.7080882352941177,
+   "published": 0.7080882352941177
+  },
+  {
+   "issue": 403,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.7616644385026737,
+   "ours": 0.7616644385026738,
+   "published": 0.7616644385026737
+  },
+  {
+   "issue": 405,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.7898395721925133,
+   "ours": 0.7898395721925133,
+   "published": 0.7898395721925133
+  },
+  {
+   "issue": 406,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.8048128342245989,
+   "ours": 0.8048128342245989,
+   "published": 0.8048128342245989
+  },
+  {
+   "issue": 408,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.7912433155080214,
+   "ours": 0.7912433155080214,
+   "published": 0.7912433155080214
+  },
+  {
+   "issue": 409,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.7983957219251338,
+   "ours": 0.7983957219251336,
+   "published": 0.7983957219251338
+  },
+  {
+   "issue": 410,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.7765374331550802,
+   "ours": 0.7765374331550802,
+   "published": 0.7765374331550802
+  },
+  {
+   "issue": 411,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.8028743315508022,
+   "ours": 0.8028743315508021,
+   "published": 0.8028743315508022
+  },
+  {
+   "issue": 420,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.8413101604278075,
+   "ours": 0.8413101604278075,
+   "published": 0.8413101604278075
+  },
+  {
+   "issue": 421,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.8157085561497326,
+   "ours": 0.8157085561497326,
+   "published": 0.8157085561497326
+  },
+  {
+   "issue": 424,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.7620989304812834,
+   "ours": 0.7620989304812834,
+   "published": 0.7620989304812834
+  },
+  {
+   "issue": 435,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.8297459893048129,
+   "ours": 0.8297459893048128,
+   "published": 0.8297459893048129
+  },
+  {
+   "issue": 437,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.8158422459893048,
+   "ours": 0.8158422459893048,
+   "published": 0.8158422459893048
+  },
+  {
+   "issue": 438,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.814639037433155,
+   "ours": 0.8146390374331551,
+   "published": 0.814639037433155
+  },
+  {
+   "issue": 439,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.8320187165775401,
+   "ours": 0.8320187165775401,
+   "published": 0.8320187165775401
+  },
+  {
+   "issue": 440,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.8048128342245989,
+   "ours": 0.8048128342245989,
+   "published": 0.8048128342245989
+  },
+  {
+   "issue": 441,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.8048128342245989,
+   "ours": 0.8048128342245989,
+   "published": 0.8048128342245989
+  },
+  {
+   "issue": 443,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.8296122994652407,
+   "ours": 0.8296122994652406,
+   "published": 0.8296122994652407
+  },
+  {
+   "issue": 444,
+   "task": "rel-event/user-repeat",
+   "evaluator": 0.8357954545454546,
+   "ours": 0.8357954545454546,
+   "published": 0.8357954545454546
+  },
+  {
+   "issue": 380,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8037718904355634,
+   "ours": 0.8037718904355635,
+   "published": 0.8037718904355634
+  },
+  {
+   "issue": 381,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8655245069254948,
+   "ours": 0.8655245069254948,
+   "published": 0.8655245069254948
+  },
+  {
+   "issue": 383,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.7266772592771694,
+   "ours": 0.7266772592771694,
+   "published": 0.7266772592771694
+  },
+  {
+   "issue": 388,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 390,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.7731937872036659,
+   "ours": 0.7731937872036659,
+   "published": 0.7731937872036659
+  },
+  {
+   "issue": 392,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.7695761804428172,
+   "ours": 0.7695761804428172,
+   "published": 0.7695761804428172
+  },
+  {
+   "issue": 393,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.888945689843759,
+   "ours": 0.888945689843759,
+   "published": 0.888945689843759
+  },
+  {
+   "issue": 398,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.814119258977813,
+   "ours": 0.8141192589778131,
+   "published": 0.814119258977813
+  },
+  {
+   "issue": 401,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8844300139315856,
+   "ours": 0.8844300139315856,
+   "published": 0.8844300139315856
+  },
+  {
+   "issue": 403,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.7119109299621199,
+   "ours": 0.7119109299621199,
+   "published": 0.7119109299621199
+  },
+  {
+   "issue": 405,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8982050130680576,
+   "ours": 0.8982050130680576,
+   "published": 0.8982050130680576
+  },
+  {
+   "issue": 406,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8433652263019125,
+   "ours": 0.8433652263019125,
+   "published": 0.8433652263019125
+  },
+  {
+   "issue": 408,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8097394448090451,
+   "ours": 0.8097394448090451,
+   "published": 0.8097394448090451
+  },
+  {
+   "issue": 409,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.856133927440618,
+   "ours": 0.856133927440618,
+   "published": 0.856133927440618
+  },
+  {
+   "issue": 410,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.7677777393987543,
+   "ours": 0.7677777393987543,
+   "published": 0.7677777393987543
+  },
+  {
+   "issue": 411,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8085374137911183,
+   "ours": 0.8085374137911183,
+   "published": 0.8085374137911183
+  },
+  {
+   "issue": 420,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8844300139315855,
+   "ours": 0.8844300139315856,
+   "published": 0.8844300139315855
+  },
+  {
+   "issue": 421,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.850872163310421,
+   "ours": 0.850872163310421,
+   "published": 0.850872163310421
+  },
+  {
+   "issue": 424,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8832049554995222,
+   "ours": 0.8832049554995222,
+   "published": 0.8832049554995222
+  },
+  {
+   "issue": 435,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8496574672147191,
+   "ours": 0.8496574672147191,
+   "published": 0.8496574672147191
+  },
+  {
+   "issue": 437,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8440998008128676,
+   "ours": 0.8440998008128677,
+   "published": 0.8440998008128676
+  },
+  {
+   "issue": 438,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8701645308740056,
+   "ours": 0.8701645308740055,
+   "published": 0.8701645308740056
+  },
+  {
+   "issue": 439,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8859417636696487,
+   "ours": 0.8859417636696487,
+   "published": 0.8859417636696487
+  },
+  {
+   "issue": 440,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8670258943271965,
+   "ours": 0.8670258943271966,
+   "published": 0.8670258943271965
+  },
+  {
+   "issue": 441,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8670258943271965,
+   "ours": 0.8670258943271966,
+   "published": 0.8670258943271965
+  },
+  {
+   "issue": 443,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8520235340172476,
+   "ours": 0.8520235340172475,
+   "published": 0.8520235340172476
+  },
+  {
+   "issue": 444,
+   "task": "rel-event/user-ignore",
+   "evaluator": 0.8525704351029901,
+   "ours": 0.8525704351029901,
+   "published": 0.8525704351029901
+  },
+  {
+   "issue": 380,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.7260674376616405,
+   "ours": 0.7260674376616406,
+   "published": 0.7260674376616405
+  },
+  {
+   "issue": 381,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.4466549553506075,
+   "ours": 0.4466549553506075,
+   "published": 0.4466549553506075
+  },
+  {
+   "issue": 383,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.42766798418972335,
+   "ours": 0.4276679841897233,
+   "published": 0.42766798418972335
+  },
+  {
+   "issue": 388,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 390,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.7254916312887328,
+   "ours": 0.7254916312887327,
+   "published": 0.7254916312887328
+  },
+  {
+   "issue": 392,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.7156931635192505,
+   "ours": 0.7156931635192505,
+   "published": 0.7156931635192505
+  },
+  {
+   "issue": 393,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8327331283853023,
+   "ours": 0.8327331283853023,
+   "published": 0.8327331283853023
+  },
+  {
+   "issue": 398,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.7992875616064022,
+   "ours": 0.7992875616064022,
+   "published": 0.7992875616064022
+  },
+  {
+   "issue": 401,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.7016395842482799,
+   "ours": 0.7016395842482799,
+   "published": 0.7016395842482799
+  },
+  {
+   "issue": 403,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.6786610061972381,
+   "ours": 0.6786610061972381,
+   "published": 0.6786610061972381
+  },
+  {
+   "issue": 405,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.7488557068267213,
+   "ours": 0.7488557068267213,
+   "published": 0.7488557068267213
+  },
+  {
+   "issue": 406,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.7334455667789002,
+   "ours": 0.7334455667789002,
+   "published": 0.7334455667789002
+  },
+  {
+   "issue": 408,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.830810520665593,
+   "ours": 0.8308105206655931,
+   "published": 0.830810520665593
+  },
+  {
+   "issue": 409,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8276631044746987,
+   "ours": 0.8276631044746987,
+   "published": 0.8276631044746987
+  },
+  {
+   "issue": 410,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8189186551505392,
+   "ours": 0.8189186551505392,
+   "published": 0.8189186551505392
+  },
+  {
+   "issue": 411,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8208803005904456,
+   "ours": 0.8208803005904455,
+   "published": 0.8208803005904456
+  },
+  {
+   "issue": 420,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.7562777533792027,
+   "ours": 0.7562777533792027,
+   "published": 0.7562777533792027
+  },
+  {
+   "issue": 421,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8433513882789245,
+   "ours": 0.8433513882789245,
+   "published": 0.8433513882789245
+  },
+  {
+   "issue": 424,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.7271556141121359,
+   "ours": 0.7271556141121358,
+   "published": 0.7271556141121359
+  },
+  {
+   "issue": 435,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8216073781291173,
+   "ours": 0.8216073781291172,
+   "published": 0.8216073781291173
+  },
+  {
+   "issue": 437,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8134387351778656,
+   "ours": 0.8134387351778656,
+   "published": 0.8134387351778656
+  },
+  {
+   "issue": 438,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8141999707217098,
+   "ours": 0.8141999707217098,
+   "published": 0.8141999707217098
+  },
+  {
+   "issue": 439,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8040892011906504,
+   "ours": 0.8040892011906504,
+   "published": 0.8040892011906504
+  },
+  {
+   "issue": 440,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8344410286439272,
+   "ours": 0.8344410286439272,
+   "published": 0.8344410286439272
+  },
+  {
+   "issue": 441,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8344410286439272,
+   "ours": 0.8344410286439272,
+   "published": 0.8344410286439272
+  },
+  {
+   "issue": 443,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8365783438247206,
+   "ours": 0.8365783438247206,
+   "published": 0.8365783438247206
+  },
+  {
+   "issue": 444,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.8235299858488264,
+   "ours": 0.8235299858488264,
+   "published": 0.8235299858488264
+  },
+  {
+   "issue": 380,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.6801120923913044,
+   "ours": 0.6801120923913043,
+   "published": 0.6801120923913044
+  },
+  {
+   "issue": 381,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.7037063649665551,
+   "ours": 0.7037063649665551,
+   "published": 0.7037063649665551
+  },
+  {
+   "issue": 383,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.6203098871237458,
+   "ours": 0.6203098871237458,
+   "published": 0.6203098871237458
+  },
+  {
+   "issue": 388,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 390,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.6492801525919732,
+   "ours": 0.6492801525919732,
+   "published": 0.6492801525919732
+  },
+  {
+   "issue": 392,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.7247530831939799,
+   "ours": 0.7247530831939799,
+   "published": 0.7247530831939799
+  },
+  {
+   "issue": 393,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.9356579222408027,
+   "ours": 0.9356579222408027,
+   "published": 0.9356579222408027
+  },
+  {
+   "issue": 398,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.838426264632107,
+   "ours": 0.838426264632107,
+   "published": 0.838426264632107
+  },
+  {
+   "issue": 401,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.7962936350334449,
+   "ours": 0.7962936350334449,
+   "published": 0.7962936350334449
+  },
+  {
+   "issue": 403,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.7386470526755853,
+   "ours": 0.7386470526755853,
+   "published": 0.7386470526755853
+  },
+  {
+   "issue": 405,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.8349315426421404,
+   "ours": 0.8349315426421404,
+   "published": 0.8349315426421404
+  },
+  {
+   "issue": 406,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.8266291283444817,
+   "ours": 0.8266291283444817,
+   "published": 0.8266291283444817
+  },
+  {
+   "issue": 408,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.9099929452341137,
+   "ours": 0.9099929452341137,
+   "published": 0.9099929452341137
+  },
+  {
+   "issue": 409,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.9171195652173914,
+   "ours": 0.9171195652173914,
+   "published": 0.9171195652173914
+  },
+  {
+   "issue": 410,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.8969220317725752,
+   "ours": 0.8969220317725752,
+   "published": 0.8969220317725752
+  },
+  {
+   "issue": 411,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.9000966764214047,
+   "ours": 0.9000966764214047,
+   "published": 0.9000966764214047
+  },
+  {
+   "issue": 420,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.8590222617056857,
+   "ours": 0.8590222617056856,
+   "published": 0.8590222617056857
+  },
+  {
+   "issue": 421,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.90798756270903,
+   "ours": 0.9079875627090301,
+   "published": 0.90798756270903
+  },
+  {
+   "issue": 424,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.8167589882943145,
+   "ours": 0.8167589882943144,
+   "published": 0.8167589882943145
+  },
+  {
+   "issue": 435,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.8825969377090301,
+   "ours": 0.8825969377090301,
+   "published": 0.8825969377090301
+  },
+  {
+   "issue": 437,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.8469181124581939,
+   "ours": 0.8469181124581939,
+   "published": 0.8469181124581939
+  },
+  {
+   "issue": 438,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.8611582880434782,
+   "ours": 0.8611582880434783,
+   "published": 0.8611582880434782
+  },
+  {
+   "issue": 439,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.9033366429765887,
+   "ours": 0.9033366429765887,
+   "published": 0.9033366429765887
+  },
+  {
+   "issue": 440,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.9278715510033444,
+   "ours": 0.9278715510033445,
+   "published": 0.9278715510033444
+  },
+  {
+   "issue": 441,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.9278715510033444,
+   "ours": 0.9278715510033445,
+   "published": 0.9278715510033444
+  },
+  {
+   "issue": 443,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.9378788670568561,
+   "ours": 0.9378788670568562,
+   "published": 0.9378788670568561
+  },
+  {
+   "issue": 444,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.9319215091973244,
+   "ours": 0.9319215091973244,
+   "published": 0.9319215091973244
+  },
+  {
+   "issue": 380,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.6988562627672481,
+   "ours": 0.6988562627672482,
+   "published": 0.6988562627672481
+  },
+  {
+   "issue": 381,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.5889538199343244,
+   "ours": 0.5889538199343245,
+   "published": 0.5889538199343244
+  },
+  {
+   "issue": 383,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.5249258303749844,
+   "ours": 0.5249258303749845,
+   "published": 0.5249258303749844
+  },
+  {
+   "issue": 388,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 390,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.5530781217781084,
+   "ours": 0.5530781217781086,
+   "published": 0.5530781217781084
+  },
+  {
+   "issue": 392,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.6811301832544998,
+   "ours": 0.6811301832544999,
+   "published": 0.6811301832544998
+  },
+  {
+   "issue": 393,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.7162340063583654,
+   "ours": 0.7162340063583653,
+   "published": 0.7162340063583654
+  },
+  {
+   "issue": 398,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.7023624036461857,
+   "ours": 0.7023624036461856,
+   "published": 0.7023624036461857
+  },
+  {
+   "issue": 401,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.6751297842471082,
+   "ours": 0.6751297842471081,
+   "published": 0.6751297842471082
+  },
+  {
+   "issue": 403,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.6698712855402607,
+   "ours": 0.6698712855402607,
+   "published": 0.6698712855402607
+  },
+  {
+   "issue": 405,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.7004073242602816,
+   "ours": 0.7004073242602816,
+   "published": 0.7004073242602816
+  },
+  {
+   "issue": 406,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.709603524785952,
+   "ours": 0.7096035247859519,
+   "published": 0.709603524785952
+  },
+  {
+   "issue": 408,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.6566133906623293,
+   "ours": 0.6566133906623293,
+   "published": 0.6566133906623293
+  },
+  {
+   "issue": 409,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.7049262141649743,
+   "ours": 0.7049262141649743,
+   "published": 0.7049262141649743
+  },
+  {
+   "issue": 410,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.6577041726879996,
+   "ours": 0.6577041726879996,
+   "published": 0.6577041726879996
+  },
+  {
+   "issue": 411,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.7061043823346272,
+   "ours": 0.7061043823346272,
+   "published": 0.7061043823346272
+  },
+  {
+   "issue": 420,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.6818558102235439,
+   "ours": 0.6818558102235439,
+   "published": 0.6818558102235439
+  },
+  {
+   "issue": 421,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.6988903635931824,
+   "ours": 0.6988903635931824,
+   "published": 0.6988903635931824
+  },
+  {
+   "issue": 424,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.6745343558225729,
+   "ours": 0.6745343558225729,
+   "published": 0.6745343558225729
+  },
+  {
+   "issue": 435,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.7089469500960123,
+   "ours": 0.7089469500960122,
+   "published": 0.7089469500960123
+  },
+  {
+   "issue": 437,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.7099134942270402,
+   "ours": 0.7099134942270402,
+   "published": 0.7099134942270402
+  },
+  {
+   "issue": 438,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.7099255813959544,
+   "ours": 0.7099255813959544,
+   "published": 0.7099255813959544
+  },
+  {
+   "issue": 439,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.6988111350833182,
+   "ours": 0.698811135083318,
+   "published": 0.6988111350833182
+  },
+  {
+   "issue": 440,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.709603524785952,
+   "ours": 0.7096035247859519,
+   "published": 0.709603524785952
+  },
+  {
+   "issue": 441,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.7110826641500818,
+   "ours": 0.7110826641500819,
+   "published": 0.7110826641500818
+  },
+  {
+   "issue": 443,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.7043186053092303,
+   "ours": 0.7043186053092304,
+   "published": 0.7043186053092303
+  },
+  {
+   "issue": 444,
+   "task": "rel-hm/user-churn",
+   "evaluator": 0.7093414539830056,
+   "ours": 0.7093414539830056,
+   "published": 0.7093414539830056
+  },
+  {
+   "issue": 380,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.9055688751017936,
+   "ours": 0.9055688751017936,
+   "published": 0.9055688751017936
+  },
+  {
+   "issue": 381,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.7878970843153854,
+   "ours": 0.7878970843153855,
+   "published": 0.7878970843153854
+  },
+  {
+   "issue": 383,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.6486290278887932,
+   "ours": 0.6486290278887933,
+   "published": 0.6486290278887932
+  },
+  {
+   "issue": 388,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 390,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.6274081806635328,
+   "ours": 0.6274081806635328,
+   "published": 0.6274081806635328
+  },
+  {
+   "issue": 392,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.8893767772241044,
+   "ours": 0.8893767772241042,
+   "published": 0.8893767772241044
+  },
+  {
+   "issue": 393,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.915121468723483,
+   "ours": 0.915121468723483,
+   "published": 0.915121468723483
+  },
+  {
+   "issue": 398,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.9073917253153062,
+   "ours": 0.907391725315306,
+   "published": 0.9073917253153062
+  },
+  {
+   "issue": 401,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.8854209605317717,
+   "ours": 0.8854209605317717,
+   "published": 0.8854209605317717
+  },
+  {
+   "issue": 403,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.8902282767103815,
+   "ours": 0.8902282767103814,
+   "published": 0.8902282767103815
+  },
+  {
+   "issue": 405,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.906614241705507,
+   "ours": 0.906614241705507,
+   "published": 0.906614241705507
+  },
+  {
+   "issue": 406,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.9057550130806055,
+   "ours": 0.9057550130806055,
+   "published": 0.9057550130806055
+  },
+  {
+   "issue": 408,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.8675569907008327,
+   "ours": 0.8675569907008326,
+   "published": 0.8675569907008327
+  },
+  {
+   "issue": 409,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.90647494787077,
+   "ours": 0.9064749478707701,
+   "published": 0.90647494787077
+  },
+  {
+   "issue": 410,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.878584168500428,
+   "ours": 0.878584168500428,
+   "published": 0.878584168500428
+  },
+  {
+   "issue": 411,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.909149674955732,
+   "ours": 0.909149674955732,
+   "published": 0.909149674955732
+  },
+  {
+   "issue": 420,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.9066296636957197,
+   "ours": 0.9066296636957196,
+   "published": 0.9066296636957197
+  },
+  {
+   "issue": 421,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.901876947410302,
+   "ours": 0.9018769474103021,
+   "published": 0.901876947410302
+  },
+  {
+   "issue": 424,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.8872790841632121,
+   "ours": 0.8872790841632122,
+   "published": 0.8872790841632121
+  },
+  {
+   "issue": 435,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.9051330968315292,
+   "ours": 0.9051330968315292,
+   "published": 0.9051330968315292
+  },
+  {
+   "issue": 437,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.9083855594899196,
+   "ours": 0.9083855594899196,
+   "published": 0.9083855594899196
+  },
+  {
+   "issue": 438,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.9092952996686472,
+   "ours": 0.9092952996686471,
+   "published": 0.9092952996686472
+  },
+  {
+   "issue": 439,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.9048150651541468,
+   "ours": 0.9048150651541469,
+   "published": 0.9048150651541468
+  },
+  {
+   "issue": 440,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.9057550130806055,
+   "ours": 0.9057550130806055,
+   "published": 0.9057550130806055
+  },
+  {
+   "issue": 441,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.9081415799760512,
+   "ours": 0.9081415799760512,
+   "published": 0.9081415799760512
+  },
+  {
+   "issue": 443,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.9061033976538623,
+   "ours": 0.9061033976538622,
+   "published": 0.9061033976538623
+  },
+  {
+   "issue": 444,
+   "task": "rel-stack/user-engagement",
+   "evaluator": 0.9071394868720906,
+   "ours": 0.9071394868720907,
+   "published": 0.9071394868720906
+  },
+  {
+   "issue": 380,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8882570034223118,
+   "ours": 0.888257003422312,
+   "published": 0.8882570034223118
+  },
+  {
+   "issue": 381,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.7696866040132384,
+   "ours": 0.7696866040132384,
+   "published": 0.7696866040132384
+  },
+  {
+   "issue": 383,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.5804519795773563,
+   "ours": 0.5804519795773563,
+   "published": 0.5804519795773563
+  },
+  {
+   "issue": 388,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 390,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.630850532867669,
+   "ours": 0.630850532867669,
+   "published": 0.630850532867669
+  },
+  {
+   "issue": 392,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8502950524842834,
+   "ours": 0.8502950524842835,
+   "published": 0.8502950524842834
+  },
+  {
+   "issue": 393,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8949043003034881,
+   "ours": 0.894904300303488,
+   "published": 0.8949043003034881
+  },
+  {
+   "issue": 398,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8933258534411425,
+   "ours": 0.8933258534411423,
+   "published": 0.8933258534411425
+  },
+  {
+   "issue": 401,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8587403034432513,
+   "ours": 0.8587403034432511,
+   "published": 0.8587403034432513
+  },
+  {
+   "issue": 403,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8522924906585329,
+   "ours": 0.8522924906585329,
+   "published": 0.8522924906585329
+  },
+  {
+   "issue": 405,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8903110961811866,
+   "ours": 0.8903110961811865,
+   "published": 0.8903110961811866
+  },
+  {
+   "issue": 406,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8748799925947573,
+   "ours": 0.8748799925947575,
+   "published": 0.8748799925947573
+  },
+  {
+   "issue": 408,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8110596918538225,
+   "ours": 0.8110596918538227,
+   "published": 0.8110596918538225
+  },
+  {
+   "issue": 409,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8921276630972951,
+   "ours": 0.892127663097295,
+   "published": 0.8921276630972951
+  },
+  {
+   "issue": 410,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8378031443167564,
+   "ours": 0.8378031443167563,
+   "published": 0.8378031443167564
+  },
+  {
+   "issue": 411,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8925430330067039,
+   "ours": 0.8925430330067039,
+   "published": 0.8925430330067039
+  },
+  {
+   "issue": 420,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8749467547382915,
+   "ours": 0.8749467547382915,
+   "published": 0.8749467547382915
+  },
+  {
+   "issue": 421,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8813526645996186,
+   "ours": 0.8813526645996186,
+   "published": 0.8813526645996186
+  },
+  {
+   "issue": 424,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.842295926780664,
+   "ours": 0.8422959267806641,
+   "published": 0.842295926780664
+  },
+  {
+   "issue": 435,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8746202775995519,
+   "ours": 0.8746202775995519,
+   "published": 0.8746202775995519
+  },
+  {
+   "issue": 437,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8884940518060916,
+   "ours": 0.8884940518060916,
+   "published": 0.8884940518060916
+  },
+  {
+   "issue": 438,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8918417126415029,
+   "ours": 0.891841712641503,
+   "published": 0.8918417126415029
+  },
+  {
+   "issue": 439,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8875293099426205,
+   "ours": 0.8875293099426206,
+   "published": 0.8875293099426205
+  },
+  {
+   "issue": 440,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8748799925947573,
+   "ours": 0.8748799925947575,
+   "published": 0.8748799925947573
+  },
+  {
+   "issue": 441,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8941756862446499,
+   "ours": 0.8941756862446499,
+   "published": 0.8941756862446499
+  },
+  {
+   "issue": 443,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8921656092920864,
+   "ours": 0.8921656092920864,
+   "published": 0.8921656092920864
+  },
+  {
+   "issue": 444,
+   "task": "rel-stack/user-badge",
+   "evaluator": 0.8942988733505699,
+   "ours": 0.8942988733505699,
+   "published": 0.8942988733505699
+  },
+  {
+   "issue": 380,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.6693363844393593,
+   "ours": 0.6693363844393593,
+   "published": 0.6693363844393593
+  },
+  {
+   "issue": 381,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 383,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 388,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.5,
+   "ours": 0.5,
+   "published": 0.5
+  },
+  {
+   "issue": 390,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.6885450340827916,
+   "ours": 0.6885450340827916,
+   "published": 0.6885450340827916
+  },
+  {
+   "issue": 392,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.6627196009347038,
+   "ours": 0.662719600934704,
+   "published": 0.6627196009347038
+  },
+  {
+   "issue": 393,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.8208383277033162,
+   "ours": 0.8208383277033162,
+   "published": 0.8208383277033162
+  },
+  {
+   "issue": 398,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.6954766142409163,
+   "ours": 0.6954766142409163,
+   "published": 0.6954766142409163
+  },
+  {
+   "issue": 401,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.6705168718898695,
+   "ours": 0.6705168718898696,
+   "published": 0.6705168718898695
+  },
+  {
+   "issue": 403,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.6743912922402626,
+   "ours": 0.6743912922402625,
+   "published": 0.6743912922402626
+  },
+  {
+   "issue": 405,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.696427057983122,
+   "ours": 0.6964270579831221,
+   "published": 0.696427057983122
+  },
+  {
+   "issue": 406,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.7468368990108121,
+   "ours": 0.7468368990108121,
+   "published": 0.7468368990108121
+  },
+  {
+   "issue": 408,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.6442616202341602,
+   "ours": 0.6442616202341602,
+   "published": 0.6442616202341602
+  },
+  {
+   "issue": 409,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.695739953749107,
+   "ours": 0.695739953749107,
+   "published": 0.695739953749107
+  },
+  {
+   "issue": 410,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.6408260990640853,
+   "ours": 0.6408260990640854,
+   "published": 0.6408260990640853
+  },
+  {
+   "issue": 411,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.712076083929631,
+   "ours": 0.7120760839296308,
+   "published": 0.712076083929631
+  },
+  {
+   "issue": 420,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.7249040475585098,
+   "ours": 0.7249040475585098,
+   "published": 0.7249040475585098
+  },
+  {
+   "issue": 421,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.7399234801980796,
+   "ours": 0.7399234801980797,
+   "published": 0.7399234801980796
+  },
+  {
+   "issue": 424,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.6452726017943409,
+   "ours": 0.6452726017943409,
+   "published": 0.6452726017943409
+  },
+  {
+   "issue": 435,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.7002863438790212,
+   "ours": 0.7002863438790212,
+   "published": 0.7002863438790212
+  },
+  {
+   "issue": 437,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.7059012264961921,
+   "ours": 0.7059012264961921,
+   "published": 0.7059012264961921
+  },
+  {
+   "issue": 438,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.7079413509619458,
+   "ours": 0.7079413509619459,
+   "published": 0.7079413509619458
+  },
+  {
+   "issue": 439,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.7119126318210985,
+   "ours": 0.7119126318210987,
+   "published": 0.7119126318210985
+  },
+  {
+   "issue": 440,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.76571864443718,
+   "ours": 0.7657186444371799,
+   "published": 0.76571864443718
+  },
+  {
+   "issue": 441,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.76571864443718,
+   "ours": 0.7657186444371799,
+   "published": 0.76571864443718
+  },
+  {
+   "issue": 443,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.7242078626517986,
+   "ours": 0.7242078626517986,
+   "published": 0.7242078626517986
+  },
+  {
+   "issue": 444,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.7634333418086279,
+   "ours": 0.7634333418086279,
+   "published": 0.7634333418086279
+  }
+ ],
+ "excluded_issues": [],
+ "tolerance": 1e-12
+}

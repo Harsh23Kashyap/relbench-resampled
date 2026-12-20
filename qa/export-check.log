@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/relbench-gap-406-424.json"
+exit 0
+export check PASS (record sha256 1ec2eb77e970)
+

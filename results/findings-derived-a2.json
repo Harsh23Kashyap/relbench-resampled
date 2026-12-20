@@ -1,0 +1,84 @@
+{
+ "source": [
+  "results/extension/a2-main/summary.json",
+  "results/amendment-2-validation.json",
+  "results/rerun-a2.json"
+ ],
+ "scale": "AUROC times 100",
+ "tasks": {
+  "driver-top3": {
+   "n_seeds": 20,
+   "mean_points": 77.32895458821069,
+   "ci95_points": [
+    76.22407666981411,
+    78.43383250660729
+   ],
+   "sd_points": 2.3607775812894016,
+   "min_points": 73.20560723244145,
+   "max_points": 83.23513273411372,
+   "paper_mean_points": 75.53999999999999,
+   "paper_sd_points": 0.63,
+   "seed_mean_minus_paper_points": 1.7889545882107,
+   "outcome": "above the paper",
+   "released_file_points": 68.01120923913044,
+   "seed_mean_minus_released_points": 9.317745349080255,
+   "released_distance_in_seed_sds": 3.946896744076636,
+   "seeds_at_or_below_released": 0,
+   "training_sd_over_paper_sd": 3.7472660020466693,
+   "released_test_entity_sd_points": 7.903129860736326,
+   "test_entity_sd_over_training_sd": 3.3476808333717827,
+   "seed42_points": 80.60396634615384,
+   "seed42_minus_released_points": 12.592757107023388,
+   "seed42_prediction_pearson_r": 0.8535138492619774,
+   "seed42_identical_file": false
+  },
+  "driver-dnf": {
+   "n_seeds": 20,
+   "mean_points": 72.57009710632899,
+   "ci95_points": [
+    71.9683584320893,
+    73.17183578056867
+   ],
+   "sd_points": 1.2857268194855433,
+   "min_points": 69.05040745620457,
+   "max_points": 75.5618991850876,
+   "paper_mean_points": 72.61999999999999,
+   "paper_sd_points": 0.27,
+   "seed_mean_minus_paper_points": -0.04990289367100331,
+   "outcome": "consistent with the paper",
+   "released_file_points": 72.60674376616404,
+   "seed_mean_minus_released_points": -0.036646659835056994,
+   "released_distance_in_seed_sds": -0.028502679791435313,
+   "seeds_at_or_below_released": 12,
+   "training_sd_over_paper_sd": 4.76195118327979,
+   "released_test_entity_sd_points": 4.753303299940061,
+   "test_entity_sd_over_training_sd": 3.6969776377862256,
+   "seed42_points": 72.8312106572976,
+   "seed42_minus_released_points": 0.22446689113355678,
+   "seed42_prediction_pearson_r": 0.9801126929626062,
+   "seed42_identical_file": false
+  }
+ },
+ "validation": {
+  "passed": true,
+  "n_checks": 724,
+  "n_failed": 0,
+  "corruptions": 15,
+  "corruptions_rejected": 15
+ },
+ "rerun": {
+  "matched": true,
+  "n_differences": 0,
+  "seeds": [
+   0,
+   1,
+   42
+  ],
+  "tasks": [
+   "driver-dnf",
+   "driver-top3"
+  ],
+  "rows": 6,
+  "rows_csv_identical": 6
+ }
+}

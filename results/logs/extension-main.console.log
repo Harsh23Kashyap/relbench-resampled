@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "./scripts/run_extension.py", line 160, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "./scripts/run_extension.py", line 127, in main
+    rows = {db: sum(t["n"] for t in tasks) for db, tasks in by_db.items()}
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./scripts/run_extension.py", line 127, in <genexpr>
+    rows = {db: sum(t["n"] for t in tasks) for db, tasks in by_db.items()}
+                    ~^^^^^
+KeyError: 'n'
+
+{
+ "ran": true,
+ "command": "cd ../../toolkit && PRT_HEAVY_GB=4 python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/launch_extension.py main",
+ "runner_command": "./environment/.venv/bin/python ./scripts/run_extension.py main",
+ "started": "2026-12-09T15:35:14+05:30",
+ "finished": "2026-12-09T15:40:55+05:30",
+ "seconds": 341.0,
+ "exit_code": 1,
+ "outputs": [
+  "results/extension/main/input-check.json",
+  "results/extension/main/progress.jsonl",
+  "results/extension/main/rescoring.json",
+  "results/receipts/extension-main.json.gz"
+ ],
+ "receipts": 1,
+ "failure_kept": "results/extension/main"
+}
+

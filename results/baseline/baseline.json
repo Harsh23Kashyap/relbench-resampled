@@ -1,0 +1,75 @@
+{
+ "label": "released-output replay",
+ "slice": [
+  "rel-f1/driver-dnf",
+  "rel-f1/driver-top3",
+  "rel-trial/study-outcome"
+ ],
+ "issues": [
+  380,
+  390
+ ],
+ "checks": [
+  {
+   "issue": 380,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.7260674376616405,
+   "ours": 0.7260674376616406,
+   "published": 0.7260674376616405,
+   "evaluator_minus_published": 0.0,
+   "ours_minus_published": 1.1102230246251565e-16,
+   "exact": true
+  },
+  {
+   "issue": 390,
+   "task": "rel-f1/driver-dnf",
+   "evaluator": 0.7254916312887328,
+   "ours": 0.7254916312887327,
+   "published": 0.7254916312887328,
+   "evaluator_minus_published": 0.0,
+   "ours_minus_published": -1.1102230246251565e-16,
+   "exact": true
+  },
+  {
+   "issue": 380,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.6801120923913044,
+   "ours": 0.6801120923913043,
+   "published": 0.6801120923913044,
+   "evaluator_minus_published": 0.0,
+   "ours_minus_published": -1.1102230246251565e-16,
+   "exact": true
+  },
+  {
+   "issue": 390,
+   "task": "rel-f1/driver-top3",
+   "evaluator": 0.6492801525919732,
+   "ours": 0.6492801525919732,
+   "published": 0.6492801525919732,
+   "evaluator_minus_published": 0.0,
+   "ours_minus_published": 0.0,
+   "exact": true
+  },
+  {
+   "issue": 380,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.6693363844393593,
+   "ours": 0.6693363844393593,
+   "published": 0.6693363844393593,
+   "evaluator_minus_published": 0.0,
+   "ours_minus_published": 0.0,
+   "exact": true
+  },
+  {
+   "issue": 390,
+   "task": "rel-trial/study-outcome",
+   "evaluator": 0.6885450340827916,
+   "ours": 0.6885450340827916,
+   "published": 0.6885450340827916,
+   "evaluator_minus_published": 0.0,
+   "ours_minus_published": 0.0,
+   "exact": true
+  }
+ ],
+ "all_exact": true
+}

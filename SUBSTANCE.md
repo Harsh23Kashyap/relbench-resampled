@@ -1,0 +1,15 @@
+# SUBSTANCE
+
+## What an expert learns
+
+Twenty sealed retrains of the reference rel-f1 GNN put driver-top3 at 77.33 AUROC (95% 76.22 to 78.43), above the paper's 75.54, with 0 of 20 seeds as low as the released leaderboard file's 68.01 and the driver-dnf control matching the paper (72.57 against 72.62), so the outlier is that released file, not the paper; and re-scored exactly and resampled over test entities, the classification board is a partially resolved adjacent ordering, 7 of 26 adjacent gaps separated at 95% (5 under simultaneous intervals over 351 pairs), 1 practical tie and 18 indeterminate.
+
+## Strongest objection
+
+"Your retrain is not our setup: it is the November 2026 example on CPU against hosted labels, so its distance from our released file says nothing about how that file was made." Answer from the package: agreed on the cause, which FINDINGS.md leaves untested. The claim is narrower. The same pipeline reproduces the paper on the positive control (driver-dnf 72.57, 95% 71.97 to 73.17, against 72.62, with the released file inside the seed spread at 12 of 20 seeds), and on driver-top3 it reaches the paper's number while missing the released file by 9.32 points, 3.95 seed SDs, with every one of 20 seeds above it. An outside 10-seed GPU retrain (rel-f1-bench, 0.763 plus or minus 0.025) lands in the same place. Seed 42 on CPU does not regenerate either released file, so how the issue-380 file was produced stays an open question for the authors (results/extension/a2-main/summary.json, results/findings-derived-a2.json, results/amendment-2-validation.json with 724 of 724 checks and 15 of 15 corruptions rejected, results/rerun-a2.json with 0 differences).
+
+A second objection, that the test window is the benchmark and resampling it answers a question the leaderboard does not ask: the estimand is stated (new target entities from the same test regime, prediction files fixed), and on the two 42-driver tasks the test-entity SD of one model is 3.3 to 3.7 times its own 20-seed training SD, so one window moves a score more than the training seed does. A third, that clustering is what leaves gaps unresolved: 10 of 12 tasks have one row per entity, so the clustered and row-level bootstraps coincide there, and both resolve 7 of 26 board gaps (results/findings-derived-r1.json).
+
+## Auditor verdict
+
+Accept (auditor re-check after AMENDMENT-2, 15 Dec 2026). I recomputed the AMENDMENT-2 numbers from the 20 stored seed values per task (driver-top3 77.33, 95% 76.22 to 78.43, SD 2.36, min 73.21, 0 of 20 at or below 68.01, 3.95 seed SDs; driver-dnf 72.57, 71.97 to 73.17, 12 of 20 at or below 72.61), recounted 7 of 26 resolved board gaps from endpoints.json, and recounted the driver-top3 read-out from rescoring.json (20 of 27 entries at or above 75.54, maximum 93.79). The second implementation passed 724 of 724 checks and the clean rerun matched with 0 differences. The lead sentence is supported and stays inside its stated limit: the cause of the released file's low score is untested and is framed as a question.

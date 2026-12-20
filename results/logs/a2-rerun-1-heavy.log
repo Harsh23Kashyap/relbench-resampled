@@ -1,0 +1,6 @@
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB and the compressor over 4 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB and the compressor over 4 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB and the compressor over 4 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB and the compressor over 4 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB and the compressor over 4 GB)
+superseded: this queued launch was stopped at 15:16:05 before it started any training call; replaced by validate/a2_rerun_chain.sh (log a2-rerun-1-chain-heavy.log)

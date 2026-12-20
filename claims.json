@@ -1,0 +1,1290 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The released prediction files reproduce all 324 published classification AUROCs (27 entries by 12 tasks), with a largest difference of 0.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/amendment-1-validation.json#/checks/10/detail",
+    "results/amendment-1-validation.json#/checks/4/detail",
+    "results/extension/a1-main/endpoints.json#/tasks"
+   ],
+   "display_values": [
+    "324",
+    "27",
+    "12",
+    "0"
+   ],
+   "checks": [
+    {
+     "pointer": "results/amendment-1-validation.json#/checks/10/detail",
+     "display": "324",
+     "mode": "substring"
+    },
+    {
+     "pointer": "results/amendment-1-validation.json#/checks/4/detail",
+     "display": "27",
+     "mode": "substring"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/tasks",
+     "display": "12",
+     "mode": "len"
+    },
+    {
+     "pointer": "results/amendment-1-validation.json#/checks/10/detail",
+     "display": "0",
+     "mode": "substring"
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The released GNN scores 0.7260674376616405 on rel-f1/driver-dnf and the released LightGBM 0.6885450340827916 on rel-trial/study-outcome, both identical to the published values.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/baseline/baseline.json#/checks/0/evaluator",
+    "results/baseline/baseline.json#/checks/5/evaluator"
+   ],
+   "display_values": [
+    "0.7260674376616405",
+    "0.6885450340827916"
+   ],
+   "checks": [
+    {
+     "pointer": "results/baseline/baseline.json#/checks/0/evaluator",
+     "display": "0.7260674376616405",
+     "mode": "repr"
+    },
+    {
+     "pointer": "results/baseline/baseline.json#/checks/5/evaluator",
+     "display": "0.6885450340827916",
+     "mode": "repr"
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "With test entities resampled as clusters, 7 of the 26 adjacent gaps in the published classification board order have a 95% interval that excludes zero (10,000 resamples).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/a1-main/endpoints.json#/primary/of",
+    "results/extension/a1-main/endpoints.json#/primary/resolved_adjacent_gaps",
+    "results/extension/a1-main/endpoints.json#/resamples"
+   ],
+   "display_values": [
+    "7",
+    "26",
+    "95",
+    "10,000"
+   ],
+   "checks": [
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/primary/resolved_adjacent_gaps",
+     "display": "7"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/primary/of",
+     "display": "26"
+    },
+    {
+     "display": "95",
+     "const": "interval level fixed in PROTOCOL.md, Primary endpoint"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/resamples",
+     "display": "10,000",
+     "mode": "comma"
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Read with the rank intervals, the board is a partially resolved adjacent ordering: of 26 adjacent gaps, 7 are separated, 1 is a practical tie within this study's own tolerance of plus or minus 0.005, and 18 are indeterminate.",
+   "label": "authored diagnostic, post hoc",
+   "evidence": [
+    "results/findings-derived-r1.json",
+    "results/extension/a1-main/endpoints.json#/board_gaps"
+   ],
+   "display_values": [
+    "26",
+    "7",
+    "1",
+    "0.005",
+    "18"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived-r1.json#/adjacent_classes/gaps",
+     "display": "26",
+     "mode": "len"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/adjacent_classes/separated",
+     "display": "7"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/adjacent_classes/equivalent",
+     "display": "1"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/adjacent_classes/tolerance",
+     "display": "0.005",
+     "decimals": 3
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/adjacent_classes/indeterminate",
+     "display": "18"
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Kapso (Leeroo Team) ranks first in 10,000 of 10,000 resamples and leads rank 2 by 0.0094 board-mean AUROC (95% 0.0052 to 0.0136).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/a1-main/endpoints.json#/board_gaps/0/diff",
+    "results/extension/a1-main/endpoints.json#/board_gaps/0/hi",
+    "results/extension/a1-main/endpoints.json#/board_gaps/0/lo",
+    "results/extension/a1-main/endpoints.json#/rank_intervals/6/p_rank1",
+    "results/extension/a1-main/endpoints.json#/resamples"
+   ],
+   "display_values": [
+    "10,000",
+    "10,000",
+    "2",
+    "0.0094",
+    "95",
+    "0.0052",
+    "0.0136"
+   ],
+   "checks": [
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/resamples",
+     "display": "10,000",
+     "mode": "comma"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/rank_intervals/6/p_rank1",
+     "display": "10,000",
+     "mode": "share_of",
+     "of": 10000
+    },
+    {
+     "display": "2",
+     "const": "rank position"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps/0/diff",
+     "display": "0.0094",
+     "decimals": 4
+    },
+    {
+     "display": "95",
+     "const": "interval level"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps/0/lo",
+     "display": "0.0052",
+     "decimals": 4
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps/0/hi",
+     "display": "0.0136",
+     "decimals": 4
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Behind the leader, 2 of the 21 adjacent gaps between ranks 2 and 23 resolve.",
+   "label": "authored diagnostic",
+   "evidence": [
+    "results/findings-derived.json#/gaps_ranks_2_to_23/of",
+    "results/findings-derived.json#/gaps_ranks_2_to_23/resolved"
+   ],
+   "display_values": [
+    "2",
+    "21",
+    "2",
+    "23"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived.json#/gaps_ranks_2_to_23/resolved",
+     "display": "2"
+    },
+    {
+     "pointer": "results/findings-derived.json#/gaps_ranks_2_to_23/of",
+     "display": "21"
+    },
+    {
+     "display": "2",
+     "const": "rank position"
+    },
+    {
+     "display": "23",
+     "const": "rank position"
+    }
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The two resolved gaps in that range are reldfs-v4 over reldfs-v3 (0.0070, 95% 0.0055 to 0.0084) and reldfs over RDB-PFN (0.0235, 95% 0.0124 to 0.0333).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/a1-main/endpoints.json#/board_gaps/15/diff",
+    "results/extension/a1-main/endpoints.json#/board_gaps/15/hi",
+    "results/extension/a1-main/endpoints.json#/board_gaps/15/lo",
+    "results/extension/a1-main/endpoints.json#/board_gaps/2/diff",
+    "results/extension/a1-main/endpoints.json#/board_gaps/2/hi",
+    "results/extension/a1-main/endpoints.json#/board_gaps/2/lo"
+   ],
+   "display_values": [
+    "0.0070",
+    "95",
+    "0.0055",
+    "0.0084",
+    "0.0235",
+    "0.0124",
+    "0.0333"
+   ],
+   "checks": [
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps/2/diff",
+     "display": "0.0070",
+     "decimals": 4
+    },
+    {
+     "display": "95",
+     "const": "interval level"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps/2/lo",
+     "display": "0.0055",
+     "decimals": 4
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps/2/hi",
+     "display": "0.0084",
+     "decimals": 4
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps/15/diff",
+     "display": "0.0235",
+     "decimals": 4
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps/15/lo",
+     "display": "0.0124",
+     "decimals": 4
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps/15/hi",
+     "display": "0.0333",
+     "decimals": 4
+    }
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "The resolved gaps cut the 27 entries into consecutive runs of 1, 2, 13 and 7 entries, then 4 single baselines; a run is descriptive and is not a tie, and only neighbours are tested.",
+   "label": "authored diagnostic",
+   "evidence": [
+    "results/extension/a1-main/endpoints.json#/board_order_issues",
+    "results/findings-derived.json#/blocks_between_resolved_gaps/0",
+    "results/findings-derived.json#/blocks_between_resolved_gaps/1",
+    "results/findings-derived.json#/blocks_between_resolved_gaps/2",
+    "results/findings-derived.json#/blocks_between_resolved_gaps/3"
+   ],
+   "display_values": [
+    "27",
+    "1",
+    "2",
+    "13",
+    "7",
+    "4"
+   ],
+   "checks": [
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_order_issues",
+     "display": "27",
+     "mode": "len"
+    },
+    {
+     "pointer": "results/findings-derived.json#/blocks_between_resolved_gaps/0",
+     "display": "1"
+    },
+    {
+     "pointer": "results/findings-derived.json#/blocks_between_resolved_gaps/1",
+     "display": "2"
+    },
+    {
+     "pointer": "results/findings-derived.json#/blocks_between_resolved_gaps/2",
+     "display": "13"
+    },
+    {
+     "pointer": "results/findings-derived.json#/blocks_between_resolved_gaps/3",
+     "display": "7"
+    },
+    {
+     "display": "4",
+     "const": "count of single-entry blocks after the block of 7 in results/findings-derived.json blocks_between_resolved_gaps"
+    }
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "amityai-lbm-v0.2 and reldfs-v4 at ranks 2 and 3 are the one practical tie: they differ by 0.0002 (95% -0.0038 to 0.0046), inside plus or minus 0.005, a tolerance this study chose.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/a1-main/endpoints.json#/board_gaps/1/diff",
+    "results/extension/a1-main/endpoints.json#/board_gaps/1/hi",
+    "results/extension/a1-main/endpoints.json#/board_gaps/1/lo"
+   ],
+   "display_values": [
+    "2",
+    "3",
+    "0.0002",
+    "95",
+    "-0.0038",
+    "0.0046",
+    "0.005"
+   ],
+   "checks": [
+    {
+     "display": "2",
+     "const": "rank position"
+    },
+    {
+     "display": "3",
+     "const": "rank position"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps/1/diff",
+     "display": "0.0002",
+     "decimals": 4
+    },
+    {
+     "display": "95",
+     "const": "interval level"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps/1/lo",
+     "display": "-0.0038",
+     "decimals": 4
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps/1/hi",
+     "display": "0.0046",
+     "decimals": 4
+    },
+    {
+     "display": "0.005",
+     "const": "tie margin fixed in PROTOCOL.md, Analysis plan"
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "The row-level control, which treats every test row as independent, also resolves 7 of 26 board gaps; per task it resolves 100 of 312 adjacent pairs against 95 for the clustered bootstrap.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/a1-main/endpoints.json#/board_gaps_row_resolved",
+    "results/extension/a1-main/endpoints.json#/primary/of",
+    "results/extension/a1-main/endpoints.json#/task_gaps_resolved",
+    "results/extension/a1-main/endpoints.json#/task_gaps_row_resolved",
+    "results/extension/a1-main/endpoints.json#/task_gaps_total"
+   ],
+   "display_values": [
+    "7",
+    "26",
+    "100",
+    "312",
+    "95"
+   ],
+   "checks": [
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_gaps_row_resolved",
+     "display": "7"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/primary/of",
+     "display": "26"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/task_gaps_row_resolved",
+     "display": "100"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/task_gaps_total",
+     "display": "312"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/task_gaps_resolved",
+     "display": "95"
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Holm-adjusted over the 26 board gaps, 5 resolve.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/a1-main/endpoints.json#/holm_resolved",
+    "results/extension/a1-main/endpoints.json#/primary/of"
+   ],
+   "display_values": [
+    "26",
+    "5"
+   ],
+   "checks": [
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/primary/of",
+     "display": "26"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/holm_resolved",
+     "display": "5"
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "Without the two entries used before the seal, 4 of 22 gaps resolve.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/a1-main/endpoints.json#/gaps_excluding_dev_entries",
+    "results/extension/a1-main/endpoints.json#/resolved_excluding_dev_entries"
+   ],
+   "display_values": [
+    "4",
+    "22"
+   ],
+   "checks": [
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/resolved_excluding_dev_entries",
+     "display": "4"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/gaps_excluding_dev_entries",
+     "display": "22"
+    }
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "The count is 7 at each of 5 further resampling streams of 2,000 resamples.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/a1-main/endpoints.json#/stability_resolved_counts",
+    "results/extension/a1-main/endpoints.json#/stability_resolved_counts/20261214"
+   ],
+   "display_values": [
+    "7",
+    "5",
+    "2,000"
+   ],
+   "checks": [
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/stability_resolved_counts/20261214",
+     "display": "7"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/stability_resolved_counts",
+     "display": "5",
+     "mode": "len"
+    },
+    {
+     "display": "2,000",
+     "const": "stability resample count fixed in PROTOCOL.md, Methods"
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "With the released reference runs, the GNN beats LightGBM on 8 of 12 classification tasks at 95%; it does not resolve on rel-f1/driver-dnf (0.0006, 95% -0.0764 to 0.0817) or rel-trial/study-outcome (-0.0192, 95% -0.0525 to 0.0138).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/a1-main/endpoints.json#/gnn_vs_lightgbm/11/diff",
+    "results/extension/a1-main/endpoints.json#/gnn_vs_lightgbm/11/hi",
+    "results/extension/a1-main/endpoints.json#/gnn_vs_lightgbm/11/lo",
+    "results/extension/a1-main/endpoints.json#/gnn_vs_lightgbm/6/diff",
+    "results/extension/a1-main/endpoints.json#/gnn_vs_lightgbm/6/hi",
+    "results/extension/a1-main/endpoints.json#/gnn_vs_lightgbm/6/lo",
+    "results/findings-derived.json#/gnn_vs_lightgbm_resolved/of",
+    "results/findings-derived.json#/gnn_vs_lightgbm_resolved/resolved"
+   ],
+   "display_values": [
+    "8",
+    "12",
+    "95",
+    "0.0006",
+    "-0.0764",
+    "0.0817",
+    "-0.0192",
+    "-0.0525",
+    "0.0138"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived.json#/gnn_vs_lightgbm_resolved/resolved",
+     "display": "8"
+    },
+    {
+     "pointer": "results/findings-derived.json#/gnn_vs_lightgbm_resolved/of",
+     "display": "12"
+    },
+    {
+     "display": "95",
+     "const": "interval level"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/gnn_vs_lightgbm/6/diff",
+     "display": "0.0006",
+     "decimals": 4
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/gnn_vs_lightgbm/6/lo",
+     "display": "-0.0764",
+     "decimals": 4
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/gnn_vs_lightgbm/6/hi",
+     "display": "0.0817",
+     "decimals": 4
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/gnn_vs_lightgbm/11/diff",
+     "display": "-0.0192",
+     "decimals": 4
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/gnn_vs_lightgbm/11/lo",
+     "display": "-0.0525",
+     "decimals": 4
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/gnn_vs_lightgbm/11/hi",
+     "display": "0.0138",
+     "decimals": 4
+    }
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "On study-outcome the paper reports LightGBM ahead (70.09 against 68.60), and the released runs point the same way.",
+   "label": "released-output replay",
+   "evidence": [
+    "BASELINE_FIDELITY.md",
+    "results/extension/a1-main/endpoints.json"
+   ],
+   "display_values": [
+    "70.09",
+    "68.60"
+   ],
+   "checks": [
+    {
+     "display": "70.09",
+     "const": "arXiv:2407.20060v1 Table 6, BASELINE_FIDELITY.md"
+    },
+    {
+     "display": "68.60",
+     "const": "arXiv:2407.20060v1 Table 6, BASELINE_FIDELITY.md"
+    }
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "On rel-f1/driver-dnf, the task with the fewest entities (702 test rows from 42 drivers), the GNN's AUROC has a clustered resampling standard deviation of 0.048 against 0.021 row-level, about 18 times the paper's 5-run training standard deviation of 0.0027; the ratio is descriptive and describes this task only.",
+   "label": "authored diagnostic",
+   "evidence": [
+    "results/dev/power_check.json#/part_a/per_task/rel-f1~1driver-dnf/cluster/clusters",
+    "results/dev/power_check.json#/part_a/per_task/rel-f1~1driver-dnf/cluster/rows",
+    "results/findings-derived.json#/gnn_driver_dnf_auroc_sd/cluster",
+    "results/findings-derived.json#/gnn_driver_dnf_auroc_sd/cluster_over_paper_seed_sd",
+    "results/findings-derived.json#/gnn_driver_dnf_auroc_sd/paper_seed_sd_rdl",
+    "results/findings-derived.json#/gnn_driver_dnf_auroc_sd/row"
+   ],
+   "display_values": [
+    "702",
+    "42",
+    "0.048",
+    "0.021",
+    "18",
+    "5",
+    "0.0027"
+   ],
+   "checks": [
+    {
+     "pointer": "results/dev/power_check.json#/part_a/per_task/rel-f1~1driver-dnf/cluster/rows",
+     "display": "702"
+    },
+    {
+     "pointer": "results/dev/power_check.json#/part_a/per_task/rel-f1~1driver-dnf/cluster/clusters",
+     "display": "42"
+    },
+    {
+     "pointer": "results/findings-derived.json#/gnn_driver_dnf_auroc_sd/cluster",
+     "display": "0.048",
+     "decimals": 3
+    },
+    {
+     "pointer": "results/findings-derived.json#/gnn_driver_dnf_auroc_sd/row",
+     "display": "0.021",
+     "decimals": 3
+    },
+    {
+     "pointer": "results/findings-derived.json#/gnn_driver_dnf_auroc_sd/cluster_over_paper_seed_sd",
+     "display": "18",
+     "decimals": 0
+    },
+    {
+     "display": "5",
+     "const": "paper runs per cell, arXiv:2407.20060v1 Table 6"
+    },
+    {
+     "pointer": "results/findings-derived.json#/gnn_driver_dnf_auroc_sd/paper_seed_sd_rdl",
+     "display": "0.0027",
+     "decimals": 4
+    }
+   ]
+  },
+  {
+   "id": "C17",
+   "text": "The released GNN on rel-f1/driver-top3 scores 68.01 against the paper's 75.54 plus or minus 0.63 (AUROC times 100), a 7.53-point gap, 11.95 times the paper's between-run standard deviation; descriptive, cause untested.",
+   "label": "released-output replay",
+   "evidence": [
+    "BASELINE_FIDELITY.md",
+    "results/findings-derived-r1.json"
+   ],
+   "display_values": [
+    "68.01",
+    "75.54",
+    "0.63",
+    "7.53",
+    "11.95"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived-r1.json#/driver_top3_readout/with_table6_counterpart/0/released_points",
+     "display": "68.01",
+     "decimals": 2
+    },
+    {
+     "display": "75.54",
+     "const": "arXiv:2407.20060v1 Table 6"
+    },
+    {
+     "display": "0.63",
+     "const": "arXiv:2407.20060v1 Table 6"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/driver_top3_readout/with_table6_counterpart/0/gap_points",
+     "display": "7.53",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/driver_top3_readout/with_table6_counterpart/0/gap_over_paper_sd",
+     "display": "11.95",
+     "decimals": 2
+    }
+   ]
+  },
+  {
+   "id": "C18",
+   "text": "A second implementation rejected 9 of 9 planted corruptions and matched every endpoint within 1e-12.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/amendment-1-validation.json",
+    "results/findings-derived.json#/validation/corruptions_rejected",
+    "results/findings-derived.json#/validation/corruptions_total"
+   ],
+   "display_values": [
+    "9",
+    "9",
+    "1e-12"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived.json#/validation/corruptions_rejected",
+     "display": "9"
+    },
+    {
+     "pointer": "results/findings-derived.json#/validation/corruptions_total",
+     "display": "9"
+    },
+    {
+     "display": "1e-12",
+     "const": "tolerance in results/amendment-1-validation.json check names"
+    }
+   ]
+  },
+  {
+   "id": "C19",
+   "text": "A clean rerun in a fresh environment matched the first run with 0 differences, including all 49 draw files byte for byte.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/compared/4",
+    "results/rerun.json#/n_differences"
+   ],
+   "display_values": [
+    "0",
+    "49"
+   ],
+   "checks": [
+    {
+     "pointer": "results/rerun.json#/n_differences",
+     "display": "0"
+    },
+    {
+     "pointer": "results/rerun.json#/compared/4",
+     "display": "49",
+     "mode": "substring"
+    }
+   ]
+  },
+  {
+   "id": "C20",
+   "text": "Of 28 entries that cover all 12 classification tasks, 27 link released prediction files and all 27 are in the cohort.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/amendment-1-validation.json#/checks/4/detail",
+    "results/extension/a1-main/endpoints.json#/board_order_issues",
+    "results/extension/a1-main/endpoints.json#/tasks"
+   ],
+   "display_values": [
+    "28",
+    "12",
+    "27",
+    "27"
+   ],
+   "checks": [
+    {
+     "pointer": "results/amendment-1-validation.json#/checks/4/detail",
+     "display": "28",
+     "mode": "substring"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/tasks",
+     "display": "12",
+     "mode": "len"
+    },
+    {
+     "pointer": "results/amendment-1-validation.json#/checks/4/detail",
+     "display": "27",
+     "mode": "substring"
+    },
+    {
+     "pointer": "results/extension/a1-main/endpoints.json#/board_order_issues",
+     "display": "27",
+     "mode": "len"
+    }
+   ]
+  },
+  {
+   "id": "C21",
+   "text": "Zero-retrain read-out on rel-f1/driver-top3: 20 of 27 released entries score at or above the paper's RDL mean of 75.54 (highest 93.79), so the hosted labels do not hold every entry below it; the two entries with a Table 6 counterpart sit 7.53 (GNN) and 8.99 (LightGBM) points below their paper means.",
+   "label": "authored diagnostic, post hoc",
+   "evidence": [
+    "results/findings-derived-r1.json",
+    "results/extension/a1-main/rescoring.json"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived-r1.json#/driver_top3_readout/at_or_above_7554",
+     "display": "20"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/driver_top3_readout/entries",
+     "display": "27"
+    },
+    {
+     "display": "75.54",
+     "const": "arXiv:2407.20060v1 Table 6"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/driver_top3_readout/max_points",
+     "display": "93.79",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/driver_top3_readout/with_table6_counterpart/0/gap_points",
+     "display": "7.53",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/driver_top3_readout/with_table6_counterpart/1/gap_points",
+     "display": "8.99",
+     "decimals": 2
+    }
+   ],
+   "display_values": [
+    "20",
+    "27",
+    "75.54",
+    "93.79",
+    "7.53",
+    "8.99"
+   ]
+  },
+  {
+   "id": "C22",
+   "text": "Simultaneous 95% intervals over all 351 entry pairs (max-|t|, critical value 3.67) separate 240 pairs; 5 of the 26 adjacent gaps stay separated.",
+   "label": "authored diagnostic, post hoc",
+   "evidence": [
+    "results/findings-derived-r1.json"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived-r1.json#/simultaneous/pairs",
+     "display": "351"
+    },
+    {
+     "display": "95",
+     "const": "interval level"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/simultaneous/critical_value",
+     "display": "3.67",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/simultaneous/pairs_separated",
+     "display": "240"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/simultaneous/adjacent_separated",
+     "display": "5"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/adjacent_classes/gaps",
+     "display": "26",
+     "mode": "len"
+    }
+   ],
+   "display_values": [
+    "351",
+    "95",
+    "3.67",
+    "240",
+    "5",
+    "26"
+   ]
+  },
+  {
+   "id": "C23",
+   "text": "10 of the 12 classification tasks have one test row per entity, so an entity cluster is a row there; only rel-f1/driver-dnf (702 rows, 42 drivers) and rel-f1/driver-top3 (726 rows, 42 drivers) repeat entities.",
+   "label": "authored diagnostic, post hoc",
+   "evidence": [
+    "results/findings-derived-r1.json"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived-r1.json#/tasks_one_row_per_entity",
+     "display": "10"
+    },
+    {
+     "display": "12",
+     "const": "classification tasks on the board"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/per_task/6/test_rows",
+     "display": "702"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/per_task/6/distinct_entities",
+     "display": "42"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/per_task/7/test_rows",
+     "display": "726"
+    }
+   ],
+   "display_values": [
+    "10",
+    "12",
+    "702",
+    "42",
+    "726"
+   ]
+  },
+  {
+   "id": "C24",
+   "text": "On those two tasks the clustered standard deviation is a median 1.95 and 2.73 times the row-level one across entries; on the other 10 tasks the median ratio lies between 0.99 and 1.02.",
+   "label": "authored diagnostic, post hoc",
+   "evidence": [
+    "results/findings-derived-r1.json"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived-r1.json#/per_task/6/cluster_over_row_sd_median",
+     "display": "1.95",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/per_task/7/cluster_over_row_sd_median",
+     "display": "2.73",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/tasks_one_row_per_entity",
+     "display": "10"
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/one_row_tasks_median_ratio_range/0",
+     "display": "0.99",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-r1.json#/one_row_tasks_median_ratio_range/1",
+     "display": "1.02",
+     "decimals": 2
+    }
+   ],
+   "display_values": [
+    "1.95",
+    "2.73",
+    "10",
+    "0.99",
+    "1.02"
+   ]
+  },
+  {
+   "id": "C25",
+   "text": "Retraining the released rel-f1 GNN example under its default flags with 20 training seeds gives a driver-top3 test AUROC of 77.33 (95% 76.22 to 78.43, SD 2.36), against the paper's 75.54 plus or minus 0.63; 0 of the 20 seeds fall at or below the released leaderboard file's 68.01.",
+   "label": "actual local execution, AMENDMENT-2",
+   "evidence": [
+    "results/findings-derived-a2.json",
+    "results/extension/a2-main/summary.json#/primary/driver-top3"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/n_seeds",
+     "display": "20"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/mean_points",
+     "display": "77.33",
+     "decimals": 2
+    },
+    {
+     "display": "95",
+     "const": "interval level, AMENDMENT-2.md Primary endpoint"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/ci95_points/0",
+     "display": "76.22",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/ci95_points/1",
+     "display": "78.43",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/sd_points",
+     "display": "2.36",
+     "decimals": 2
+    },
+    {
+     "display": "75.54",
+     "const": "arXiv:2407.20060v1 Table 6"
+    },
+    {
+     "display": "0.63",
+     "const": "arXiv:2407.20060v1 Table 6"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/seeds_at_or_below_released",
+     "display": "0"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/released_file_points",
+     "display": "68.01",
+     "decimals": 2
+    }
+   ],
+   "display_values": [
+    "20",
+    "77.33",
+    "95",
+    "76.22",
+    "78.43",
+    "2.36",
+    "75.54",
+    "0.63",
+    "0",
+    "68.01"
+   ]
+  },
+  {
+   "id": "C26",
+   "text": "On the positive control, rel-f1/driver-dnf, the same 20 seeds give 72.57 (95% 71.97 to 73.17), consistent with the paper's 72.62 plus or minus 0.27, and the released file's 72.61 sits inside the seed spread, with 12 of 20 seeds at or below it.",
+   "label": "actual local execution, AMENDMENT-2",
+   "evidence": [
+    "results/findings-derived-a2.json",
+    "results/extension/a2-main/summary.json#/primary/driver-dnf"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-dnf/n_seeds",
+     "display": "20"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-dnf/mean_points",
+     "display": "72.57",
+     "decimals": 2
+    },
+    {
+     "display": "95",
+     "const": "interval level, AMENDMENT-2.md Primary endpoint"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-dnf/ci95_points/0",
+     "display": "71.97",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-dnf/ci95_points/1",
+     "display": "73.17",
+     "decimals": 2
+    },
+    {
+     "display": "72.62",
+     "const": "arXiv:2407.20060v1 Table 6"
+    },
+    {
+     "display": "0.27",
+     "const": "arXiv:2407.20060v1 Table 6"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-dnf/released_file_points",
+     "display": "72.61",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-dnf/seeds_at_or_below_released",
+     "display": "12"
+    }
+   ],
+   "display_values": [
+    "20",
+    "72.57",
+    "95",
+    "71.97",
+    "73.17",
+    "72.62",
+    "0.27",
+    "72.61",
+    "12"
+   ]
+  },
+  {
+   "id": "C27",
+   "text": "A CPU rerun of the leaderboard file's own seed, 42, under the default flags gives 80.60 on driver-top3, 12.59 points above the released file, and 72.83 on driver-dnf, 0.22 points from it; neither rerun reproduces its released file exactly.",
+   "label": "actual local execution, AMENDMENT-2",
+   "evidence": [
+    "results/findings-derived-a2.json"
+   ],
+   "checks": [
+    {
+     "display": "42",
+     "const": "seed of the released GNN run, AMENDMENT-2.md Settings"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/seed42_points",
+     "display": "80.60",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/seed42_minus_released_points",
+     "display": "12.59",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-dnf/seed42_points",
+     "display": "72.83",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-dnf/seed42_minus_released_points",
+     "display": "0.22",
+     "decimals": 2
+    }
+   ],
+   "display_values": [
+    "42",
+    "80.60",
+    "12.59",
+    "72.83",
+    "0.22"
+   ]
+  },
+  {
+   "id": "C28",
+   "text": "On one scale (AUROC times 100), the training-seed SD is 2.36 on driver-top3 and 1.29 on driver-dnf, 3.7 and 4.8 times the paper's 5-run SDs, and the released file's test-entity SD is 7.90 and 4.75, 3.3 and 3.7 times the training-seed SD; these ratios are descriptive.",
+   "label": "authored diagnostic, AMENDMENT-2",
+   "evidence": [
+    "results/findings-derived-a2.json"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/sd_points",
+     "display": "2.36",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-dnf/sd_points",
+     "display": "1.29",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/training_sd_over_paper_sd",
+     "display": "3.7",
+     "decimals": 1
+    },
+    {
+     "display": "5",
+     "const": "paper runs per cell, arXiv:2407.20060v1 Table 6"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-dnf/training_sd_over_paper_sd",
+     "display": "4.8",
+     "decimals": 1
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/released_test_entity_sd_points",
+     "display": "7.90",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-dnf/released_test_entity_sd_points",
+     "display": "4.75",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/test_entity_sd_over_training_sd",
+     "display": "3.3",
+     "decimals": 1
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-dnf/test_entity_sd_over_training_sd",
+     "display": "3.7",
+     "decimals": 1
+    }
+   ],
+   "display_values": [
+    "2.36",
+    "1.29",
+    "3.7",
+    "5",
+    "4.8",
+    "7.90",
+    "4.75",
+    "3.3",
+    "3.7"
+   ]
+  },
+  {
+   "id": "C29",
+   "text": "The released driver-top3 file sits 9.32 points below the 20-seed mean, 3.95 training-seed SDs, so the outlier is that file, not the paper's number; how the file was produced is untested.",
+   "label": "authored diagnostic, AMENDMENT-2",
+   "evidence": [
+    "results/findings-derived-a2.json"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/seed_mean_minus_released_points",
+     "display": "9.32",
+     "decimals": 2
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/n_seeds",
+     "display": "20"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/tasks/driver-top3/released_distance_in_seed_sds",
+     "display": "3.95",
+     "decimals": 2
+    }
+   ],
+   "display_values": [
+    "9.32",
+    "20",
+    "3.95"
+   ]
+  },
+  {
+   "id": "C30",
+   "text": "A second implementation recomputed the AMENDMENT-2 summary from the prediction files: 724 of 724 checks passed and 15 of 15 planted corruptions were rejected.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/findings-derived-a2.json",
+    "results/amendment-2-validation.json#/n_checks"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived-a2.json#/validation/n_checks",
+     "display": "724"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/validation/n_checks",
+     "display": "724"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/validation/corruptions_rejected",
+     "display": "15"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/validation/corruptions",
+     "display": "15"
+    }
+   ],
+   "display_values": [
+    "724",
+    "724",
+    "15",
+    "15"
+   ]
+  },
+  {
+   "id": "C31",
+   "text": "A clean rerun of seeds 0, 1 and 42 on both tasks in a fresh environment matched the first run with 0 differences, and all 6 prediction files were byte-identical.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/findings-derived-a2.json",
+    "results/rerun-a2.json#/matched"
+   ],
+   "checks": [
+    {
+     "pointer": "results/findings-derived-a2.json#/rerun/seeds/0",
+     "display": "0"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/rerun/seeds/1",
+     "display": "1"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/rerun/seeds/2",
+     "display": "42"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/rerun/n_differences",
+     "display": "0"
+    },
+    {
+     "pointer": "results/findings-derived-a2.json#/rerun/rows_csv_identical",
+     "display": "6"
+    }
+   ],
+   "display_values": [
+    "0",
+    "1",
+    "42",
+    "0",
+    "6"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# Numbers shown in the built HTML that are not claim display values, each with its source.
+# NeurIPS 2024, the venue year of the paper (arXiv:2407.20060v1, first page)
+2024
+# arXiv identifier of the paper, in the sources line
+2407.20060
+# 30 tasks in RelBench (paper Table 2)
+30
+# relational deep learning ahead on 11 of the 12 classification tasks (paper Table 6; LightGBM leads only on rel-trial/study-outcome)
+11
+# 5 of 6 development values within 3 paper standard deviations (BASELINE_FIDELITY.md, Verdict)
+6

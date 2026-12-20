@@ -1,0 +1,14 @@
+{
+ "task": "driver-top3",
+ "seed": 17,
+ "exit_code": 0,
+ "seconds": 59.1,
+ "receipt": "results/receipts/a2-main-driver-top3-seed17.json.gz",
+ "pred_dir": "results/extension/a2-main/preds/driver-top3/seed17",
+ "child_peak_gb_so_far": 5.303,
+ "csv": "results/extension/a2-main/preds/driver-top3/seed17/rel-f1__driver-top3.csv",
+ "csv_sha256": "009489e2cfdcd74fed04140306fd9ea4b5796c78b667e92b32c50c4946ddc0e4",
+ "test_auroc_local_labels": 0.7853195547658863,
+ "val_auroc": 0.6961710057157191,
+ "test_auroc_hosted_evaluator": 0.7853195547658863
+}

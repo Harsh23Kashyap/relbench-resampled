@@ -1,0 +1,559 @@
+{
+ "validator": "validate/validate_extension.py",
+ "run": "results/extension/a1-main",
+ "inputs": {
+  "results/extension/a1-main/draws-cluster-20261209-rel-amazon.npy": "b16d598d62c7a12d6d66a5f0cd37b28adf38f589f627c8954d44f912e6833cb1",
+  "results/extension/a1-main/draws-cluster-20261209-rel-avito.npy": "43b490f42b77119b57109d02f20ec867c6be92d200e9aa6498fe363056cf3d4a",
+  "results/extension/a1-main/draws-cluster-20261209-rel-event.npy": "75ae0340e32505e6f1263c5121657365466be4d936373690054213d48c0a3fc4",
+  "results/extension/a1-main/draws-cluster-20261209-rel-f1.npy": "59e17dd024da066064faab9d7f6f0a1fde45212c71577d90f532c473fcb3b59d",
+  "results/extension/a1-main/draws-cluster-20261209-rel-hm.npy": "e3fe87b17287690b9a95b81bb3abdca3d9c8c47fe8fcb21fa39782c80a05a006",
+  "results/extension/a1-main/draws-cluster-20261209-rel-stack.npy": "eb2248e2c71e6cad47b6a4aa9cca08be2c19f71193e3ac3f8d456a1301e06187",
+  "results/extension/a1-main/draws-cluster-20261209-rel-trial.npy": "e590d4c3a24b184de1c4df462f44034bef3c50cac28ed38d57e6e4110d44fd62",
+  "results/extension/a1-main/draws-cluster-20261210-rel-amazon.npy": "98bf2cad50e8759eba2402b656afcf78c68489bfbec34d0d4290121b4994b5e6",
+  "results/extension/a1-main/draws-cluster-20261210-rel-avito.npy": "56fd038e940275e58908ab1a37c3d7b8e62cacfc2ed61da71e5e376bc88ba322",
+  "results/extension/a1-main/draws-cluster-20261210-rel-event.npy": "2ca19a469996df759924d7eeb47355b7ac3a9eda9dbf946429a36c3f0b34dd0b",
+  "results/extension/a1-main/draws-cluster-20261210-rel-f1.npy": "3c7d657e1794b79626f8e5c9f71629fd422e4e5ae3e0f8c0bffd1787dad9079a",
+  "results/extension/a1-main/draws-cluster-20261210-rel-hm.npy": "64f25446f597adaf2895bd83f971951f9db463fd7bb0ff5a0ffca49e7d69bced",
+  "results/extension/a1-main/draws-cluster-20261210-rel-stack.npy": "b94367ac8a86bb58f6a347cdae2c9d11a2b368b3df0c108282eda181eda586c7",
+  "results/extension/a1-main/draws-cluster-20261210-rel-trial.npy": "3f844f2b68bb05b85319f40012bd422dc6eccc6ebcfb2fc2720b86196e739fa5",
+  "results/extension/a1-main/draws-cluster-20261211-rel-amazon.npy": "9d4270cb6ee2aa8a1c378198236bd6389925e967511abf8d5206bfc69f534fd5",
+  "results/extension/a1-main/draws-cluster-20261211-rel-avito.npy": "b70a97c3fbda80e91ab4afbb10c45024ba339a034d57a2c6db101041fdc1b290",
+  "results/extension/a1-main/draws-cluster-20261211-rel-event.npy": "35c45d67107055fc4b68c44f7fe07cc064a7bad5c69ccf4ddd3d932c0821ab7c",
+  "results/extension/a1-main/draws-cluster-20261211-rel-f1.npy": "7d4721db8ea7f911a094608e61a15c01340bfc11265e7b144b6af8dc5fcf899d",
+  "results/extension/a1-main/draws-cluster-20261211-rel-hm.npy": "03139a5fe6b240974c5afef8f9e2ec23717924aa8582473e3ab630da4caa12df",
+  "results/extension/a1-main/draws-cluster-20261211-rel-stack.npy": "340a0bf766caa87db3df9d9a4195dae64a782e2bf34cac4863ec4f3843d53711",
+  "results/extension/a1-main/draws-cluster-20261211-rel-trial.npy": "eb61874258014b0dcfd4af485d54985d837b450abf216ec6e3058d4275c342ad",
+  "results/extension/a1-main/draws-cluster-20261212-rel-amazon.npy": "d85b441fadfae990528e3b2cfffc9da2b17f9ec44f837d599e19d908459298b2",
+  "results/extension/a1-main/draws-cluster-20261212-rel-avito.npy": "356087af68206863061d962d1c38cbce3ba4ed1df560fa2fe614f41e64dfb1e8",
+  "results/extension/a1-main/draws-cluster-20261212-rel-event.npy": "106780ec07b94dbaffd445ac732cacdd2d12ebbb7a7fc9684db5e6b97f50e19a",
+  "results/extension/a1-main/draws-cluster-20261212-rel-f1.npy": "722cd540e77f2c693c5dfc9301a9bfcded23e368415f67d0288cbf561e6673d2",
+  "results/extension/a1-main/draws-cluster-20261212-rel-hm.npy": "b588a95848cb51dd234519342d71d0bff469fe8eae8dbc3cde8310ea533f516e",
+  "results/extension/a1-main/draws-cluster-20261212-rel-stack.npy": "09bf846095192779b7b462be3e89ca93ccfef4bc338ccae2405560221153e50f",
+  "results/extension/a1-main/draws-cluster-20261212-rel-trial.npy": "35e6b379437f3908f5953c9e631c17207d854ddb89bb4529255e2ce35ec565ee",
+  "results/extension/a1-main/draws-cluster-20261213-rel-amazon.npy": "07ecec1befb53c3987998a3704efd766e35feadf699fbd207bb19ba2d310fafb",
+  "results/extension/a1-main/draws-cluster-20261213-rel-avito.npy": "21edf468cf4c9739f476a63cf2482b20ced11a1e3a0c1177df24aa7b681afc96",
+  "results/extension/a1-main/draws-cluster-20261213-rel-event.npy": "c15a955dcaf4ecc24eb1bc087078b9db573d8cbccdcfb6400b353352d19e0a7c",
+  "results/extension/a1-main/draws-cluster-20261213-rel-f1.npy": "c1e338c2880a28421bb54c14cfedf1e004941a065fe9176944c904075c8a8bd4",
+  "results/extension/a1-main/draws-cluster-20261213-rel-hm.npy": "48c358f1fb34e959626e55595d63b71b4d02ed47072f4c1a73cceffd711b2410",
+  "results/extension/a1-main/draws-cluster-20261213-rel-stack.npy": "90168bd2994c739a305ad633d089734e2c4baaa6288c490066a33a8f2c333e01",
+  "results/extension/a1-main/draws-cluster-20261213-rel-trial.npy": "c63eac7f2d9e45ee1a989a7afbad308927787c25d29caae97513c2f2cf621e22",
+  "results/extension/a1-main/draws-cluster-20261214-rel-amazon.npy": "704d944e6bce57925e5284c745c4c221071c24ede8c14682f7ceac76997af9c2",
+  "results/extension/a1-main/draws-cluster-20261214-rel-avito.npy": "f8801ea6ec9fd70aa0239a928b80dc21819bb063ba2177283a3c00aa727b4d48",
+  "results/extension/a1-main/draws-cluster-20261214-rel-event.npy": "f37b6cd80cc07b755cb354f490f137f3614a46771137a866eaa5eca62caeacdf",
+  "results/extension/a1-main/draws-cluster-20261214-rel-f1.npy": "f1882506848b9d48b8867b0c3443295bc80493047de35b6e4ef9aedd944b172e",
+  "results/extension/a1-main/draws-cluster-20261214-rel-hm.npy": "81e9eff7b5af94e85d9e09e8f454bc3e4dbd6a69b101b25b616099fb6593078a",
+  "results/extension/a1-main/draws-cluster-20261214-rel-stack.npy": "3b6a1fc2deb52480fdf901ca3ffdc1be32584baf1f51f3f86ebeddde60b673b9",
+  "results/extension/a1-main/draws-cluster-20261214-rel-trial.npy": "0b9a7c137f7fb2ffca1d0dee9dac38b66706a4c84c720dc7ef142c2cb2454a25",
+  "results/extension/a1-main/draws-row-20261209-rel-amazon.npy": "436b445faf9b960d84b750a99b381648d6215f2d8a3c45a85c4f17793ded1607",
+  "results/extension/a1-main/draws-row-20261209-rel-avito.npy": "b3297bb0708ca4be524fedf3174809eda243382dfe587400afee19d685abf526",
+  "results/extension/a1-main/draws-row-20261209-rel-event.npy": "1485bc60f31391254ba1dc0fab9c9c16728c22aea4c7b1b6fa225a41db4b4e53",
+  "results/extension/a1-main/draws-row-20261209-rel-f1.npy": "d800f786442e05f5484b352872873b71dfde5921bd9b4cef890d25500be7ee3f",
+  "results/extension/a1-main/draws-row-20261209-rel-hm.npy": "ffdf8d6a265dcf61dd31cc050ce5a887003a4f59e508640376ba61db670f6880",
+  "results/extension/a1-main/draws-row-20261209-rel-stack.npy": "c0889e101140b6e9b80c2d97182b6f1bcbd270cd80092ac6b2c2e71e8f6ada0c",
+  "results/extension/a1-main/draws-row-20261209-rel-trial.npy": "78dde6112deb984d50bf19e1ed4b90663c95718a9819254fa7ed68fb8bdcad53",
+  "results/extension/a1-main/endpoints.json": "208deff8f8707ec79cd094bb1b04cbfce28c32857190d0a0dbd7b8c6f3663ba8",
+  "results/extension/a1-main/input-check.json": "1f96124948cba5f5640b4331ce86ebf38bb1a1f3e716008e6254a385ee4388c5",
+  "results/extension/a1-main/rescoring.json": "45fcc33a58b56a9b5a03e29c059cb12298f523301d4d12f503f154b093e8f681",
+  "results/extension/a1-main/run.json": "ad02ff0a700350e9c6a64bb1a3a25f117bf91db1a286b95f3483573cbffe30f5",
+  "environment/inputs.lock.json": "c2eaf7aa62860f51be4f1dc7fa828a9908bb4ae8346646354a55da93c23d253f",
+  "PROTOCOL.md": "dc5300bdd443fe310a69cc7bcd4489e26bd7d86e8067c7fd9905efeb0ac35a2d",
+  "AMENDMENT-1.md": "66d1c04009d4e465aa26b66b528f6eeeff0577b77967cc3e90a64ae60c3bdfa4"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "label file hashes (manifests and test.parquet) match inputs.lock.json",
+   "ok": true,
+   "detail": "31 of 31 match; mismatched: []"
+  },
+  {
+   "name": "prediction zip hashes match inputs.lock.json",
+   "ok": true,
+   "detail": "27 of 27 match; mismatched: []"
+  },
+  {
+   "name": "issue page hashes match inputs.lock.json",
+   "ok": true,
+   "detail": "28 of 28 match; mismatched: []"
+  },
+  {
+   "name": "leaderboard.json hash matches inputs.lock.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cohort: entries with cov 1.0 and a released zip",
+   "ok": true,
+   "detail": "28 entries with cov 1.0 on the classification board; 1 without predictions ([4]); 27 in the cohort"
+  },
+  {
+   "name": "identity: published board mean equals the mean of the 12 task values",
+   "ok": true,
+   "detail": "violations: []"
+  },
+  {
+   "name": "run input-check.json: 27 entries, no mismatches",
+   "ok": true,
+   "detail": "{'entries': 27, 'mismatches': []}"
+  },
+  {
+   "name": "rescoring.json: 324 checks, no excluded entries",
+   "ok": true,
+   "detail": "324 checks; excluded []"
+  },
+  {
+   "name": "membership: every test row predicted once, no extra keys, scores in [0, 1]",
+   "ok": true,
+   "detail": "324 of 324 entry-task files pass; problems: []"
+  },
+  {
+   "name": "split: every test row at or after the dataset test_timestamp",
+   "ok": true,
+   "detail": "problems: []"
+  },
+  {
+   "name": "sklearn AUROC from raw files equals published (and rescoring.json) within 1e-12",
+   "ok": true,
+   "detail": "324 of 324 match; largest absolute difference 0; problems: []"
+  },
+  {
+   "name": "task order recovered from the draws equals endpoints.json tasks",
+   "ok": true,
+   "detail": "recovered ['rel-amazon/user-churn', 'rel-amazon/item-churn', 'rel-avito/user-visits', 'rel-avito/user-clicks', 'rel-event/user-repeat', 'rel-event/user-ignore', 'rel-f1/driver-dnf', 'rel-f1/driver-top3', 'rel-hm/user-churn', 'rel-stack/user-engagement', 'rel-stack/user-badge', 'rel-trial/study-outcome']"
+  },
+  {
+   "name": "draw arrays: 7 keys with the protocol's resample counts, 27 entries, 12 tasks",
+   "ok": true,
+   "detail": "{'cluster-20261209': (10000, 27, 12), 'row-20261209': (10000, 27, 12), 'cluster-20261210': (2000, 27, 12), 'cluster-20261211': (2000, 27, 12), 'cluster-20261212': (2000, 27, 12), 'cluster-20261213': (2000, 27, 12), 'cluster-20261214': (2000, 27, 12)}"
+  },
+  {
+   "name": "draws finite and inside [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "draws centred on the point AUROC (|mean - point| under 4 bootstrap sd for all 324 cells)",
+   "ok": true,
+   "detail": "largest z 0.31; median z 0.01"
+  },
+  {
+   "name": "databases resampled independently (|r| under 0.05 across 21 database pairs x 27 entries)",
+   "ok": true,
+   "detail": "largest |r| 0.0270; median within-database task correlation (shared entity draw) by database: [-0.005, 0.022, 0.054, 0.267, 0.096]"
+  },
+  {
+   "name": "identity: constant-score cells give AUROC 0.5 in every resample of every stream",
+   "ok": true,
+   "detail": "14 constant cells (for example entry 381); violations []"
+  },
+  {
+   "name": "primary endpoint (resolved adjacent board gaps, clustered)",
+   "ok": true,
+   "detail": "recomputed {'resolved_adjacent_gaps': 7, 'of': 26, 'band': 'tiers: hypothesis supported'}; stored {'resolved_adjacent_gaps': 7, 'of': 26, 'band': 'tiers: hypothesis supported'}"
+  },
+  {
+   "name": "board order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "26 board gaps: diff, lo, hi, sd, p, n_used, resolved, Holm within 1e-12",
+   "ok": true,
+   "detail": "problems: []"
+  },
+  {
+   "name": "count: board_gaps_row_resolved",
+   "ok": true,
+   "detail": "recomputed 7; stored 7"
+  },
+  {
+   "name": "count: holm_resolved",
+   "ok": true,
+   "detail": "recomputed 5; stored 5"
+  },
+  {
+   "name": "count: practical_ties",
+   "ok": true,
+   "detail": "recomputed 1; stored 1"
+  },
+  {
+   "name": "count: resolved_excluding_dev_entries",
+   "ok": true,
+   "detail": "recomputed 4; stored 4"
+  },
+  {
+   "name": "count: gaps_excluding_dev_entries",
+   "ok": true,
+   "detail": "recomputed 22; stored 22"
+  },
+  {
+   "name": "count: task_gaps_resolved",
+   "ok": true,
+   "detail": "recomputed 95; stored 95"
+  },
+  {
+   "name": "count: task_gaps_total",
+   "ok": true,
+   "detail": "recomputed 312; stored 312"
+  },
+  {
+   "name": "count: task_gaps_row_resolved",
+   "ok": true,
+   "detail": "recomputed 100; stored 100"
+  },
+  {
+   "name": "count: stability_resolved_counts",
+   "ok": true,
+   "detail": "recomputed {'20261210': 7, '20261211': 7, '20261212': 7, '20261213': 7, '20261214': 7}; stored {'20261210': 7, '20261211': 7, '20261212': 7, '20261213': 7, '20261214': 7}"
+  },
+  {
+   "name": "count: single_class_resamples_primary",
+   "ok": true,
+   "detail": "recomputed {'rel-amazon/user-churn': 0, 'rel-amazon/item-churn': 0, 'rel-avito/user-visits': 0, 'rel-avito/user-clicks': 0, 'rel-event/user-repeat': 0, 'rel-event/user-ignore': 0, 'rel-f1/driver-dnf': 0, 'rel-f1/driver-top3': 0, 'rel-hm/user-churn': 0, 'rel-stack/user-engagement': 0, 'rel-stack/user-badge': 0, 'rel-trial/study-outcome': 0}; stored {'rel-amazon/user-churn': 0, 'rel-amazon/item-churn': 0, 'rel-avito/user-visits': 0, 'rel-avito/user-clicks': 0, 'rel-event/user-repeat': 0, 'rel-event/user-ignore': 0, 'rel-f1/driver-dnf': 0, 'rel-f1/driver-top3': 0, 'rel-hm/user-churn': 0, 'rel-stack/user-engagement': 0, 'rel-stack/user-badge': 0, 'rel-trial/study-outcome': 0}"
+  },
+  {
+   "name": "312 per-task gaps within 1e-12",
+   "ok": true,
+   "detail": "problems: []"
+  },
+  {
+   "name": "GNN (380) minus LightGBM (390) on 12 tasks within 1e-12",
+   "ok": true,
+   "detail": "problems: []"
+  },
+  {
+   "name": "rank intervals and share ranked first for 27 entries",
+   "ok": true,
+   "detail": "problems: []"
+  },
+  {
+   "name": "identity: 26 gap point estimates equal published mean differences",
+   "ok": true,
+   "detail": "largest 2.22e-16"
+  },
+  {
+   "name": "count reconciliation: 26 gaps = 27 - 1; 312 task gaps = 12 x 26; 22 gaps exclude entries 380 and 390",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "second clustered bootstrap (own code, own stream) matches stored clustered draws by sd on rel-event, rel-f1, rel-trial",
+   "ok": true,
+   "detail": "sd ratio over 128 non-constant entry-task cells: median 1.001, range 0.964 to 1.037; 7 constant cells have sd 0 in both, 0 disagree"
+  },
+  {
+   "name": "pairing: sd of the GNN minus LightGBM difference matches the second bootstrap (paired draws) on 5 small tasks",
+   "ok": true,
+   "detail": "ratios [0.991, 0.994, 1.035, 1.028, 1.006]; unpaired sd for comparison in second_bootstrap_small_databases"
+  },
+  {
+   "name": "second row-level bootstrap matches stored row-level draws by sd on the same databases",
+   "ok": true,
+   "detail": "sd ratio over 128 cells: median 0.998, range 0.957 to 1.053"
+  },
+  {
+   "name": "invariance control: shuffled prediction rows accepted",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the draws of entries 380 and 393 (primary clustered stream)",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint (resolved adjacent board gaps, clustered)",
+    "26 board gaps: diff, lo, hi, sd, p, n_used, resolved, Holm within 1e-12",
+    "count: holm_resolved",
+    "count: task_gaps_resolved",
+    "312 per-task gaps within 1e-12",
+    "GNN (380) minus LightGBM (390) on 12 tasks within 1e-12"
+   ],
+   "what": "entry axis positions 0 and 6 exchanged"
+  },
+  {
+   "name": "score change: add 0.01 to one entry's draws on one task (393, rel-amazon/user-churn)",
+   "rejected": true,
+   "failed_checks": [
+    "26 board gaps: diff, lo, hi, sd, p, n_used, resolved, Holm within 1e-12",
+    "312 per-task gaps within 1e-12"
+   ],
+   "what": "one entry, one task, all 10,000 resamples"
+  },
+  {
+   "name": "score change: add 0.01 to every entry's draws on one task (rel-amazon/item-churn), protocol wording",
+   "rejected": true,
+   "failed_checks": [
+    "draws centred on the point AUROC (|mean - point| under 4 bootstrap sd for all 324 cells)"
+   ],
+   "what": "a common shift leaves every paired difference unchanged, so only the centring check can catch it; on a high-variance task such as rel-f1/driver-dnf (bootstrap sd near 0.03) a 0.01 common shift would pass"
+  },
+  {
+   "name": "membership change: move one entry in the board order (443 published mean + 0.02)",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint (resolved adjacent board gaps, clustered)",
+    "board order",
+    "26 board gaps: diff, lo, hi, sd, p, n_used, resolved, Holm within 1e-12",
+    "count: board_gaps_row_resolved",
+    "count: holm_resolved",
+    "count: resolved_excluding_dev_entries"
+   ],
+   "what": "changes which pairs are adjacent"
+  },
+  {
+   "name": "membership change: drop entry 444 from the cohort",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint (resolved adjacent board gaps, clustered)",
+    "board order",
+    "26 board gaps: diff, lo, hi, sd, p, n_used, resolved, Holm within 1e-12",
+    "count: practical_ties",
+    "count: gaps_excluding_dev_entries",
+    "count: task_gaps_total"
+   ],
+   "what": "26 entries, 25 gaps"
+  },
+  {
+   "name": "label flip: one positive test label set to 0 (rel-f1/driver-dnf)",
+   "rejected": true,
+   "failed_checks": [
+    "sklearn AUROC from raw files equals published (and rescoring.json) within 1e-12"
+   ],
+   "what": "sklearn AUROC must leave the published value"
+  },
+  {
+   "name": "membership change: drop one prediction row (380, rel-f1/driver-dnf)",
+   "rejected": true,
+   "failed_checks": [
+    "membership: every test row predicted once, no extra keys, scores in [0, 1]"
+   ],
+   "what": "key bijection must fail"
+  },
+  {
+   "name": "reorder: exchange the scores of a positive and a negative prediction row (390, rel-f1/driver-dnf)",
+   "rejected": true,
+   "failed_checks": [
+    "sklearn AUROC from raw files equals published (and rescoring.json) within 1e-12"
+   ],
+   "what": "keys kept, two different scores swapped"
+  },
+  {
+   "name": "hash: one byte appended to the 380 zip (in memory)",
+   "rejected": true,
+   "failed_checks": [
+    "zip hash"
+   ],
+   "what": ""
+  }
+ ],
+ "invariance_control": {
+  "name": "control: shuffle the row order of one prediction file (keys move with scores)",
+  "accepted": true,
+  "expected": "accepted"
+ },
+ "recomputed": {
+  "primary_endpoint": 7,
+  "of": 26,
+  "band": "tiers: hypothesis supported",
+  "row_level_resolved": 7,
+  "holm_resolved": 5,
+  "practical_ties": 1,
+  "resolved_excluding_dev_entries": 4,
+  "task_gaps_resolved": 95,
+  "task_gaps_row_resolved": 100,
+  "task_gaps_total": 312,
+  "stability_resolved_counts": {
+   "20261210": 7,
+   "20261211": 7,
+   "20261212": 7,
+   "20261213": 7,
+   "20261214": 7
+  },
+  "gnn_vs_lightgbm": [
+   {
+    "task": "rel-amazon/user-churn",
+    "diff": 0.0802305441712785,
+    "lo": 0.077672358575433,
+    "hi": 0.08281590892479541,
+    "resolved": true
+   },
+   {
+    "task": "rel-amazon/item-churn",
+    "diff": 0.18177864136726984,
+    "lo": 0.178822975259392,
+    "hi": 0.18463922807379013,
+    "resolved": true
+   },
+   {
+    "task": "rel-avito/user-visits",
+    "diff": 0.07137239987153099,
+    "lo": 0.06044068079648197,
+    "hi": 0.08227255134830767,
+    "resolved": true
+   },
+   {
+    "task": "rel-avito/user-clicks",
+    "diff": 0.11805816735984331,
+    "lo": 0.08970080519352021,
+    "hi": 0.14673249332759866,
+    "resolved": true
+   },
+   {
+    "task": "rel-event/user-repeat",
+    "diff": -0.003576203208556339,
+    "lo": -0.09052476877244446,
+    "hi": 0.08158855833107967,
+    "resolved": false
+   },
+   {
+    "task": "rel-event/user-ignore",
+    "diff": 0.03057810323189747,
+    "lo": 0.010209308095596146,
+    "hi": 0.05108985775288095,
+    "resolved": true
+   },
+   {
+    "task": "rel-f1/driver-dnf",
+    "diff": 0.0005758063729076612,
+    "lo": -0.07640072212320521,
+    "hi": 0.08171359384092282,
+    "resolved": false
+   },
+   {
+    "task": "rel-f1/driver-top3",
+    "diff": 0.030831939799331187,
+    "lo": -0.18360317857184488,
+    "hi": 0.27555082541971515,
+    "resolved": false
+   },
+   {
+    "task": "rel-hm/user-churn",
+    "diff": 0.14577814098913966,
+    "lo": 0.1395295678970383,
+    "hi": 0.15209442187411,
+    "resolved": true
+   },
+   {
+    "task": "rel-stack/user-engagement",
+    "diff": 0.27816069443826086,
+    "lo": 0.26588971104929193,
+    "hi": 0.2905761533431572,
+    "resolved": true
+   },
+   {
+    "task": "rel-stack/user-badge",
+    "diff": 0.25740647055464283,
+    "lo": 0.2503443024259664,
+    "hi": 0.2646839699048488,
+    "resolved": true
+   },
+   {
+    "task": "rel-trial/study-outcome",
+    "diff": -0.019208649643432274,
+    "lo": -0.05254736410805086,
+    "hi": 0.013799536956332398,
+    "resolved": false
+   }
+  ],
+  "point_aurocs_checked_with_sklearn": 135
+ },
+ "second_bootstrap_small_databases": {
+  "resamples": 2000,
+  "stream": 777001,
+  "tasks": {
+   "rel-event/user-repeat": {
+    "entities": 1958,
+    "rows": 246,
+    "gnn_minus_lgbm_sd_if_unpaired": 0.04565973796135764,
+    "gnn_minus_lgbm_sd_second": 0.043531983494649186,
+    "gnn_minus_lgbm_sd_stored": 0.0439272132495408,
+    "gnn_minus_lgbm_interval_second": [
+     -0.08672380770279316,
+     0.07944748914182552
+    ],
+    "gnn_minus_lgbm_interval_stored": [
+     -0.09052476877244446,
+     0.08158855833107967
+    ],
+    "median_sd_ratio_cluster": 0.9822913766971283,
+    "median_sd_ratio_row": 0.9943572294974593
+   },
+   "rel-event/user-ignore": {
+    "entities": 1958,
+    "rows": 1958,
+    "gnn_minus_lgbm_sd_if_unpaired": 0.02021924457233828,
+    "gnn_minus_lgbm_sd_second": 0.010272146879486688,
+    "gnn_minus_lgbm_sd_stored": 0.010335812751758372,
+    "gnn_minus_lgbm_interval_second": [
+     0.010523027332351168,
+     0.050358000973764035
+    ],
+    "gnn_minus_lgbm_interval_stored": [
+     0.010209308095596146,
+     0.05108985775288095
+    ],
+    "median_sd_ratio_cluster": 1.0049465692699995,
+    "median_sd_ratio_row": 0.994213918858483
+   },
+   "rel-f1/driver-dnf": {
+    "entities": 42,
+    "rows": 702,
+    "gnn_minus_lgbm_sd_if_unpaired": 0.07046783732964583,
+    "gnn_minus_lgbm_sd_second": 0.040977951175135516,
+    "gnn_minus_lgbm_sd_stored": 0.0395900024058116,
+    "gnn_minus_lgbm_interval_second": [
+     -0.08592877929090663,
+     0.08121788827521392
+    ],
+    "gnn_minus_lgbm_interval_stored": [
+     -0.07640072212320521,
+     0.08171359384092282
+    ],
+    "median_sd_ratio_cluster": 1.0092965678306438,
+    "median_sd_ratio_row": 1.0076948136778534
+   },
+   "rel-f1/driver-top3": {
+    "entities": 42,
+    "rows": 726,
+    "gnn_minus_lgbm_sd_if_unpaired": 0.11067891087091755,
+    "gnn_minus_lgbm_sd_second": 0.1204988153090367,
+    "gnn_minus_lgbm_sd_stored": 0.11716262819208188,
+    "gnn_minus_lgbm_interval_second": [
+     -0.1796839027077501,
+     0.2882214274791102
+    ],
+    "gnn_minus_lgbm_interval_stored": [
+     -0.18360317857184488,
+     0.27555082541971515
+    ],
+    "median_sd_ratio_cluster": 1.007221419543378,
+    "median_sd_ratio_row": 0.985598860826525
+   },
+   "rel-trial/study-outcome": {
+    "entities": 825,
+    "rows": 825,
+    "gnn_minus_lgbm_sd_if_unpaired": 0.026810273195880696,
+    "gnn_minus_lgbm_sd_second": 0.01718136217324321,
+    "gnn_minus_lgbm_sd_stored": 0.017073644562412272,
+    "gnn_minus_lgbm_interval_second": [
+     -0.0524729478622443,
+     0.015127785446536047
+    ],
+    "gnn_minus_lgbm_interval_stored": [
+     -0.05254736410805086,
+     0.013799536956332398
+    ],
+    "median_sd_ratio_cluster": 0.9895714583802322,
+    "median_sd_ratio_row": 1.0081605457739908
+   }
+  }
+ },
+ "method_notes": [
+  "percentile intervals use numpy's default linear interpolation at 2.5 and 97.5 over finite resamples",
+  "p_boot is twice the smaller share of resampled differences at or beyond zero, capped at 1; Holm step-down at 0.05",
+  "sd uses ddof 1; ranks are 1 for the highest board mean in each resample",
+  "the second bootstrap uses its own random stream, so it is compared by sd, not draw by draw"
+ ],
+ "seconds": 47.9
+}

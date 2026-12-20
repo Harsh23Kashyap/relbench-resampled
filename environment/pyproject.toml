@@ -1,0 +1,16 @@
+[project]
+name = "study-env"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+    "relbench @ git+https://github.com/stanford-star/relbench@19d501374de5468567066bea08ec15320f8f07ae",
+    "numpy==2.2.6",
+    "pandas==2.2.3",
+    "pyarrow==19.0.1",
+    "scikit-learn==1.6.1",
+    "scipy==1.15.3",
+    "pytest==8.3.5",
+]
+
+[tool.uv]
+package = false

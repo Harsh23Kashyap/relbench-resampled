@@ -1,0 +1,135 @@
+{
+  "paper": {
+    "title": "RelBench: A Benchmark for Deep Learning on Relational Databases",
+    "version": "arXiv 2407.20060v1 (29 Jul 2024; the only arXiv version)",
+    "url": "https://arxiv.org/abs/2407.20060v1",
+    "pdf_sha256": "dfdf17512348ad59baafd2f8aeb3892855e92218ba14227d4db9f31eb06593a8"
+  },
+  "depth": "full",
+  "pages_total": 33,
+  "pages_read": 33,
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Overview and Design",
+    "3 Relational Deep Learning Implementation",
+    "4 RelBench Datasets",
+    "5 Predictive Tasks (5.1, 5.2, 5.3)",
+    "6 Expert Data Scientist User Study (6.1)",
+    "7 Related Work",
+    "8 Conclusion",
+    "Acknowledgments",
+    "References",
+    "A Additional Task Information",
+    "B Experiment Details and Additional Results (B.1, B.2, B.3)",
+    "C User Study Additional Details (C.1, C.2)",
+    "D Dataset Origins and Licenses",
+    "E Additional Training Table Statistics",
+    "F Dataset Schema",
+    "G Broader Impact"
+  ],
+  "figures_total": 18,
+  "figures_inspected": [
+    "Figure 1 (page 2, pipeline diagram, viewed as image)",
+    "Figure 2 (page 4, rel-trial schema thumbnail, viewed as image)",
+    "Figure 3 (page 9, RDL vs data scientist AUROC and normalized MAE bars, viewed as image)",
+    "Figure 4 (page 10, hours of human labor bars, viewed as image)",
+    "Figure 5 (page 11, lines of code bars, viewed as image)",
+    "Figure 6 (page 19, pkey-fkey vs randomly permuted edges, viewed as image)",
+    "Figure 7 (page 19, with vs without node features, viewed as image)",
+    "Figure 8 (page 20, GloVe vs BERT vs no text embedding, viewed as image)",
+    "Figure 9 (page 20, with vs without time embedding, viewed as image)",
+    "Figure 10 (page 22, rel-hm EDA plots, viewed as image)",
+    "Figure 11 (page 23, SHAP top 30 features for rel-hm user-churn, viewed as image)",
+    "Figures 12 to 18 (pages 28 to 32, database diagrams for rel-amazon, rel-stack, rel-f1, rel-trial, rel-hm, rel-event, rel-avito, viewed as one stitched image and read through text extraction)"
+  ],
+  "code": {
+    "repo": "https://github.com/stanford-star/relbench",
+    "commit": "19d501374de5468567066bea08ec15320f8f07ae",
+    "license": "Apache-2.0",
+    "files_read": [
+      {
+        "path": "relbench/metrics.py",
+        "lines": 72
+      },
+      {
+        "path": "relbench/base/task_base.py",
+        "lines": 325
+      },
+      {
+        "path": "relbench/base/task_entity.py",
+        "lines": 155
+      },
+      {
+        "path": "relbench/submit.py (lines 1 to 777: task lists, CSV validation, alignment, evaluate_task, evaluate_submission)",
+        "lines": 777
+      },
+      {
+        "path": "relbench/hf.py",
+        "lines": 171
+      },
+      {
+        "path": "examples/gnn_entity.py",
+        "lines": 267
+      },
+      {
+        "path": "examples/lightgbm_entity.py",
+        "lines": 145
+      },
+      {
+        "path": "examples/model.py",
+        "lines": 160
+      },
+      {
+        "path": "leaderboard/README.md",
+        "lines": 113
+      },
+      {
+        "path": "leaderboard/leaderboard.json (36 entries, parsed)",
+        "lines": 0
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "path": "relbench/submit.py lines 778 to 1339",
+      "reason": "terminal report formatting, zip packaging and GitHub or Hugging Face upload; no effect on scores"
+    },
+    {
+      "path": ".github/scripts/leaderboard_submission.py",
+      "reason": "CI wrapper that downloads issue attachments and calls evaluate_submission; only its function list was read"
+    },
+    {
+      "path": "relbench/modeling/graph.py, loader.py, nn.py, utils.py",
+      "reason": "GNN training internals; the planned reproduction re-scores released predictions and does not retrain"
+    },
+    {
+      "path": "relbench/load.py, schema.py, validate.py, manifest.py, base/database.py, base/dataset.py, base/table.py",
+      "reason": "dataset loading and manifest checks; the evaluator path needs only the hosted test.parquet and task manifest"
+    },
+    {
+      "path": "relbench/base/task_recommendation.py, task_autocomplete.py and the recommendation and autocomplete examples",
+      "reason": "not the classification board this study uses"
+    },
+    {
+      "path": "provenance/, byod/, test/, tutorials/",
+      "reason": "database construction and repository tests, outside the evaluator path"
+    }
+  ],
+  "companion_sources": [
+    {
+      "title": "Relational Deep Learning: Graph Representation Learning on Relational Databases",
+      "version": "arXiv 2312.04615v1",
+      "pages_total": 21,
+      "pages_read": 0,
+      "note": "downloaded for its first-page affiliations only; not part of pages_read"
+    }
+  ],
+  "open_questions": [
+    "The NeurIPS 2024 camera-ready version was not located; arXiv v1 is the version read, and table values could differ in the camera-ready.",
+    "The leaderboard runs on RelBench v3 data (Hugging Face revision 21d7284df2a9621c71f21bc4a1a30b7e8effb8dd). v3 lists bug fixes, and the hosted driver-dnf manifest has num_eval_timestamps 40 and a known leakage note (issue 402). How many test rows differ from the paper's Table 2 (702 for driver-dnf) is unchecked.",
+    "The leaderboard GNN is one default-flag run (seed 42). The paper reports means over 5 runs and used rel-trial-specific hyperparameters (learning rate 0.0001, mean aggregation, 64 neighbors, 20 epochs). Which leaderboard numbers match the paper, and why driver-top3 differs (0.6801 against 75.54), is open.",
+    "The paper's 'statistically different' bolding in Tables 6 to 8 does not name the test used.",
+    "Whether the released CSVs re-score exactly with the evaluator is unrun: the scout-stage check waited about 26 minutes (12:57 to 13:23) for a free heavy-job slot and was stopped before it started."
+  ]
+}

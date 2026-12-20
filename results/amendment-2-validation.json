@@ -1,0 +1,4344 @@
+{
+ "validator": "validate/validate_amendment2.py",
+ "run": "a2-main",
+ "inputs": {
+  "results/extension/a2-main/progress.jsonl": "55bab715e2862a180a001f7c6b10522011a5f5047bc9371ba42dfe647ce62dd7",
+  "results/extension-run-a2-main.json": "2594b85211d182e340ee0f508748b470db888dc7ed8ca9014827f9cfeb92c5f9",
+  "AMENDMENT-2.md": "28db75cff6dadad82267d8139f28772ce578fec7a0295d1ad18a2a8107b903b5",
+  "results/amendment-2-freeze.json": "2e6e4ace0416d5402db9bca92335e52b173e373c2ce5545f91b68963ae3d074f",
+  "environment/inputs.lock.json": "c2eaf7aa62860f51be4f1dc7fa828a9908bb4ae8346646354a55da93c23d253f",
+  "results/extension/a1-main/rescoring.json": "45fcc33a58b56a9b5a03e29c059cb12298f523301d4d12f503f154b093e8f681",
+  "results/extension/a1-main/draws-cluster-20261209-rel-f1.npy": "59e17dd024da066064faab9d7f6f0a1fde45212c71577d90f532c473fcb3b59d",
+  "results/extension/a2-main/summary.json": "4164612403c180eccce7527fb94e9d09a3c83b61698b7cfb1b4a86329f8656f3",
+  "results/extension/a2-main/preds/driver-dnf/seed0/rel-f1__driver-dnf.csv": "39a6416c1e79fbefba28a257bb9cf9a67b61d65145daa3eb408a00965219e3ff",
+  "results/receipts/a2-main-driver-dnf-seed0.json.gz": "aca32b74eaf85a3d83441aadd80917cee7fb9e8d212f95c9034c1b9f3e7f1ef2",
+  "results/extension/a2-main/preds/driver-dnf/seed1/rel-f1__driver-dnf.csv": "c07b7640db32a579a827b13057ff0d05433bb8437d4ec41c4dcfbfafd83bc5f1",
+  "results/receipts/a2-main-driver-dnf-seed1.json.gz": "2821a06ce44d8c75f1e5c89c8211132c034c4b209eddc7a73af0b2c95968a64b",
+  "results/extension/a2-main/preds/driver-dnf/seed10/rel-f1__driver-dnf.csv": "1f1a2ccb76aa1ba679c04dea06c07cae716b31e89d222731ccbf2f33fe830bda",
+  "results/receipts/a2-main-driver-dnf-seed10.json.gz": "fa9d9b6f2bbabc00b55d54a7b311604544f6e2593e54a86f211e1b0aa9596133",
+  "results/extension/a2-main/preds/driver-dnf/seed11/rel-f1__driver-dnf.csv": "eba1229464370fcbf8261378ff14b1f9a1c2f57f210e2cb908ac0763a75a69db",
+  "results/receipts/a2-main-driver-dnf-seed11.json.gz": "6b196ea8fd710b2b752c3fd5e5aa0676ac56a8382edab99aaefc2425eff4c56b",
+  "results/extension/a2-main/preds/driver-dnf/seed12/rel-f1__driver-dnf.csv": "da439876e0f1b9df29c78aceb7f7a37573d51d89b5eb92b8c123483f4b5e0fd1",
+  "results/receipts/a2-main-driver-dnf-seed12.json.gz": "f872f2f76cdb7dbdd57f989fa6e9ae68109da950f7a5e57855105f5d311100d9",
+  "results/extension/a2-main/preds/driver-dnf/seed13/rel-f1__driver-dnf.csv": "462f6d828339e7a7f143650a906fc302cd2a8bcfdec84d8879875552fc5c177d",
+  "results/receipts/a2-main-driver-dnf-seed13.json.gz": "c804fc2205028258060c15d8f7a32f34328eb630c207776448ab2dfb64defce3",
+  "results/extension/a2-main/preds/driver-dnf/seed14/rel-f1__driver-dnf.csv": "e601968c7274f762ac49f07ee7bd7059550fdb1e2e62213cbf123506b9ece642",
+  "results/receipts/a2-main-driver-dnf-seed14.json.gz": "158a10c05f96425438100f388445bf11c7ea9ae4446e7b2371d93c952d487dcb",
+  "results/extension/a2-main/preds/driver-dnf/seed15/rel-f1__driver-dnf.csv": "cbebdff7a9f6e8ea656e6eb133309366f4c16efd4cb2cc02c60328eb63ca0756",
+  "results/receipts/a2-main-driver-dnf-seed15.json.gz": "12648d8fe3508a2ac022fe9abe486aff853f10d6cdf8436d787f46da9cf092bd",
+  "results/extension/a2-main/preds/driver-dnf/seed16/rel-f1__driver-dnf.csv": "de0a8416878a6d67f480a2b170568d8b9fb031179b4435c82ad727c9ff844e27",
+  "results/receipts/a2-main-driver-dnf-seed16.json.gz": "dfbfc25aa2400093e937781527b3c2cf96ac8dbe4e7a6eb41024d83615fcf770",
+  "results/extension/a2-main/preds/driver-dnf/seed17/rel-f1__driver-dnf.csv": "356f7ffb803586f89d1e0ae9e9162b175addab5c0fb04253fd8d34b1d7532cb9",
+  "results/receipts/a2-main-driver-dnf-seed17.json.gz": "a07decd18949834f167675d2c887a537ac84a977ff0cae37d0bd5ec166387f94",
+  "results/extension/a2-main/preds/driver-dnf/seed18/rel-f1__driver-dnf.csv": "d6171ca819b85df9f8ba0560b8d18c700ecdec7cc1044466b4fb39e6ae24b96f",
+  "results/receipts/a2-main-driver-dnf-seed18.json.gz": "3ff292a24cf7a20940259109cc090ab0f340fcbf7a7da3756a2a73bad80bf48a",
+  "results/extension/a2-main/preds/driver-dnf/seed19/rel-f1__driver-dnf.csv": "792c0ca0f8526c8012f6e059d17c5cb24d6e0764004275d7bc6701ca18844b74",
+  "results/receipts/a2-main-driver-dnf-seed19.json.gz": "2163f6c7a6ea8c79b3f55e5c1e4f2e0f95c459de79d7c632c8199661652892fa",
+  "results/extension/a2-main/preds/driver-dnf/seed2/rel-f1__driver-dnf.csv": "cc8f0430e22b91e73a0529ac9bb81ff575101ef3d2eb6d611c586adbac93a304",
+  "results/receipts/a2-main-driver-dnf-seed2.json.gz": "459dea0f740334d2cbb629479d9a14aa7ce4d228fa3b15ffda8b320e7b8cb1fa",
+  "results/extension/a2-main/preds/driver-dnf/seed3/rel-f1__driver-dnf.csv": "224df23d334981cb30b2f001c82cc6690ad7ee33b71011e8a2976a8512eff663",
+  "results/receipts/a2-main-driver-dnf-seed3.json.gz": "969154191ba6f98aa36fc8b33ce7a2eab4bd8b4505a63b5d8a7c0bfeafec42f0",
+  "results/extension/a2-main/preds/driver-dnf/seed4/rel-f1__driver-dnf.csv": "600d6d9d879c35829d2410fea1bea3912cdff80384e5e2fcbbf3e747581cc2fa",
+  "results/receipts/a2-main-driver-dnf-seed4.json.gz": "c22fc4a012342b681c799c3ef0c1f77dfcd9ae62eda5f0e052932670a8826b4c",
+  "results/extension/a2-main/preds/driver-dnf/seed42/rel-f1__driver-dnf.csv": "04ef1a663eaae9b5fbbcf2f38b51ff91fc2c7e87f9206b26ddfa31505b8566fa",
+  "results/receipts/a2-main-driver-dnf-seed42.json.gz": "20c257b7cb320c674e35e8f6830b1085a4de822fcb5f18413c039a137f0bdd40",
+  "results/extension/a2-main/preds/driver-dnf/seed5/rel-f1__driver-dnf.csv": "404845564b69897a26623882953fc6f1df2df52e3b9528c1d7d6f1882c7b597c",
+  "results/receipts/a2-main-driver-dnf-seed5.json.gz": "9a84d08aac14fcd45b5d2cff979efcdae9cbba52d9ac34fad0f07a274441d12b",
+  "results/extension/a2-main/preds/driver-dnf/seed6/rel-f1__driver-dnf.csv": "8c3dc24a203e307b8acc668a6149c1851d6641ce7148481575e7d4ab6a4b49a8",
+  "results/receipts/a2-main-driver-dnf-seed6.json.gz": "a0fdcba2b92273d82655bac45dfa787639b977231a7854846c8c4e0c826d8d1a",
+  "results/extension/a2-main/preds/driver-dnf/seed7/rel-f1__driver-dnf.csv": "43704cae57d9f4336a8c66ccfc2dab112c6e03eaaa1d034c917f4c44aa5d5103",
+  "results/receipts/a2-main-driver-dnf-seed7.json.gz": "3baad012d0cf88a39328a82690b66057f28ffd16daf7b39b2fabd24cde2afece",
+  "results/extension/a2-main/preds/driver-dnf/seed8/rel-f1__driver-dnf.csv": "e4507373dee1db923073828994211133148e3d129ff70703aa85294a483d6a2a",
+  "results/receipts/a2-main-driver-dnf-seed8.json.gz": "615e218dd7e3ff3c87a2385d010963cc996e475bf0d1066068d3daa3d0dcdd31",
+  "results/extension/a2-main/preds/driver-dnf/seed9/rel-f1__driver-dnf.csv": "e1525fc93e19fe94de7662adbd0f52be8c4dc2d64e8db0b2dd5785628cc45e8e",
+  "results/receipts/a2-main-driver-dnf-seed9.json.gz": "85213fff6feb78e139ca10fd3f7885eadc5f068e95db0c7a904aafef8ea9678f",
+  "results/extension/a2-main/preds/driver-top3/seed0/rel-f1__driver-top3.csv": "fa200a8aea95d4ad3b1e9c00acbaff765a8fb17175847f94b9b7bbb58991890b",
+  "results/receipts/a2-main-driver-top3-seed0.json.gz": "cf708955fbaf73250e9c448dfe7f018bff5ea0c48eec585f5a6bf905158ce314",
+  "results/extension/a2-main/preds/driver-top3/seed1/rel-f1__driver-top3.csv": "99e5fdba16bef426f3e73e2f1444d0d016eafd3e10d17042b72b645942d880b2",
+  "results/receipts/a2-main-driver-top3-seed1.json.gz": "55d56d6ededcc01ebc0b41504446ec08c61617bcb049d897e64b86087b01f1a7",
+  "results/extension/a2-main/preds/driver-top3/seed10/rel-f1__driver-top3.csv": "7c522b8ea3d61149b2d739c8c313fd78f01cd0b2fe80c4e0179e750fd2ad90ef",
+  "results/receipts/a2-main-driver-top3-seed10.json.gz": "1c21c156da2511ce46ce61bb4f6f902d2c26e295d794e1930bf5417d670f6636",
+  "results/extension/a2-main/preds/driver-top3/seed11/rel-f1__driver-top3.csv": "09e9a37340ac2d06b6157890500ecaa4546e2528b02377e2b696e00b334c9336",
+  "results/receipts/a2-main-driver-top3-seed11.json.gz": "3f70da46abe158dd58751c9fac4a4b51cfd8482765370a6ff9f43845d53dc72c",
+  "results/extension/a2-main/preds/driver-top3/seed12/rel-f1__driver-top3.csv": "8e4cc4e357a9ac39b835fe73d478536074d62c3ea1cd86ccb1f4733bcdd981bb",
+  "results/receipts/a2-main-driver-top3-seed12.json.gz": "18b9ee37f897f32b5928167a90181503dd4cf209077bc72896cc6b43c493b0a6",
+  "results/extension/a2-main/preds/driver-top3/seed13/rel-f1__driver-top3.csv": "26574b47dbfe0fd2a9310f2b9394780c7eea5b90cbe3cd84f9ca492a24b124d3",
+  "results/receipts/a2-main-driver-top3-seed13.json.gz": "144f23167d8e12b690204d96c388412d61a799cd609ad5192b627ba33f512c5f",
+  "results/extension/a2-main/preds/driver-top3/seed14/rel-f1__driver-top3.csv": "b508bb9436f295427825c7c7ee3115ddbdc72fe548c4a307fa71aded806bfbc2",
+  "results/receipts/a2-main-driver-top3-seed14.json.gz": "7634ac95ddbb3b632f9f9101bc47a27f73dc7a7e43144a208d687f184f89e2ea",
+  "results/extension/a2-main/preds/driver-top3/seed15/rel-f1__driver-top3.csv": "bdf00d53ada7a8c261a4ed214115d66df8cff2661faaa57bc1064502f7a39fd4",
+  "results/receipts/a2-main-driver-top3-seed15.json.gz": "5ad4cfdf113e9cec5e08b520fd67106d397b7fd7b4757ee1399603c1f802b6d5",
+  "results/extension/a2-main/preds/driver-top3/seed16/rel-f1__driver-top3.csv": "e24a9adbd145418f2586fbdae4469858c2d3c67e15593fbf253ecbc0564f941f",
+  "results/receipts/a2-main-driver-top3-seed16.json.gz": "3344453734c957653d922cfb0470c20daae3c043913b3f3b745295cdb0f375f8",
+  "results/extension/a2-main/preds/driver-top3/seed17/rel-f1__driver-top3.csv": "009489e2cfdcd74fed04140306fd9ea4b5796c78b667e92b32c50c4946ddc0e4",
+  "results/receipts/a2-main-driver-top3-seed17.json.gz": "111c1ea364471c79ee289603b96405ffeddc38c371fd57c5ae611aeccc9dd69e",
+  "results/extension/a2-main/preds/driver-top3/seed18/rel-f1__driver-top3.csv": "f1d395121430a374e16d33d6b4b923b2d858b932891232d5bf0b9d4669dd4682",
+  "results/receipts/a2-main-driver-top3-seed18.json.gz": "17e2297e904ff5fbe89e15bf39a7f885f34852ba8a2cd9b47287e6225daab831",
+  "results/extension/a2-main/preds/driver-top3/seed19/rel-f1__driver-top3.csv": "3038aa1f8c14c74b49d341cccb04ed8675c472d99cd2a427da1cdf38e6e3cf46",
+  "results/receipts/a2-main-driver-top3-seed19.json.gz": "a63ede711b403c3bc1b44593f5ee6db149721f423da5415a21569b48c8635054",
+  "results/extension/a2-main/preds/driver-top3/seed2/rel-f1__driver-top3.csv": "765df6be92ba13fb70367896366c3507dd51d7cdb516d3792c719481b7db0354",
+  "results/receipts/a2-main-driver-top3-seed2.json.gz": "5946eeba6bd7ec8974b0714cda7b27b8fa1651848ab105860bcd21c3c7778f6b",
+  "results/extension/a2-main/preds/driver-top3/seed3/rel-f1__driver-top3.csv": "c72f93254c83a1fa94216abb463e307dc93781036940680e4c41ba36f1bc648e",
+  "results/receipts/a2-main-driver-top3-seed3.json.gz": "84a88740b8c4fa6a1132a493009be26bdf15aaddbba965417e47f932b36d7285",
+  "results/extension/a2-main/preds/driver-top3/seed4/rel-f1__driver-top3.csv": "df850fd379b9bf115dfdd222825de93fa51e1fc1680f63c3803d17944834bd56",
+  "results/receipts/a2-main-driver-top3-seed4.json.gz": "c01858193df3a57869dcaffaa35fe547adbeb7ab004dfd29ac8fb9b1c98d56e0",
+  "results/extension/a2-main/preds/driver-top3/seed42/rel-f1__driver-top3.csv": "321a491675f7eac7624e4af5ea09cfee13ab3cf91f7b73a20704ce8a706bf1bf",
+  "results/receipts/a2-main-driver-top3-seed42.json.gz": "90017747ae85f135506694657cd50cb6eb4750064600209f2aaadf7391317947",
+  "results/extension/a2-main/preds/driver-top3/seed5/rel-f1__driver-top3.csv": "94d1707e890b18b1d466fc069d2e1acbd048575f9fe447d0d6a2ed612b6987bd",
+  "results/receipts/a2-main-driver-top3-seed5.json.gz": "35dcebb234753149f19f2aa0e504373438222951cde57190e4436723502c0e3a",
+  "results/extension/a2-main/preds/driver-top3/seed6/rel-f1__driver-top3.csv": "b1b03c6162f076ed95c7177cc1b932052504b23e96afcdfe3c91147a3320f7a2",
+  "results/receipts/a2-main-driver-top3-seed6.json.gz": "ecbce3a7d95fc223a721bb3dc6ba13a081a7a159811d7ebf429a47d30b9c13b4",
+  "results/extension/a2-main/preds/driver-top3/seed7/rel-f1__driver-top3.csv": "30167d2671730565e0c5b5f2362e12be5b3dab14eeed99a9782cd213becc8224",
+  "results/receipts/a2-main-driver-top3-seed7.json.gz": "b4e832abea875349b596ddd45760e1f5714d42d43502496d50b853215f5f8e19",
+  "results/extension/a2-main/preds/driver-top3/seed8/rel-f1__driver-top3.csv": "ed33d69819ec8fb33fbac3a271b70e951c6964b9208e863f438d8dff749f0646",
+  "results/receipts/a2-main-driver-top3-seed8.json.gz": "0f4c28375f9dc58bbf878d56a3dfb52f2fd643905b4f654872f1df707b1626c6",
+  "results/extension/a2-main/preds/driver-top3/seed9/rel-f1__driver-top3.csv": "ea0ee2d5ff0084926b68c19a673985918e8163ed6b2455a7702ca271ce6a342b",
+  "results/receipts/a2-main-driver-top3-seed9.json.gz": "852300a459586837dc865f631d150e31ebf25679a42a69be0b6279c0a6198cc8",
+  "cache/datasets/relbench-v1-eval/rel-f1/tasks/driver-top3/test.parquet": "267ba330f19b15c2f357681d9c35a4f8558830f6a39a657381785dc0ec31a9b8",
+  "cache/datasets/relbench-v1-eval/rel-f1/tasks/driver-dnf/test.parquet": "3f982f9218530b82bd165767b45b113171e474eb73dea44b084b42bb27e10032",
+  "cache/datasets/relbench-submissions/issue380-gnn-classification.zip": "ef9c6b8c94fdb70297df79be234169c57f6769d7a13aa11959400642f9c66530"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "seal intact: results/freeze.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact: results/amendment-1-freeze.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact: results/amendment-2-freeze.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "label hash: driver-top3",
+   "ok": true,
+   "detail": "267ba330f19b15c2f357681d9c35a4f8558830f6a39a657381785dc0ec31a9b8"
+  },
+  {
+   "name": "label hash: driver-dnf",
+   "ok": true,
+   "detail": "3f982f9218530b82bd165767b45b113171e474eb73dea44b084b42bb27e10032"
+  },
+  {
+   "name": "every training call started after the amendment-2 seal",
+   "ok": true,
+   "detail": "first start 7.2 s after the seal"
+  },
+  {
+   "name": "one done record per (task, seed)",
+   "ok": true,
+   "detail": "42 records"
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed0.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed1.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed10.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed11.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed12.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed13.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed14.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed15.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed16.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed17.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed18.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed19.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed2.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed3.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed4.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed42.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed5.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed6.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed7.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed8.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-dnf__seed9.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed0.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed1.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed10.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed11.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed12.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed13.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed14.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed15.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed16.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed17.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed18.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed19.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed2.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed3.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed4.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed42.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed5.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed6.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed7.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed8.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "done file name matches its record: driver-top3__seed9.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed membership: 0 to 19 and 42 on both tasks",
+   "ok": true,
+   "detail": "missing [], extra []"
+  },
+  {
+   "name": "driver-dnf seed 0: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed0/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 0: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 0: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed0.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 0: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 0 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed0"
+  },
+  {
+   "name": "driver-dnf seed 0: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 0: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 0: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 0: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 0: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 0: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 0: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 0: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 0: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7199677938808373, recorded 0.7199677938808373"
+  },
+  {
+   "name": "driver-dnf seed 0: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7251156462585033"
+  },
+  {
+   "name": "driver-dnf seed 0: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7199677938808373"
+  },
+  {
+   "name": "driver-dnf seed 1: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed1/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 1: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 1: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed1.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 1: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 1 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed1"
+  },
+  {
+   "name": "driver-dnf seed 1: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 1: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 1: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 1: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 1: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 1: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 1: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 1: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 1: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.719645732689211, recorded 0.719645732689211"
+  },
+  {
+   "name": "driver-dnf seed 1: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7166984126984127"
+  },
+  {
+   "name": "driver-dnf seed 1: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.719645732689211"
+  },
+  {
+   "name": "driver-dnf seed 10: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed10/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 10: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 10: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed10.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 10: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 10 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed10"
+  },
+  {
+   "name": "driver-dnf seed 10: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 10: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 10: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 10: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 10: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 10: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 10: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 10: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 10: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.755618991850876, recorded 0.755618991850876"
+  },
+  {
+   "name": "driver-dnf seed 10: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.6892154195011337"
+  },
+  {
+   "name": "driver-dnf seed 10: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.755618991850876"
+  },
+  {
+   "name": "driver-dnf seed 11: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed11/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 11: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 11: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed11.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 11: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 11 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed11"
+  },
+  {
+   "name": "driver-dnf seed 11: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 11: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 11: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 11: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 11: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 11: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 11: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 11: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 11: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7203093739325623, recorded 0.7203093739325623"
+  },
+  {
+   "name": "driver-dnf seed 11: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.6967074829931972"
+  },
+  {
+   "name": "driver-dnf seed 11: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7203093739325623"
+  },
+  {
+   "name": "driver-dnf seed 12: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed12/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 12: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 12: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed12.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 12: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 12 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed12"
+  },
+  {
+   "name": "driver-dnf seed 12: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 12: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 12: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 12: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 12: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 12: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 12: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 12: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 12: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7233055189576929, recorded 0.7233055189576929"
+  },
+  {
+   "name": "driver-dnf seed 12: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7440544217687075"
+  },
+  {
+   "name": "driver-dnf seed 12: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7233055189576929"
+  },
+  {
+   "name": "driver-dnf seed 13: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed13/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 13: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 13: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed13.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 13: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 13 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed13"
+  },
+  {
+   "name": "driver-dnf seed 13: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 13: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 13: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 13: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 13: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 13: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 13: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 13: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 13: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7250426975064655, recorded 0.7250426975064655"
+  },
+  {
+   "name": "driver-dnf seed 13: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7240272108843537"
+  },
+  {
+   "name": "driver-dnf seed 13: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7250426975064655"
+  },
+  {
+   "name": "driver-dnf seed 14: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed14/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 14: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 14: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed14.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 14: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 14 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed14"
+  },
+  {
+   "name": "driver-dnf seed 14: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 14: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 14: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 14: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 14: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 14: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 14: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 14: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 14: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7305567754843119, recorded 0.7305567754843119"
+  },
+  {
+   "name": "driver-dnf seed 14: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7167437641723355"
+  },
+  {
+   "name": "driver-dnf seed 14: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7305567754843119"
+  },
+  {
+   "name": "driver-dnf seed 15: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed15/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 15: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 15: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed15.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 15: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 15 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed15"
+  },
+  {
+   "name": "driver-dnf seed 15: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 15: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 15: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 15: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 15: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 15: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 15: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 15: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 15: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7224174108232079, recorded 0.7224174108232079"
+  },
+  {
+   "name": "driver-dnf seed 15: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.717532879818594"
+  },
+  {
+   "name": "driver-dnf seed 15: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7224174108232079"
+  },
+  {
+   "name": "driver-dnf seed 16: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed16/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 16: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 16: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed16.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 16: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 16 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed16"
+  },
+  {
+   "name": "driver-dnf seed 16: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 16: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 16: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 16: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 16: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 16: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 16: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 16: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 16: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7149221685453571, recorded 0.7149221685453571"
+  },
+  {
+   "name": "driver-dnf seed 16: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7048163265306122"
+  },
+  {
+   "name": "driver-dnf seed 16: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7149221685453571"
+  },
+  {
+   "name": "driver-dnf seed 17: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed17/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 17: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 17: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed17.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 17: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 17 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed17"
+  },
+  {
+   "name": "driver-dnf seed 17: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 17: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 17: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 17: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 17: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 17: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 17: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 17: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 17: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7354267310789051, recorded 0.7354267310789051"
+  },
+  {
+   "name": "driver-dnf seed 17: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.6991201814058956"
+  },
+  {
+   "name": "driver-dnf seed 17: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7354267310789051"
+  },
+  {
+   "name": "driver-dnf seed 18: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed18/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 18: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 18: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed18.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 18: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 18 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed18"
+  },
+  {
+   "name": "driver-dnf seed 18: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 18: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 18: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 18: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 18: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 18: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 18: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 18: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 18: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7391548333577319, recorded 0.7391548333577319"
+  },
+  {
+   "name": "driver-dnf seed 18: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7403537414965986"
+  },
+  {
+   "name": "driver-dnf seed 18: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7391548333577319"
+  },
+  {
+   "name": "driver-dnf seed 19: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed19/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 19: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 19: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed19.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 19: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 19 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed19"
+  },
+  {
+   "name": "driver-dnf seed 19: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 19: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 19: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 19: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 19: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 19: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 19: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 19: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 19: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.720328892792661, recorded 0.720328892792661"
+  },
+  {
+   "name": "driver-dnf seed 19: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7236462585034014"
+  },
+  {
+   "name": "driver-dnf seed 19: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.720328892792661"
+  },
+  {
+   "name": "driver-dnf seed 2: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed2/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 2: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 2: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed2.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 2: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 2 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed2"
+  },
+  {
+   "name": "driver-dnf seed 2: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 2: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 2: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 2: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 2: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 2: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 2: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 2: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 2: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.721256038647343, recorded 0.721256038647343"
+  },
+  {
+   "name": "driver-dnf seed 2: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7377233560090704"
+  },
+  {
+   "name": "driver-dnf seed 2: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.721256038647343"
+  },
+  {
+   "name": "driver-dnf seed 3: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed3/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 3: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 3: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed3.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 3: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 3 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed3"
+  },
+  {
+   "name": "driver-dnf seed 3: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 3: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 3: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 3: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 3: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 3: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 3: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 3: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 3: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7194407846581761, recorded 0.7194407846581761"
+  },
+  {
+   "name": "driver-dnf seed 3: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7133968253968255"
+  },
+  {
+   "name": "driver-dnf seed 3: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7194407846581761"
+  },
+  {
+   "name": "driver-dnf seed 4: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed4/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 4: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 4: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed4.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 4: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 4 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed4"
+  },
+  {
+   "name": "driver-dnf seed 4: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 4: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 4: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 4: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 4: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 4: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 4: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 4: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 4: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.6905040745620457, recorded 0.6905040745620457"
+  },
+  {
+   "name": "driver-dnf seed 4: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.720907029478458"
+  },
+  {
+   "name": "driver-dnf seed 4: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.6905040745620457"
+  },
+  {
+   "name": "driver-dnf seed 42: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed42/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 42: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 42: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed42.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 42: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 42 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed42"
+  },
+  {
+   "name": "driver-dnf seed 42: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 42: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 42: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 42: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 42: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 42: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 42: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 42: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 42: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7283121065729761, recorded 0.7283121065729761"
+  },
+  {
+   "name": "driver-dnf seed 42: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7144489795918367"
+  },
+  {
+   "name": "driver-dnf seed 42: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7283121065729761"
+  },
+  {
+   "name": "driver-dnf seed 5: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed5/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 5: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 5: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed5.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 5: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 5 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed5"
+  },
+  {
+   "name": "driver-dnf seed 5: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 5: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 5: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 5: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 5: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 5: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 5: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 5: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 5: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7403454838237447, recorded 0.7403454838237447"
+  },
+  {
+   "name": "driver-dnf seed 5: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7211065759637187"
+  },
+  {
+   "name": "driver-dnf seed 5: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7403454838237447"
+  },
+  {
+   "name": "driver-dnf seed 6: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed6/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 6: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 6: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed6.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 6: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 6 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed6"
+  },
+  {
+   "name": "driver-dnf seed 6: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 6: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 6: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 6: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 6: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 6: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 6: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 6: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 6: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7343043966232372, recorded 0.7343043966232372"
+  },
+  {
+   "name": "driver-dnf seed 6: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7315736961451247"
+  },
+  {
+   "name": "driver-dnf seed 6: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7343043966232372"
+  },
+  {
+   "name": "driver-dnf seed 7: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed7/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 7: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 7: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed7.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 7: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 7 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed7"
+  },
+  {
+   "name": "driver-dnf seed 7: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 7: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 7: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 7: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 7: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 7: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 7: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 7: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 7: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7269555457961255, recorded 0.7269555457961255"
+  },
+  {
+   "name": "driver-dnf seed 7: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7220136054421769"
+  },
+  {
+   "name": "driver-dnf seed 7: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7269555457961255"
+  },
+  {
+   "name": "driver-dnf seed 8: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed8/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 8: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 8: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed8.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 8: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 8 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed8"
+  },
+  {
+   "name": "driver-dnf seed 8: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 8: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 8: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 8: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 8: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 8: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 8: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 8: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 8: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7204264870931537, recorded 0.7204264870931537"
+  },
+  {
+   "name": "driver-dnf seed 8: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.6903401360544217"
+  },
+  {
+   "name": "driver-dnf seed 8: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7204264870931537"
+  },
+  {
+   "name": "driver-dnf seed 9: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-dnf/seed9/rel-f1__driver-dnf.csv"
+  },
+  {
+   "name": "driver-dnf seed 9: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 9: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-dnf-seed9.json.gz"
+  },
+  {
+   "name": "driver-dnf seed 9: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-dnf --seed 9 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-dnf/seed9"
+  },
+  {
+   "name": "driver-dnf seed 9: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-dnf seed 9: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 9: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 9: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'did_not_finish']"
+  },
+  {
+   "name": "driver-dnf seed 9: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-dnf seed 9: key bijection with the test table",
+   "ok": true,
+   "detail": "702 predictions, 702 test rows, 702 matched"
+  },
+  {
+   "name": "driver-dnf seed 9: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-dnf seed 9: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf seed 9: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.734089689162153, recorded 0.734089689162153"
+  },
+  {
+   "name": "driver-dnf seed 9: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7064489795918367"
+  },
+  {
+   "name": "driver-dnf seed 9: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.734089689162153"
+  },
+  {
+   "name": "driver-top3 seed 0: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed0/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 0: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 0: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed0.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 0: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 0 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed0"
+  },
+  {
+   "name": "driver-top3 seed 0: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 0: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 0: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 0: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 0: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 0: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 0: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 0: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 0: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7529329535953178, recorded 0.7529329535953178"
+  },
+  {
+   "name": "driver-top3 seed 0: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.6709430040672983"
+  },
+  {
+   "name": "driver-top3 seed 0: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7529329535953178"
+  },
+  {
+   "name": "driver-top3 seed 1: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed1/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 1: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 1: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed1.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 1: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 1 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed1"
+  },
+  {
+   "name": "driver-top3 seed 1: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 1: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 1: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 1: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 1: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 1: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 1: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 1: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 1: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7983316785117056, recorded 0.7983316785117056"
+  },
+  {
+   "name": "driver-top3 seed 1: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7537044668613714"
+  },
+  {
+   "name": "driver-top3 seed 1: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7983316785117056"
+  },
+  {
+   "name": "driver-top3 seed 10: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed10/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 10: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 10: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed10.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 10: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 10 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed10"
+  },
+  {
+   "name": "driver-top3 seed 10: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 10: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 10: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 10: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 10: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 10: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 10: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 10: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 10: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7722159803511707, recorded 0.7722159803511707"
+  },
+  {
+   "name": "driver-top3 seed 10: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7446202361541632"
+  },
+  {
+   "name": "driver-top3 seed 10: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7722159803511707"
+  },
+  {
+   "name": "driver-top3 seed 11: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed11/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 11: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 11: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed11.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 11: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 11 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed11"
+  },
+  {
+   "name": "driver-top3 seed 11: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 11: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 11: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 11: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 11: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 11: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 11: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 11: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 11: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7579888691471569, recorded 0.7579888691471569"
+  },
+  {
+   "name": "driver-top3 seed 11: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7438139434878429"
+  },
+  {
+   "name": "driver-top3 seed 11: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7579888691471569"
+  },
+  {
+   "name": "driver-top3 seed 12: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed12/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 12: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 12: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed12.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 12: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 12 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed12"
+  },
+  {
+   "name": "driver-top3 seed 12: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 12: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 12: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 12: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 12: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 12: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 12: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 12: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 12: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7320560723244145, recorded 0.7320560723244145"
+  },
+  {
+   "name": "driver-top3 seed 12: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.6811739621221622"
+  },
+  {
+   "name": "driver-top3 seed 12: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7320560723244145"
+  },
+  {
+   "name": "driver-top3 seed 13: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed13/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 13: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 13: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed13.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 13: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 13 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed13"
+  },
+  {
+   "name": "driver-top3 seed 13: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 13: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 13: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 13: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 13: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 13: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 13: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 13: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 13: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7696684260033445, recorded 0.7696684260033445"
+  },
+  {
+   "name": "driver-top3 seed 13: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7717475049721382"
+  },
+  {
+   "name": "driver-top3 seed 13: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7696684260033445"
+  },
+  {
+   "name": "driver-top3 seed 14: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed14/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 14: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 14: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed14.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 14: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 14 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed14"
+  },
+  {
+   "name": "driver-top3 seed 14: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 14: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 14: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 14: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 14: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 14: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 14: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 14: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 14: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7608238398829432, recorded 0.7608238398829432"
+  },
+  {
+   "name": "driver-top3 seed 14: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7506495135367579"
+  },
+  {
+   "name": "driver-top3 seed 14: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7608238398829432"
+  },
+  {
+   "name": "driver-top3 seed 15: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed15/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 15: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 15: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed15.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 15: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 15 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed15"
+  },
+  {
+   "name": "driver-top3 seed 15: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 15: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 15: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 15: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 15: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 15: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 15: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 15: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 15: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.8113046091137125, recorded 0.8113046091137125"
+  },
+  {
+   "name": "driver-top3 seed 15: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7384386590457077"
+  },
+  {
+   "name": "driver-top3 seed 15: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.8113046091137125"
+  },
+  {
+   "name": "driver-top3 seed 16: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed16/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 16: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 16: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed16.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 16: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 16 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed16"
+  },
+  {
+   "name": "driver-top3 seed 16: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 16: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 16: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 16: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 16: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 16: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 16: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 16: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 16: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7443104619565217, recorded 0.7443104619565217"
+  },
+  {
+   "name": "driver-top3 seed 16: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.6638834638332946"
+  },
+  {
+   "name": "driver-top3 seed 16: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7443104619565217"
+  },
+  {
+   "name": "driver-top3 seed 17: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed17/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 17: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 17: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed17.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 17: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 17 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed17"
+  },
+  {
+   "name": "driver-top3 seed 17: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 17: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 17: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 17: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 17: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 17: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 17: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 17: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 17: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7853195547658863, recorded 0.7853195547658863"
+  },
+  {
+   "name": "driver-top3 seed 17: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.6961710057157191"
+  },
+  {
+   "name": "driver-top3 seed 17: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7853195547658863"
+  },
+  {
+   "name": "driver-top3 seed 18: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed18/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 18: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 18: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed18.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 18: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 18 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed18"
+  },
+  {
+   "name": "driver-top3 seed 18: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 18: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 18: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 18: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 18: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 18: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 18: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 18: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 18: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.8323513273411371, recorded 0.8323513273411371"
+  },
+  {
+   "name": "driver-top3 seed 18: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.6629696654781316"
+  },
+  {
+   "name": "driver-top3 seed 18: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.8323513273411371"
+  },
+  {
+   "name": "driver-top3 seed 19: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed19/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 19: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 19: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed19.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 19: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 19 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed19"
+  },
+  {
+   "name": "driver-top3 seed 19: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 19: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 19: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 19: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 19: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 19: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 19: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 19: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 19: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7557809887123745, recorded 0.7557809887123745"
+  },
+  {
+   "name": "driver-top3 seed 19: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.6462166956334772"
+  },
+  {
+   "name": "driver-top3 seed 19: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7557809887123745"
+  },
+  {
+   "name": "driver-top3 seed 2: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed2/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 2: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 2: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed2.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 2: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 2 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed2"
+  },
+  {
+   "name": "driver-top3 seed 2: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 2: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 2: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 2: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 2: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 2: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 2: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 2: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 2: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7834774770066891, recorded 0.7834774770066891"
+  },
+  {
+   "name": "driver-top3 seed 2: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7437601906434215"
+  },
+  {
+   "name": "driver-top3 seed 2: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7834774770066891"
+  },
+  {
+   "name": "driver-top3 seed 3: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed3/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 3: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 3: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed3.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 3: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 3 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed3"
+  },
+  {
+   "name": "driver-top3 seed 3: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 3: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 3: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 3: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 3: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 3: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 3: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 3: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 3: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7610851275083612, recorded 0.7610851275083612"
+  },
+  {
+   "name": "driver-top3 seed 3: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7735213488380427"
+  },
+  {
+   "name": "driver-top3 seed 3: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7610851275083612"
+  },
+  {
+   "name": "driver-top3 seed 4: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed4/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 4: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 4: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed4.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 4: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 4 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed4"
+  },
+  {
+   "name": "driver-top3 seed 4: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 4: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 4: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 4: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 4: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 4: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 4: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 4: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 4: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7867305079431438, recorded 0.7867305079431438"
+  },
+  {
+   "name": "driver-top3 seed 4: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7644908709752557"
+  },
+  {
+   "name": "driver-top3 seed 4: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7867305079431438"
+  },
+  {
+   "name": "driver-top3 seed 42: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed42/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 42: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 42: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed42.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 42: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 42 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed42"
+  },
+  {
+   "name": "driver-top3 seed 42: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 42: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 42: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 42: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 42: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 42: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 42: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 42: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 42: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.8060396634615383, recorded 0.8060396634615383"
+  },
+  {
+   "name": "driver-top3 seed 42: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7243195785776997"
+  },
+  {
+   "name": "driver-top3 seed 42: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.8060396634615383"
+  },
+  {
+   "name": "driver-top3 seed 5: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed5/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 5: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 5: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed5.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 5: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 5 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed5"
+  },
+  {
+   "name": "driver-top3 seed 5: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 5: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 5: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 5: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 5: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 5: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 5: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 5: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 5: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7695900397157192, recorded 0.7695900397157192"
+  },
+  {
+   "name": "driver-top3 seed 5: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7915285517191952"
+  },
+  {
+   "name": "driver-top3 seed 5: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7695900397157192"
+  },
+  {
+   "name": "driver-top3 seed 6: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed6/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 6: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 6: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed6.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 6: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 6 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed6"
+  },
+  {
+   "name": "driver-top3 seed 6: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 6: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 6: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 6: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 6: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 6: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 6: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 6: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 6: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7562709030100334, recorded 0.7562709030100334"
+  },
+  {
+   "name": "driver-top3 seed 6: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.6923187185321891"
+  },
+  {
+   "name": "driver-top3 seed 6: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7562709030100334"
+  },
+  {
+   "name": "driver-top3 seed 7: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed7/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 7: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 7: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed7.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 7: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 7 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed7"
+  },
+  {
+   "name": "driver-top3 seed 7: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 7: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 7: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 7: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 7: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 7: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 7: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 7: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 7: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7928315739966555, recorded 0.7928315739966555"
+  },
+  {
+   "name": "driver-top3 seed 7: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7935890774220136"
+  },
+  {
+   "name": "driver-top3 seed 7: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7928315739966555"
+  },
+  {
+   "name": "driver-top3 seed 8: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed8/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 8: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 8: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed8.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 8: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 8 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed8"
+  },
+  {
+   "name": "driver-top3 seed 8: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 8: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 8: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 8: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 8: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 8: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 8: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 8: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 8: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7781864025919732, recorded 0.7781864025919732"
+  },
+  {
+   "name": "driver-top3 seed 8: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.8083173567934636"
+  },
+  {
+   "name": "driver-top3 seed 8: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7781864025919732"
+  },
+  {
+   "name": "driver-top3 seed 9: CSV present",
+   "ok": true,
+   "detail": "results/extension/a2-main/preds/driver-top3/seed9/rel-f1__driver-top3.csv"
+  },
+  {
+   "name": "driver-top3 seed 9: CSV sha256 equals the done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 9: receipt present",
+   "ok": true,
+   "detail": "results/receipts/a2-main-driver-top3-seed9.json.gz"
+  },
+  {
+   "name": "driver-top3 seed 9: receipt command is the unmodified default-flag call",
+   "ok": true,
+   "detail": "examples/gnn_entity.py --dataset rel-f1 --task driver-top3 --seed 9 --cache_dir ../../cache/datasets/relbench-gnn-examples-cache --pred_dir ./results/extension/a2-main/preds/driver-top3/seed9"
+  },
+  {
+   "name": "driver-top3 seed 9: receipt cwd is the pinned relbench checkout",
+   "ok": true,
+   "detail": "../../cache/src/stanford-star__relbench"
+  },
+  {
+   "name": "driver-top3 seed 9: receipt return code 0 and done record agrees",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 9: stdout.txt equals the receipt's stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 9: columns",
+   "ok": true,
+   "detail": "['driverId', 'date', 'qualifying']"
+  },
+  {
+   "name": "driver-top3 seed 9: no duplicate keys",
+   "ok": true,
+   "detail": "0 duplicate prediction keys"
+  },
+  {
+   "name": "driver-top3 seed 9: key bijection with the test table",
+   "ok": true,
+   "detail": "726 predictions, 726 test rows, 726 matched"
+  },
+  {
+   "name": "driver-top3 seed 9: test split",
+   "ok": true,
+   "detail": "earliest 2010-03-02"
+  },
+  {
+   "name": "driver-top3 seed 9: finite scores",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3 seed 9: recomputed test AUROC equals the done record",
+   "ok": true,
+   "detail": "recomputed 0.7645341241638796, recorded 0.7645341241638796"
+  },
+  {
+   "name": "driver-top3 seed 9: validation AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7188726236763362"
+  },
+  {
+   "name": "driver-top3 seed 9: hosted-evaluator AUROC parsed from stdout equals the done record",
+   "ok": true,
+   "detail": "0.7645341241638796"
+  },
+  {
+   "name": "driver-top3: every seed gives a different prediction file",
+   "ok": true,
+   "detail": "21 distinct of 21"
+  },
+  {
+   "name": "driver-dnf: every seed gives a different prediction file",
+   "ok": true,
+   "detail": "21 distinct of 21"
+  },
+  {
+   "name": "failed attempts: every seed_failed directory is kept",
+   "ok": true,
+   "detail": "0 seed_failed events, 0 attempt directories, missing []"
+  },
+  {
+   "name": "summary present (run_end with complete true)",
+   "ok": true,
+   "detail": "summary.json"
+  },
+  {
+   "name": "summary says complete",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "summary seed lists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3: leaderboard threshold is the released file's AUROC (to the 4 decimals quoted)",
+   "ok": true,
+   "detail": "summary 0.6801, released 0.6801120923913044"
+  },
+  {
+   "name": "driver-top3: summary values are the 20 primary AUROCs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3: summary n_seeds",
+   "ok": true,
+   "detail": "summary 20, recomputed 20"
+  },
+  {
+   "name": "driver-top3: summary mean",
+   "ok": true,
+   "detail": "summary 0.773289545882107, recomputed 0.773289545882107"
+  },
+  {
+   "name": "driver-top3: summary sd",
+   "ok": true,
+   "detail": "summary 0.023607775812894017, recomputed 0.023607775812894017"
+  },
+  {
+   "name": "driver-top3: summary ci95",
+   "ok": true,
+   "detail": "summary [0.7622407666981411, 0.7843383250660728], recomputed [np.float64(0.7622407666981411), np.float64(0.7843383250660728)]"
+  },
+  {
+   "name": "driver-top3: summary paper_mean",
+   "ok": true,
+   "detail": "summary 0.7554, recomputed 0.7554000000000001"
+  },
+  {
+   "name": "driver-top3: summary paper_sd",
+   "ok": true,
+   "detail": "summary 0.0063, recomputed 0.0063"
+  },
+  {
+   "name": "driver-top3: summary outcome",
+   "ok": true,
+   "detail": "summary above the paper, recomputed above the paper"
+  },
+  {
+   "name": "driver-top3: summary min",
+   "ok": true,
+   "detail": "summary 0.7320560723244145, recomputed 0.7320560723244145"
+  },
+  {
+   "name": "driver-top3: summary max",
+   "ok": true,
+   "detail": "summary 0.8323513273411371, recomputed 0.8323513273411371"
+  },
+  {
+   "name": "driver-top3: summary seeds_at_or_below_leaderboard_file",
+   "ok": true,
+   "detail": "summary 0, recomputed 0"
+  },
+  {
+   "name": "driver-top3: summary gap_points",
+   "ok": true,
+   "detail": "summary -1.7889545882107005, recomputed -1.7889545882106894"
+  },
+  {
+   "name": "driver-top3: seed 42 reported apart and equal to its done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf: leaderboard threshold is the released file's AUROC (to the 4 decimals quoted)",
+   "ok": true,
+   "detail": "summary 0.7260674376616405, released 0.7260674376616405"
+  },
+  {
+   "name": "driver-dnf: summary values are the 20 primary AUROCs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf: summary n_seeds",
+   "ok": true,
+   "detail": "summary 20, recomputed 20"
+  },
+  {
+   "name": "driver-dnf: summary mean",
+   "ok": true,
+   "detail": "summary 0.7257009710632899, recomputed 0.7257009710632899"
+  },
+  {
+   "name": "driver-dnf: summary sd",
+   "ok": true,
+   "detail": "summary 0.012857268194855434, recomputed 0.012857268194855432"
+  },
+  {
+   "name": "driver-dnf: summary ci95",
+   "ok": true,
+   "detail": "summary [0.7196835843208931, 0.7317183578056867], recomputed [np.float64(0.7196835843208931), np.float64(0.7317183578056867)]"
+  },
+  {
+   "name": "driver-dnf: summary paper_mean",
+   "ok": true,
+   "detail": "summary 0.7262, recomputed 0.7262000000000001"
+  },
+  {
+   "name": "driver-dnf: summary paper_sd",
+   "ok": true,
+   "detail": "summary 0.0027, recomputed 0.0027"
+  },
+  {
+   "name": "driver-dnf: summary outcome",
+   "ok": true,
+   "detail": "summary consistent with the paper, recomputed consistent with the paper"
+  },
+  {
+   "name": "driver-dnf: summary min",
+   "ok": true,
+   "detail": "summary 0.6905040745620457, recomputed 0.6905040745620457"
+  },
+  {
+   "name": "driver-dnf: summary max",
+   "ok": true,
+   "detail": "summary 0.755618991850876, recomputed 0.755618991850876"
+  },
+  {
+   "name": "driver-dnf: summary seeds_at_or_below_leaderboard_file",
+   "ok": true,
+   "detail": "summary 12, recomputed 12"
+  },
+  {
+   "name": "driver-dnf: summary gap_points",
+   "ok": true,
+   "detail": "summary 0.04990289367100553, recomputed 0.049902893671016635"
+  },
+  {
+   "name": "driver-dnf: seed 42 reported apart and equal to its done record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3: interval centred on the mean",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-top3: min <= mean <= max",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf: interval centred on the mean",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "driver-dnf: min <= mean <= max",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run record results/extension-run-a2-main.json present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run record: ran, exit code 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "run record: every listed output exists",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "run record: every done record's receipt is listed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run record: 42 receipts",
+   "ok": true,
+   "detail": "42"
+  },
+  {
+   "name": "sealed draw axes: entry order and rel-f1 columns centre on the rescored points",
+   "ok": true,
+   "detail": "{'entry_order': 'first appearance in rescoring.json', 'columns': ['driver-dnf', 'driver-top3'], 'max_abs_mean_minus_point': 0.01076304441786824, 'same_with_columns_swapped': 0.2589592341615662}"
+  }
+ ],
+ "n_checks": 724,
+ "n_failed": 0,
+ "corruption_tests": [
+  {
+   "name": "reorder: exchange the recorded test AUROCs of seeds 3 and 4 (driver-top3)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-top3 seed 3: recomputed test AUROC equals the done record",
+    "driver-top3 seed 4: recomputed test AUROC equals the done record"
+   ]
+  },
+  {
+   "name": "reorder: shuffle the score column of one prediction CSV (driver-dnf seed 5)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-dnf seed 5: CSV sha256 equals the done record",
+    "driver-dnf seed 5: recomputed test AUROC equals the done record",
+    "driver-dnf: summary values are the 20 primary AUROCs",
+    "driver-dnf: summary mean",
+    "driver-dnf: summary sd",
+    "driver-dnf: summary ci95"
+   ]
+  },
+  {
+   "name": "score change: one recorded test AUROC plus 0.0005 (driver-dnf seed 0)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-dnf seed 0: recomputed test AUROC equals the done record"
+   ]
+  },
+  {
+   "name": "score change: one prediction score set to 0.99 in a CSV (driver-top3 seed 2, first row)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-top3 seed 2: CSV sha256 equals the done record",
+    "driver-top3 seed 2: recomputed test AUROC equals the done record",
+    "driver-top3: summary values are the 20 primary AUROCs",
+    "driver-top3: summary mean",
+    "driver-top3: summary sd",
+    "driver-top3: summary ci95"
+   ]
+  },
+  {
+   "name": "score change: summary mean plus 0.0001 (driver-top3)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-top3: summary mean"
+   ]
+  },
+  {
+   "name": "membership change: seed 42 counted among the primary seeds of driver-dnf in the summary",
+   "rejected": true,
+   "failing_checks": [
+    "driver-dnf: summary values are the 20 primary AUROCs",
+    "driver-dnf: summary n_seeds",
+    "driver-dnf: summary mean",
+    "driver-dnf: summary sd"
+   ]
+  },
+  {
+   "name": "membership change: drop the done record of seed 7 (driver-dnf)",
+   "rejected": true,
+   "failing_checks": [
+    "seed membership: 0 to 19 and 42 on both tasks",
+    "driver-dnf: summary values are the 20 primary AUROCs",
+    "driver-dnf: summary n_seeds",
+    "driver-dnf: summary mean",
+    "driver-dnf: summary sd",
+    "driver-dnf: summary ci95"
+   ]
+  },
+  {
+   "name": "membership change: drop one prediction row (driver-top3 seed 9)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-top3 seed 9: CSV sha256 equals the done record",
+    "driver-top3 seed 9: key bijection with the test table",
+    "driver-top3 seed 9: recomputed test AUROC equals the done record",
+    "driver-top3: summary values are the 20 primary AUROCs",
+    "driver-top3: summary mean",
+    "driver-top3: summary sd"
+   ]
+  },
+  {
+   "name": "membership change: duplicate one prediction row (driver-dnf seed 11)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-dnf seed 11: CSV sha256 equals the done record",
+    "driver-dnf seed 11: no duplicate keys",
+    "driver-dnf seed 11: key bijection with the test table",
+    "driver-dnf seed 11: recomputed test AUROC equals the done record",
+    "driver-dnf: summary values are the 20 primary AUROCs",
+    "driver-dnf: summary mean"
+   ]
+  },
+  {
+   "name": "label flip: one positive test label set to 0 (driver-top3)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-top3 seed 0: recomputed test AUROC equals the done record",
+    "driver-top3 seed 1: recomputed test AUROC equals the done record",
+    "driver-top3 seed 10: recomputed test AUROC equals the done record",
+    "driver-top3 seed 11: recomputed test AUROC equals the done record",
+    "driver-top3 seed 12: recomputed test AUROC equals the done record",
+    "driver-top3 seed 13: recomputed test AUROC equals the done record"
+   ]
+  },
+  {
+   "name": "label flip: one negative test label set to 1 (driver-dnf)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-dnf seed 0: recomputed test AUROC equals the done record",
+    "driver-dnf seed 1: recomputed test AUROC equals the done record",
+    "driver-dnf seed 10: recomputed test AUROC equals the done record",
+    "driver-dnf seed 11: recomputed test AUROC equals the done record",
+    "driver-dnf seed 12: recomputed test AUROC equals the done record",
+    "driver-dnf seed 13: recomputed test AUROC equals the done record"
+   ]
+  },
+  {
+   "name": "split: one prediction row dated before the test cutoff (driver-top3 seed 13)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-top3 seed 13: CSV sha256 equals the done record",
+    "driver-top3 seed 13: key bijection with the test table",
+    "driver-top3 seed 13: test split",
+    "driver-top3 seed 13: recomputed test AUROC equals the done record",
+    "driver-top3: summary values are the 20 primary AUROCs",
+    "driver-top3: summary mean"
+   ]
+  },
+  {
+   "name": "hash: one byte appended to a prediction CSV (driver-dnf seed 15)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-dnf seed 15: CSV sha256 equals the done record"
+   ]
+  },
+  {
+   "name": "outcome: summary outcome string changed (driver-dnf)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-dnf: summary outcome"
+   ]
+  },
+  {
+   "name": "receipt: return code set to 1 in one receipt (driver-top3 seed 17)",
+   "rejected": true,
+   "failing_checks": [
+    "driver-top3 seed 17: receipt return code 0 and done record agrees"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": {
+   "driver-top3": {
+    "n_seeds": 20,
+    "mean": 0.773289545882107,
+    "sd": 0.023607775812894017,
+    "ci95": [
+     0.7622407666981411,
+     0.7843383250660728
+    ],
+    "paper_mean": 0.7554000000000001,
+    "paper_sd": 0.0063,
+    "gap_points": -1.7889545882106894,
+    "outcome": "above the paper",
+    "min": 0.7320560723244145,
+    "max": 0.8323513273411371,
+    "seeds_at_or_below_leaderboard_file": 0,
+    "seeds_at_or_below_exact_released_auroc": 0
+   },
+   "driver-dnf": {
+    "n_seeds": 20,
+    "mean": 0.7257009710632899,
+    "sd": 0.012857268194855432,
+    "ci95": [
+     0.7196835843208931,
+     0.7317183578056867
+    ],
+    "paper_mean": 0.7262000000000001,
+    "paper_sd": 0.0027,
+    "gap_points": 0.049902893671016635,
+    "outcome": "consistent with the paper",
+    "min": 0.6905040745620457,
+    "max": 0.755618991850876,
+    "seeds_at_or_below_leaderboard_file": 12,
+    "seeds_at_or_below_exact_released_auroc": 12
+   }
+  },
+  "per_seed": [
+   {
+    "task": "driver-dnf",
+    "seed": 0,
+    "test_auroc": 0.7199677938808373,
+    "val_auroc": 0.7251156462585033,
+    "hosted_minus_local": 0.0,
+    "seconds": 269.1,
+    "child_peak_gb_so_far": 5.028
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 1,
+    "test_auroc": 0.719645732689211,
+    "val_auroc": 0.7166984126984127,
+    "hosted_minus_local": 0.0,
+    "seconds": 271.5,
+    "child_peak_gb_so_far": 5.039
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 10,
+    "test_auroc": 0.755618991850876,
+    "val_auroc": 0.6892154195011337,
+    "hosted_minus_local": 0.0,
+    "seconds": 257.0,
+    "child_peak_gb_so_far": 5.133
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 11,
+    "test_auroc": 0.7203093739325623,
+    "val_auroc": 0.6967074829931972,
+    "hosted_minus_local": 0.0,
+    "seconds": 268.9,
+    "child_peak_gb_so_far": 5.133
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 12,
+    "test_auroc": 0.7233055189576929,
+    "val_auroc": 0.7440544217687075,
+    "hosted_minus_local": 0.0,
+    "seconds": 255.8,
+    "child_peak_gb_so_far": 5.133
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 13,
+    "test_auroc": 0.7250426975064655,
+    "val_auroc": 0.7240272108843537,
+    "hosted_minus_local": 0.0,
+    "seconds": 251.0,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 14,
+    "test_auroc": 0.7305567754843119,
+    "val_auroc": 0.7167437641723355,
+    "hosted_minus_local": 0.0,
+    "seconds": 252.1,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 15,
+    "test_auroc": 0.7224174108232079,
+    "val_auroc": 0.717532879818594,
+    "hosted_minus_local": 0.0,
+    "seconds": 236.4,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 16,
+    "test_auroc": 0.7149221685453571,
+    "val_auroc": 0.7048163265306122,
+    "hosted_minus_local": 0.0,
+    "seconds": 238.3,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 17,
+    "test_auroc": 0.7354267310789051,
+    "val_auroc": 0.6991201814058956,
+    "hosted_minus_local": 0.0,
+    "seconds": 244.6,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 18,
+    "test_auroc": 0.7391548333577319,
+    "val_auroc": 0.7403537414965986,
+    "hosted_minus_local": 0.0,
+    "seconds": 239.0,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 19,
+    "test_auroc": 0.720328892792661,
+    "val_auroc": 0.7236462585034014,
+    "hosted_minus_local": 0.0,
+    "seconds": 240.3,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 2,
+    "test_auroc": 0.721256038647343,
+    "val_auroc": 0.7377233560090704,
+    "hosted_minus_local": 0.0,
+    "seconds": 253.2,
+    "child_peak_gb_so_far": 5.104
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 3,
+    "test_auroc": 0.7194407846581761,
+    "val_auroc": 0.7133968253968255,
+    "hosted_minus_local": 0.0,
+    "seconds": 247.2,
+    "child_peak_gb_so_far": 5.104
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 4,
+    "test_auroc": 0.6905040745620457,
+    "val_auroc": 0.720907029478458,
+    "hosted_minus_local": 0.0,
+    "seconds": 254.1,
+    "child_peak_gb_so_far": 5.104
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 42,
+    "test_auroc": 0.7283121065729761,
+    "val_auroc": 0.7144489795918367,
+    "hosted_minus_local": 0.0,
+    "seconds": 238.8,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 5,
+    "test_auroc": 0.7403454838237447,
+    "val_auroc": 0.7211065759637187,
+    "hosted_minus_local": 0.0,
+    "seconds": 332.6,
+    "child_peak_gb_so_far": 5.104
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 6,
+    "test_auroc": 0.7343043966232372,
+    "val_auroc": 0.7315736961451247,
+    "hosted_minus_local": 0.0,
+    "seconds": 439.7,
+    "child_peak_gb_so_far": 5.104
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 7,
+    "test_auroc": 0.7269555457961255,
+    "val_auroc": 0.7220136054421769,
+    "hosted_minus_local": 0.0,
+    "seconds": 389.2,
+    "child_peak_gb_so_far": 5.133
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 8,
+    "test_auroc": 0.7204264870931537,
+    "val_auroc": 0.6903401360544217,
+    "hosted_minus_local": 0.0,
+    "seconds": 249.4,
+    "child_peak_gb_so_far": 5.133
+   },
+   {
+    "task": "driver-dnf",
+    "seed": 9,
+    "test_auroc": 0.734089689162153,
+    "val_auroc": 0.7064489795918367,
+    "hosted_minus_local": 0.0,
+    "seconds": 266.9,
+    "child_peak_gb_so_far": 5.133
+   },
+   {
+    "task": "driver-top3",
+    "seed": 0,
+    "test_auroc": 0.7529329535953178,
+    "val_auroc": 0.6709430040672983,
+    "hosted_minus_local": 0.0,
+    "seconds": 60.1,
+    "child_peak_gb_so_far": 5.028
+   },
+   {
+    "task": "driver-top3",
+    "seed": 1,
+    "test_auroc": 0.7983316785117056,
+    "val_auroc": 0.7537044668613714,
+    "hosted_minus_local": 0.0,
+    "seconds": 61.6,
+    "child_peak_gb_so_far": 5.039
+   },
+   {
+    "task": "driver-top3",
+    "seed": 10,
+    "test_auroc": 0.7722159803511707,
+    "val_auroc": 0.7446202361541632,
+    "hosted_minus_local": 0.0,
+    "seconds": 72.5,
+    "child_peak_gb_so_far": 5.133
+   },
+   {
+    "task": "driver-top3",
+    "seed": 11,
+    "test_auroc": 0.7579888691471569,
+    "val_auroc": 0.7438139434878429,
+    "hosted_minus_local": 0.0,
+    "seconds": 60.7,
+    "child_peak_gb_so_far": 5.133
+   },
+   {
+    "task": "driver-top3",
+    "seed": 12,
+    "test_auroc": 0.7320560723244145,
+    "val_auroc": 0.6811739621221622,
+    "hosted_minus_local": 0.0,
+    "seconds": 58.1,
+    "child_peak_gb_so_far": 5.133
+   },
+   {
+    "task": "driver-top3",
+    "seed": 13,
+    "test_auroc": 0.7696684260033445,
+    "val_auroc": 0.7717475049721382,
+    "hosted_minus_local": 0.0,
+    "seconds": 60.3,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-top3",
+    "seed": 14,
+    "test_auroc": 0.7608238398829432,
+    "val_auroc": 0.7506495135367579,
+    "hosted_minus_local": 0.0,
+    "seconds": 57.2,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-top3",
+    "seed": 15,
+    "test_auroc": 0.8113046091137125,
+    "val_auroc": 0.7384386590457077,
+    "hosted_minus_local": 0.0,
+    "seconds": 57.3,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-top3",
+    "seed": 16,
+    "test_auroc": 0.7443104619565217,
+    "val_auroc": 0.6638834638332946,
+    "hosted_minus_local": 0.0,
+    "seconds": 56.9,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-top3",
+    "seed": 17,
+    "test_auroc": 0.7853195547658863,
+    "val_auroc": 0.6961710057157191,
+    "hosted_minus_local": 0.0,
+    "seconds": 59.1,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-top3",
+    "seed": 18,
+    "test_auroc": 0.8323513273411371,
+    "val_auroc": 0.6629696654781316,
+    "hosted_minus_local": 0.0,
+    "seconds": 57.1,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-top3",
+    "seed": 19,
+    "test_auroc": 0.7557809887123745,
+    "val_auroc": 0.6462166956334772,
+    "hosted_minus_local": 0.0,
+    "seconds": 58.0,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-top3",
+    "seed": 2,
+    "test_auroc": 0.7834774770066891,
+    "val_auroc": 0.7437601906434215,
+    "hosted_minus_local": 0.0,
+    "seconds": 62.3,
+    "child_peak_gb_so_far": 5.104
+   },
+   {
+    "task": "driver-top3",
+    "seed": 3,
+    "test_auroc": 0.7610851275083612,
+    "val_auroc": 0.7735213488380427,
+    "hosted_minus_local": 0.0,
+    "seconds": 57.8,
+    "child_peak_gb_so_far": 5.104
+   },
+   {
+    "task": "driver-top3",
+    "seed": 4,
+    "test_auroc": 0.7867305079431438,
+    "val_auroc": 0.7644908709752557,
+    "hosted_minus_local": 0.0,
+    "seconds": 62.5,
+    "child_peak_gb_so_far": 5.104
+   },
+   {
+    "task": "driver-top3",
+    "seed": 42,
+    "test_auroc": 0.8060396634615383,
+    "val_auroc": 0.7243195785776997,
+    "hosted_minus_local": 0.0,
+    "seconds": 56.7,
+    "child_peak_gb_so_far": 5.303
+   },
+   {
+    "task": "driver-top3",
+    "seed": 5,
+    "test_auroc": 0.7695900397157192,
+    "val_auroc": 0.7915285517191952,
+    "hosted_minus_local": 0.0,
+    "seconds": 58.7,
+    "child_peak_gb_so_far": 5.104
+   },
+   {
+    "task": "driver-top3",
+    "seed": 6,
+    "test_auroc": 0.7562709030100334,
+    "val_auroc": 0.6923187185321891,
+    "hosted_minus_local": 0.0,
+    "seconds": 240.0,
+    "child_peak_gb_so_far": 5.104
+   },
+   {
+    "task": "driver-top3",
+    "seed": 7,
+    "test_auroc": 0.7928315739966555,
+    "val_auroc": 0.7935890774220136,
+    "hosted_minus_local": 0.0,
+    "seconds": 241.8,
+    "child_peak_gb_so_far": 5.133
+   },
+   {
+    "task": "driver-top3",
+    "seed": 8,
+    "test_auroc": 0.7781864025919732,
+    "val_auroc": 0.8083173567934636,
+    "hosted_minus_local": 0.0,
+    "seconds": 63.4,
+    "child_peak_gb_so_far": 5.133
+   },
+   {
+    "task": "driver-top3",
+    "seed": 9,
+    "test_auroc": 0.7645341241638796,
+    "val_auroc": 0.7188726236763362,
+    "hosted_minus_local": 0.0,
+    "seconds": 67.2,
+    "child_peak_gb_so_far": 5.133
+   }
+  ],
+  "secondary_descriptive": {
+   "draw_axis_check": {
+    "entry_order": "first appearance in rescoring.json",
+    "columns": [
+     "driver-dnf",
+     "driver-top3"
+    ],
+    "max_abs_mean_minus_point": 0.01076304441786824,
+    "same_with_columns_swapped": 0.2589592341615662
+   },
+   "driver-dnf": {
+    "training_seed_sd_points": 1.2857268194855431,
+    "paper_5run_sd_points": 0.27,
+    "released_file_test_entity_sd_points": 4.753303299940061,
+    "single_class_resamples": 0,
+    "seed42": {
+     "test_auroc": 0.7283121065729761,
+     "released_file_auroc": 0.7260674376616405,
+     "difference_points": 0.22446689113355678,
+     "matched_rows": 702,
+     "max_abs_prediction_difference": 0.09044825000000001,
+     "pearson_r": 0.9801126929626062,
+     "identical_file": false
+    }
+   },
+   "driver-top3": {
+    "training_seed_sd_points": 2.3607775812894016,
+    "paper_5run_sd_points": 0.63,
+    "released_file_test_entity_sd_points": 7.903129860736326,
+    "single_class_resamples": 0,
+    "seed42": {
+     "test_auroc": 0.8060396634615383,
+     "released_file_auroc": 0.6801120923913044,
+     "difference_points": 12.592757107023388,
+     "matched_rows": 726,
+     "max_abs_prediction_difference": 0.19783603,
+     "pearson_r": 0.8535138492619774,
+     "identical_file": false
+    }
+   }
+  }
+ },
+ "failed_attempts_kept": [],
+ "method_notes": [
+  "AUROC: sklearn roc_auc_score on the prediction column after an inner merge on (driverId, date) with the local test table; no tie or weight options.",
+  "Interval: mean plus or minus t(0.975, n-1) times SD/sqrt(n), t from scipy.stats, SD with ddof 1; outcome rule as AMENDMENT-2.md fixes it.",
+  "Paper constants are parsed from AMENDMENT-2.md (Table 6, AUROC points); the released-file AUROCs come from the sealed rescoring.json.",
+  "Secondary measures are descriptive: training-seed SD over 20 runs, the paper's 5-run SD, and the test-entity SD of the released file from the sealed primary Monte Carlo stream."
+ ],
+ "seconds": 2.3
+}

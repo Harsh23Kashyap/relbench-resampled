@@ -1,0 +1,12 @@
+Epoch: 01, Train loss: 0.5453454719062039, Val metrics: {'roc_auc': np.float64(0.6171901596459479)}
+Epoch: 02, Train loss: 0.45520711002399195, Val metrics: {'roc_auc': np.float64(0.596513232158535)}
+Epoch: 03, Train loss: 0.4445567683255505, Val metrics: {'roc_auc': np.float64(0.6056512157101647)}
+Epoch: 04, Train loss: 0.44208434845285777, Val metrics: {'roc_auc': np.float64(0.6091093153679382)}
+Epoch: 05, Train loss: 0.4404680672523628, Val metrics: {'roc_auc': np.float64(0.6059916503914998)}
+Epoch: 06, Train loss: 0.43791762743274637, Val metrics: {'roc_auc': np.float64(0.6079267527906684)}
+Epoch: 07, Train loss: 0.43631465322250623, Val metrics: {'roc_auc': np.float64(0.6089838920642884)}
+Epoch: 08, Train loss: 0.4340206012625388, Val metrics: {'roc_auc': np.float64(0.6206124240741072)}
+Epoch: 09, Train loss: 0.42707002847968256, Val metrics: {'roc_auc': np.float64(0.6427585959757037)}
+Epoch: 10, Train loss: 0.4126497416344732, Val metrics: {'roc_auc': np.float64(0.6705308989267347)}
+Best Val metrics: {'roc_auc': np.float64(0.6709430040672983)}
+Best test metrics: {'roc_auc': np.float64(0.7529329535953178)}

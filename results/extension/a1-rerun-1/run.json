@@ -1,0 +1,12 @@
+{
+ "ran": true,
+ "run": "a1-rerun-1",
+ "amendment": "AMENDMENT-1.md",
+ "seconds": 5054.2,
+ "entries": 27,
+ "primary": {
+  "resolved_adjacent_gaps": 7,
+  "of": 26,
+  "band": "tiers: hypothesis supported"
+ }
+}

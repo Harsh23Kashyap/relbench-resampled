@@ -1,0 +1,6 @@
+{"event": "task_loaded", "task": "rel-f1/driver-dnf", "rows": 702, "positives": 495, "entities": 42, "t": 1796805922.9977012}
+{"event": "task_loaded", "task": "rel-f1/driver-top3", "rows": 726, "positives": 128, "entities": 42, "t": 1796805923.0879328}
+{"event": "task_loaded", "task": "rel-trial/study-outcome", "rows": 825, "positives": 483, "entities": 825, "t": 1796805923.178841}
+{"event": "part_b", "gap_signal": 0.0, "reps": 300, "mean_observed_gap": -0.0028495258543567714, "exclude_zero_rate_cluster": 0.04666666666666667, "exclude_zero_rate_row": 0.5066666666666667, "t": 1796806005.6519701}
+{"event": "part_b", "gap_signal": 0.25, "reps": 300, "mean_observed_gap": 0.040835830120854275, "exclude_zero_rate_cluster": 0.13333333333333333, "exclude_zero_rate_row": 0.5733333333333334, "t": 1796806075.930924}
+{"event": "part_b", "gap_signal": 0.5, "reps": 300, "mean_observed_gap": 0.08352100717318109, "exclude_zero_rate_cluster": 0.2733333333333333, "exclude_zero_rate_row": 0.7466666666666667, "t": 1796806146.446899}

@@ -1,0 +1,14 @@
+{
+ "task": "driver-dnf",
+ "seed": 0,
+ "exit_code": 0,
+ "seconds": 269.1,
+ "receipt": "results/receipts/a2-main-driver-dnf-seed0.json.gz",
+ "pred_dir": "results/extension/a2-main/preds/driver-dnf/seed0",
+ "child_peak_gb_so_far": 5.028,
+ "csv": "results/extension/a2-main/preds/driver-dnf/seed0/rel-f1__driver-dnf.csv",
+ "csv_sha256": "39a6416c1e79fbefba28a257bb9cf9a67b61d65145daa3eb408a00965219e3ff",
+ "test_auroc_local_labels": 0.7199677938808373,
+ "val_auroc": 0.7251156462585033,
+ "test_auroc_hosted_evaluator": 0.7199677938808373
+}

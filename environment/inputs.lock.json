@@ -1,0 +1,398 @@
+{
+ "hf_repo": "stanford-star/relbench-v1",
+ "hf_revision": "21d7284df2a9621c71f21bc4a1a30b7e8effb8dd",
+ "labels": {
+  "rel-amazon/manifest.yaml": "979c14e9af28ae804bcabdd690b4929145a46e9f940ab556626bedb3581a192f",
+  "rel-amazon/tasks/item-churn/manifest.yaml": "c9fb3482a31890eddd49e47bc3684edd2b3b251d3851d71205ad6a8c36c638fa",
+  "rel-amazon/tasks/item-churn/test.parquet": "0848695534fbf90f1b88a4a9af00be8cf22ee4d6bcc9cc655a10d457c7721c1b",
+  "rel-amazon/tasks/user-churn/manifest.yaml": "850ec709b6ff80523ce7c05d60e03545b57f00db15e3d3c4d17b8a595b099e7b",
+  "rel-amazon/tasks/user-churn/test.parquet": "a7d86fe285525dddc44289d4f49bc9001a60e34c390ee92a3573bf0753bc6f5e",
+  "rel-avito/manifest.yaml": "01a44415fa935a75b9eb1124b9a47e956deba4fac492f6a34e659f4181284885",
+  "rel-avito/tasks/user-clicks/manifest.yaml": "fbc7b7e0accb92cbac21749b7f395db4df9566a41e86e31080105b5eb2fe318a",
+  "rel-avito/tasks/user-clicks/test.parquet": "53be592fc010b23625cb8caeebfa03c39c0d5caf66e75c2da34177accf5eacfe",
+  "rel-avito/tasks/user-visits/manifest.yaml": "2df7aecfac618f8e06ac0670d05b0e3dce255fa1621feebacb438dbae21d06e3",
+  "rel-avito/tasks/user-visits/test.parquet": "aa9d4e66387bd564f849492ac843b3febc8eaa973a5cd6563b916077c84893a3",
+  "rel-event/manifest.yaml": "1858c485111b61426b062eb2fdb84f44c04582faefb1c2468d3c77664bedc62f",
+  "rel-event/tasks/user-ignore/manifest.yaml": "54c6ca4ba533b7d0d5a97b380259e50eb5ea3146134988d66ac9996901b89f48",
+  "rel-event/tasks/user-ignore/test.parquet": "7a7db1d805328d8de8d09ed82513e3516ee2893ed41f2f0adda5651bb71b8d5b",
+  "rel-event/tasks/user-repeat/manifest.yaml": "1306fa7edf5400ff2d7f8ec9913b35dc804591461d06d77a9ed4a3fe31fc037c",
+  "rel-event/tasks/user-repeat/test.parquet": "17781f298630559dd45c6410a5236e6d1ed799fed60cf81b3c3e63bb8ae4294b",
+  "rel-f1/manifest.yaml": "ddf427fcdb7b35b4363834b167e1d399615fdf41b9f589f54842f484c65a8f9d",
+  "rel-f1/tasks/driver-dnf/manifest.yaml": "330eb1fb91337fe1eb3b77ff42f4b883a976915e665c108d9325ecb623cb6567",
+  "rel-f1/tasks/driver-dnf/test.parquet": "3f982f9218530b82bd165767b45b113171e474eb73dea44b084b42bb27e10032",
+  "rel-f1/tasks/driver-top3/manifest.yaml": "c3da8e2eca1489b1f8b08410553e3d2619a68ca4e210f1f13c2d5cdec2f980ad",
+  "rel-f1/tasks/driver-top3/test.parquet": "267ba330f19b15c2f357681d9c35a4f8558830f6a39a657381785dc0ec31a9b8",
+  "rel-hm/manifest.yaml": "8450d9ae32e17acc9f32b68ea868eb2d44fccf05eab1b8dca207dc50d00a98df",
+  "rel-hm/tasks/user-churn/manifest.yaml": "546bef09917d3453e00bd25d356493c7dd97c9a9039fc9af37c4997fef8aa9f9",
+  "rel-hm/tasks/user-churn/test.parquet": "dec07e46e479540a5d21f8f1edc2d6fb983e08196f57daf49385ee142379f248",
+  "rel-stack/manifest.yaml": "154ff5950daf9a283ead0654abf24f6e72bd705cce1aeea7b7647f25613772e8",
+  "rel-stack/tasks/user-badge/manifest.yaml": "9a899ea9e41e431460ebae2dd11d51049d3bc729ae9123f8622e41517517f3f7",
+  "rel-stack/tasks/user-badge/test.parquet": "f66c3f1a82e79692ebcb561821f5164d9c05c7cd4da9447f3ed051badb4fe420",
+  "rel-stack/tasks/user-engagement/manifest.yaml": "d61c77e61ea4cb47c517ad8b399d0a16921e33e564add0e1ab249342367901c0",
+  "rel-stack/tasks/user-engagement/test.parquet": "35489c874bcba4b6b7d4f01fb9db5eb41d9018ed893eabb8db9e0ce45063eeb3",
+  "rel-trial/manifest.yaml": "698c288a5dae9de90cf51297d22c7c736b0e1c69dd6f44f268afdce1365c957c",
+  "rel-trial/tasks/study-outcome/manifest.yaml": "1a1386add4e067dbdf33f2a331360450dbc50a7e9d25bcff3a4eb73e0b5e9d2e",
+  "rel-trial/tasks/study-outcome/test.parquet": "f9bba4dc7de9ead33fb1778f840030bc3e98680ac51423392ef72228bcfd3051"
+ },
+ "leaderboard_json_sha256": "516f3346258bc5ac717247ccf59538c3618f572dbd2ea40c800aae34dd8583c3",
+ "relbench_commit": "19d501374de5468567066bea08ec15320f8f07ae",
+ "submissions": {
+  "380": {
+   "candidates": [
+    {
+     "bytes": 7000718,
+     "file": "issue380-gnn-classification.zip",
+     "sha256": "ef9c6b8c94fdb70297df79be234169c57f6769d7a13aa11959400642f9c66530",
+     "url": "https://github.com/user-attachments/files/31398758/gnn-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "a95b2dad4da8aa3cdbce20a14aca20e23bd2264b783c49c56b227531468dd0b6",
+   "name": "GNN"
+  },
+  "381": {
+   "candidates": [
+    {
+     "bytes": 3967275,
+     "file": "issue381-entity_mean-classification.zip",
+     "sha256": "dfd40482f7f4e807a3722e99b6d6f15a7ba5e8e3d97527c12cb24e52c809c51a",
+     "url": "https://github.com/user-attachments/files/31398790/entity_mean-classification.zip"
+    }
+   ],
+   "in_context": true,
+   "issue_html_sha256": "af13f3b513b64a82115dd28dc2fedb00c05c702089c1bf4400ecaa58accd4c9a",
+   "name": "Entity Mean"
+  },
+  "383": {
+   "candidates": [
+    {
+     "bytes": 3246617,
+     "file": "issue383-entity_median-classification.zip",
+     "sha256": "952a6d88adfadc2e21967d82e0afc6e300628bb16561523cff639bb1a5668ae9",
+     "url": "https://github.com/user-attachments/files/31401709/entity_median-classification.zip"
+    }
+   ],
+   "in_context": true,
+   "issue_html_sha256": "0077884f205767017116fdb527fd7a63b09d460b06a5cd08da0cf919fcd74e93",
+   "name": "Entity Median"
+  },
+  "388": {
+   "candidates": [
+    {
+     "bytes": 3047277,
+     "file": "issue388-majority-classification.zip",
+     "sha256": "e4f416482047b5665761a0cc42282dd8679934e2d3dbec280d3ca4a1221ba9f4",
+     "url": "https://github.com/user-attachments/files/31403052/majority-classification.zip"
+    }
+   ],
+   "in_context": true,
+   "issue_html_sha256": "c5233cfb9b60e7a14417122428c13c52f89168ddbd51d6ccf5219a12cb13bec2",
+   "name": "Majority"
+  },
+  "390": {
+   "candidates": [
+    {
+     "bytes": 9773211,
+     "file": "issue390-lgbm-classification.zip",
+     "sha256": "79ba58bc4b35430fa0284369e7891c007e7abc8f07197d78560da9af363f664b",
+     "url": "https://github.com/user-attachments/files/31403104/lgbm-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "49ff05be29b48c64a9243bc9e0e9d123605fa54afdc7173480ef8cda25745b74",
+   "name": "LightGBM"
+  },
+  "392": {
+   "candidates": [
+    {
+     "bytes": 10878306,
+     "file": "issue392-gnn%2Blgbm-classification.zip",
+     "sha256": "b2c1dc245d6f15b0359067e6815694e8fe974aa88ec4f1259e1b84b51ec81c9c",
+     "url": "https://github.com/user-attachments/files/31403130/gnn%2Blgbm-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "27d96f4da4fff6aa302d4f0657a721cb28131a2bffb8626fe20f4a1fe69b26ec",
+   "name": "GNN + LightGBM"
+  },
+  "393": {
+   "candidates": [
+    {
+     "bytes": 12630764,
+     "file": "issue393-classification-kapso.zip",
+     "sha256": "c24e687e107da6e5cfba40ab2124fc8cea9ae1d9429b9cfd6bf7040129bba4b9",
+     "url": "https://github.com/user-attachments/files/31459777/classification-kapso.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "9f8f7780777d12fe180c34ed662e3e9d0885deb995f853b4ca67e92114a84134",
+   "name": "Kapso (Leeroo Team)"
+  },
+  "398": {
+   "candidates": [
+    {
+     "bytes": 11340376,
+     "file": "issue398-rt-classification.zip",
+     "sha256": "a06dc1055c902ce39cd70096e20b4cc6bbf5e4136ddbe6491a0fddf441c1aef0",
+     "url": "https://github.com/user-attachments/files/31533947/rt-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "9dfb0a82900757e495ee855b53708ab7c3a1519798519c9e2781dca3f17f2bf4",
+   "name": "RT"
+  },
+  "4": {
+   "candidates": [],
+   "in_context": true,
+   "issue_html_sha256": "7c695ccff2acfa95c4ff5c9612d1e891de16909ba749e14593d497938c30d73d",
+   "name": "Random"
+  },
+  "401": {
+   "candidates": [
+    {
+     "bytes": 7738216,
+     "file": "issue401-preds-classification.zip",
+     "sha256": "1e051252427fec91b8728f3269672fd4c5faac9bdf950ea4c1f96f20d2be4eb1",
+     "url": "https://github.com/user-attachments/files/31993323/preds-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "e5002fafb5664448b23a820286e57b0376534e9d6de3c3ae74dad262aa708165",
+   "name": "Rel-MOSS"
+  },
+  "403": {
+   "candidates": [
+    {
+     "bytes": 12171915,
+     "file": "issue403-preds-classification.zip",
+     "sha256": "43c11f33db7ab17f4f5b733b7bc03258c7ce27ae8b0813678f2eacf9212dd6bf",
+     "url": "https://github.com/user-attachments/files/32037589/preds-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "860d300a360f1890609b627963e0762320e2ce736b85edf3343ed3cb35ee4e8b",
+   "name": "LEDGER"
+  },
+  "405": {
+   "candidates": [
+    {
+     "bytes": 12778279,
+     "file": "issue405-preds-all.zip",
+     "sha256": "3a6aea6eb172811f9d54c5331d5ee3bf63451bb4cc83a52db53f53fbbbd37cf3",
+     "url": "https://github.com/user-attachments/files/32717477/preds-all.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "1a79d64775a08e14e05cd296c75670bc32710672c3188eb41a7b9277af3ce08c",
+   "name": "InRTL"
+  },
+  "406": {
+   "candidates": [
+    {
+     "bytes": 11377079,
+     "file": "issue406-reldfs-classification.zip",
+     "sha256": "ca3778a65e99dcb82cc81a4c6dbe7355fc3305cb5735240cae8f0de9230794ca",
+     "url": "https://github.com/user-attachments/files/32837532/reldfs-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "301bdebdfc36a7004f7652a2f13321bdcf291b45a37119dc0522fe69f79d205a",
+   "name": "reldfs"
+  },
+  "408": {
+   "candidates": [
+    {
+     "bytes": 11189950,
+     "file": "issue408-preds-classification.zip",
+     "sha256": "8be27c8dbc120167b429f3928d0108ec9055b9009aee871c12697e52ab59d022",
+     "url": "https://huggingface.co/datasets/rishabh-ranjan/relbench-submissions/resolve/579463ee7458ae7b50fd12e21a3c8911fd84bddd/20261004T235109Z/preds-classification.zip"
+    }
+   ],
+   "in_context": true,
+   "issue_html_sha256": "619a151575eb037641dfbd0efa7dcfab34c6ea4405a9f0fceba074f3d9f53259",
+   "name": "RT-J (few-shot)"
+  },
+  "409": {
+   "candidates": [
+    {
+     "bytes": 11584922,
+     "file": "issue409-rt-j-classification.zip",
+     "sha256": "068f86f24d8b6a5b67753301be77b33c95ab9a61bb6b6ffe3dadf84460a95caf",
+     "url": "https://huggingface.co/datasets/rishabh-ranjan/relbench-submissions/resolve/d16770cc76a222b1d83107213cd3047b5a411995/20261004T235124Z/rt-j-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "acb7568b8fb4dc3a9487dd0c6fe11a06abda94d0d086855e3b9711cf28e4cd22",
+   "name": "RT-J"
+  },
+  "410": {
+   "candidates": [
+    {
+     "bytes": 11351162,
+     "file": "issue410-preds-rt-plurel-classification.zip",
+     "sha256": "1d377fa127ff678fa0ef31fed90a08540ddf43071ddee760568bec696e87465a",
+     "url": "https://huggingface.co/datasets/rishabh-ranjan/relbench-submissions/resolve/92634d79fb4c3e7f61dbff4a08f0a17ac41d64a9/20261004T235141Z/preds-rt-plurel-classification.zip"
+    }
+   ],
+   "in_context": true,
+   "issue_html_sha256": "0fdf2887e7dbbc2a145c872ceed892feb7199465aa5a68a716bbc0c1dbd0d7bc",
+   "name": "RT-PluRel (few-shot)"
+  },
+  "411": {
+   "candidates": [
+    {
+     "bytes": 11462405,
+     "file": "issue411-rt-plurel-classification.zip",
+     "sha256": "18ea7378c6390d77211219b66a8e55408d3cab6bdc6645bea520e1c445f1e951",
+     "url": "https://huggingface.co/datasets/rishabh-ranjan/relbench-submissions/resolve/60523c8bf73a4de8d57403227d4a87c6e3ae61bf/20261004T235156Z/rt-plurel-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "a99375adfd963752474495a577878bde2eb736a0449436c0d141f16606f377fa",
+   "name": "RT-PluRel"
+  },
+  "420": {
+   "candidates": [
+    {
+     "bytes": 12673174,
+     "file": "issue420-preds-classification.zip",
+     "sha256": "1755ba9bd443bb0fb25b31f44434d0ad8e376651c3104db50796ac073ebc279b",
+     "url": "https://github.com/user-attachments/files/33250219/preds-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "3c6ae75fdeddb593102f7ac62a9a2cddfad5c9796a7a57cf17a0cfd0c0cc1999",
+   "name": "GelGT"
+  },
+  "421": {
+   "candidates": [
+    {
+     "bytes": 12295888,
+     "file": "issue421-relbench-readiness-test8-classification.zip",
+     "sha256": "941d55e718c6833f7deebad63d5a1debd6dbed66ee8ad43bd5312a564eac2dd8",
+     "url": "https://huggingface.co/datasets/flopeznv/relbench-submissions/resolve/b3824b4a4d48cdfeca01ee2ddf2dab9b626cd993/20261009T144757Z/relbench-readiness-test8-classification.zip"
+    }
+   ],
+   "in_context": true,
+   "issue_html_sha256": "f5af3d95b5a47f4dc5883a62ea85536dfabc764c1768358716720c1e76477e3f",
+   "name": "KumoRelational"
+  },
+  "424": {
+   "candidates": [
+    {
+     "bytes": 12078642,
+     "file": "issue424-submission-classification.zip",
+     "sha256": "d5ff067e170d20b16edeb62df0f243fa67fe3ba2acc17533e1b64a7ab38d0a8b",
+     "url": "https://github.com/user-attachments/files/33674089/submission-classification.zip"
+    }
+   ],
+   "in_context": true,
+   "issue_html_sha256": "4e6aab1c97536d85c8df6f07be6a66721f1d935b6b7d749df6bf0e9dff6d9b7b",
+   "name": "RDB-PFN"
+  },
+  "435": {
+   "candidates": [
+    {
+     "bytes": 11439187,
+     "file": "issue435-amityai-lbm-v0.1-classification.zip",
+     "sha256": "96381d58f27bc6109516f7e3225878c2116f031be0644f865d68b4d5fc36a7c4",
+     "url": "https://huggingface.co/datasets/amityco/relbench-submissions/resolve/f42007f4f1ebf95155c273f64ffa7c7564e2fb6a/20261031T043316Z/amityai-lbm-v0.1-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "a9c86139c9114892baeefabe78eddbcf0d6ca10e55213720b52d299f024ff4cb",
+   "name": "amityai-lbm-v0.1"
+  },
+  "437": {
+   "candidates": [
+    {
+     "bytes": 11931706,
+     "file": "issue437-Temp-RDL-Mean-classification.zip",
+     "sha256": "4a6b715a3db1a69e8b29e493f49cd5c02eac35966d4a0c9f5da5c0cd0be08e20",
+     "url": "https://github.com/user-attachments/files/34314284/Temp-RDL-Mean-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "a01308d0a07364c14ec5a2d8d4bb6f121be6cd3db8f4008845e6f0a914766f87",
+   "name": "Temp-RDL (Mean pooling)"
+  },
+  "438": {
+   "candidates": [
+    {
+     "bytes": 11928591,
+     "file": "issue438-Temp-RDL-Attention-classification.zip",
+     "sha256": "10d3daef371da240334872f1f6c0cebdfbfe21a4e0ba201b6f790cbf77d2a8d8",
+     "url": "https://github.com/user-attachments/files/34314593/Temp-RDL-Attention-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "b827b531eaf391b9cbb17bde210aaf71bfc617898bbf86614e343a03d446357f",
+   "name": "Temp-RDL (Attention)"
+  },
+  "439": {
+   "candidates": [
+    {
+     "bytes": 12291322,
+     "file": "issue439-submission-classification.zip",
+     "sha256": "9f822659a82f445dc8d4bbf84f1b05e6f8018aefcf2ac73e46a2a7cc9bd01b6a",
+     "url": "https://github.com/user-attachments/files/34671769/submission-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "ea40059e6d31930735f1ffadec322c7b9289bff9d1a621e834af26f350300be1",
+   "name": "Structural_Optimizer_RDL"
+  },
+  "440": {
+   "candidates": [
+    {
+     "bytes": 11363425,
+     "file": "issue440-reldfs-classification.zip",
+     "sha256": "674ed1906136e6453655c2c1afc4aff31fe8ec3150b7db7afbe95726b9293afb",
+     "url": "https://huggingface.co/datasets/KenWu/relbench-submissions/resolve/1d5959a317f09b257f4eed8a5f8312770bdc73aa/20261111T234327Z/reldfs-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "8ca30f9af91da110e9491e222e2c322d9afa771d66aeac1f74ef576dd3035a82",
+   "name": "reldfs-v3 (relational DFS + LightGBM + TabPFN v2 on 3 tasks)"
+  },
+  "441": {
+   "candidates": [
+    {
+     "bytes": 11527781,
+     "file": "issue441-reldfs-classification.zip",
+     "sha256": "8ecc692b2fae1cebf79291810d1e11f33553148b7681ab8fe3ec903bb4feb9e5",
+     "url": "https://huggingface.co/datasets/KenWu/relbench-submissions/resolve/74092bd1570c18764b5859b34c4a94a397feb6e9/20261112T044355Z/reldfs-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "93a8025a8322657ce8748cde0a5ec7702c511bd40e70d6e7056b8d2b8f9aa5ad",
+   "name": "reldfs-v4 (relational DFS + LightGBM + TabPFN v2 on 3 tasks)"
+  },
+  "443": {
+   "candidates": [
+    {
+     "bytes": 12404100,
+     "file": "issue443-MoREGT-relbench-classification.zip",
+     "sha256": "7aec937bf3b5f596433514312ed667fc6c0a119b4246c832c3a8dba300fc9139",
+     "url": "https://github.com/user-attachments/files/34878383/MoREGT-relbench-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "19e92ffd8a9caea7c426b1674ff626c29074e85ecff9cef80f9c49979f025246",
+   "name": "MoREGT"
+  },
+  "444": {
+   "candidates": [
+    {
+     "bytes": 11763281,
+     "file": "issue444-amityai-lbm-v0.2-classification.zip",
+     "sha256": "0b92d6b7c2e45a01cf52ad81f6e194aca08f39d9b1b01f910cd043a6e9b2fa5b",
+     "url": "https://huggingface.co/datasets/amityco/relbench-submissions/resolve/fd1fc72caf2aa89f2d12f08d0f0dd8bfac262bd3/20261119T150251Z/amityai-lbm-v0.2-classification.zip"
+    }
+   ],
+   "in_context": false,
+   "issue_html_sha256": "ed1fb5589d17291d1e7ae13b2561d2e2a24a1da31c962bf18303d68662e42a38",
+   "name": "amityai-lbm-v0.2"
+  }
+ }
+}
