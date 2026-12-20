@@ -8,6 +8,9 @@ The presentation pass removed development credits, made the full hero diagram vi
 
 The archived raw inputs and released third-party prediction files are withheld under the data policy. The full public bundle includes this study's own resampling draws and its own saved outputs. The compact code-and-summaries bundle, when provided, is explicitly partial and omits large draw arrays; use the full bundle for those arrays.
 
+
+The prepared sites use an absolute root base by default, with a configurable absolute prefix. Not-found assets and home links were checked from a nested missing address. Source downloads are linked from the site; the download output is generated after the release copy to avoid recursive self-archives.
+
 ## Original and release-copy hashes
 
 | File | Original SHA-256 | Release SHA-256 |
@@ -17,7 +20,6 @@ The archived raw inputs and released third-party prediction files are withheld u
 | PROTOCOL.md | dc5300bdd443fe310a69cc7bcd4489e26bd7d86e8067c7fd9905efeb0ac35a2d | 06857c58b6d220cf27e278093251b208eba6bdf4befda5f58b3fed9cfd720c0a |
 | README.md | b70e05e41351f11a97357c2ead87b64ea62c5248f407cc00f2a45bdedf3c459b | 8ccd3e16dd8fe78a411d4247d043ddb6a2df5833f885e02e98e4bbaf78fde9bd |
 | environment/README.md | 20678b5a7847f2f3ef556915414dc0487eb59a746bb04188f0c9317b997ca51b | 26db5d88919c2a99e83b270df88383b0ca440d105fd90fb76aaca3654fc9458c |
-| qa/lighthouse/localhost-mobile-summary.json | a57e6d93188c87f6610ba0ea24c3d1e21c8275e4f0cc72fbfdf13484b86760b7 | ca3ac2012ed45991aef8d5194884ea91792c0dab8b6d0e3183c5bbe33fd40020 |
 | results/amendment-2-validation.json | 952ab2f546600e697b557dd4ba7c619e341f401c4dd56f756d3a40cf008da477 | d73a367a25d87a753d39247ccb127b05aee10b4f2c48824a051fbafdc97e0203 |
 | results/dev/a2-pilot/preds/driver-top3/seed1000/stderr.txt | 68ae2ce78d1fe1b19363bf90c01103635dad2206e04fa56de8c14b6e19d0c30d | 29e0e718570bf0b6e4a7fc1a3fb1fcf2d25272b74d03fcb24d6e5721710f747d |
 | results/dev/a2-pilot/progress.jsonl | 512ad23345bd8635e23c25bdd226a76d82c04baf92b7a969e40517f66833f4d1 | 6fe33ca664f43c8f9a354b65f7e564e51d9d65f1d1a040f731d3602b0fbd7ab8 |

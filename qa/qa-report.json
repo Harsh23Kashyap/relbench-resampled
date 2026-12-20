@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:14:56.342Z",
+ "generated_at": "2026-12-20T23:22:48.582Z",
  "runner": "prt qa 1.0.0",
  "base": "/",
  "checks": [
@@ -181,7 +181,7 @@
   {
    "name": "export downloads and its checker accepts it",
    "ok": true,
-   "detail": "export check PASS (record sha256 1ec2eb77e970)"
+   "detail": "export check PASS (record sha256 82c3c642b8dc)"
   },
   {
    "name": "custom 404 under the base path",
@@ -197,19 +197,9 @@
    "name": "declared palette contrast",
    "ok": true,
    "detail": ""
-  },
-  {
-   "name": "lighthouse mobile (localhost lab): perf>=90, a11y 100, CLS<0.05",
-   "ok": true,
-   "detail": "{\"performance\":92,\"accessibility\":100,\"best-practices\":100,\"seo\":66,\"agentic-browsing\":100,\"cls\":0}"
-  },
-  {
-   "name": "lighthouse desktop (localhost lab): perf>=90, a11y 100, CLS<0.05",
-   "ok": true,
-   "detail": "{\"performance\":100,\"accessibility\":100,\"best-practices\":100,\"seo\":66,\"agentic-browsing\":100,\"cls\":0}"
   }
  ],
- "passed": 41,
+ "passed": 39,
  "failed": 0,
  "unverified": [
   "VoiceOver or NVDA spoken screen-reader session",

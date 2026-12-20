@@ -9,4 +9,6 @@ npm run check
 npm run preview    # 127.0.0.1 only
 ```
 
-`SITE_BASE` sets the base path (default `./`), `SITE_URL` the canonical and og:image address. Files under public/assets/ are copied unchanged from tasteskill 2.5.1 (THIRD_PARTY_NOTICES.md).
+`SITE_BASE` sets the base path (default `/`), `SITE_URL` the canonical and og:image address. Files under public/assets/ are copied unchanged from tasteskill 2.5.1 (THIRD_PARTY_NOTICES.md).
+
+The default base is the domain root, so not-found assets also load at nested missing addresses. Set SITE_BASE to an absolute path prefix for a subpath deployment.
