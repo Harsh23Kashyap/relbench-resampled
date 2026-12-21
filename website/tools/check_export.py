@@ -43,6 +43,18 @@ def main(path):
     if problems:
         return problems
     same("schema", rec["schema"], 1)
+    projected = load(os.path.join(PKG, "website", "public", "data.json"))
+    projected_body = {k: v for k, v in projected.items() if k != "data_sha256"}
+    projected_hash = hashlib.sha256(json.dumps(projected_body, sort_keys=True).encode()).hexdigest()
+    same("projected data identity", projected["data_sha256"], projected_hash)
+    same("package version", rec["package_version"], projected["package_version"])
+    same("data identity", rec["data_sha256"], projected_hash)
+    same("record kind", rec.get("kind"), "relbench neighbour gap")
+    for key in ("resamples", "seed", "tie_band"):
+        same(key, rec.get(key), projected[key])
+    required_claims = {"C3", "C4", "C5", "C7", "C9", "C11", "C22"}
+    if not isinstance(rec["claim_ids"], list) or len(rec["claim_ids"]) != len(required_claims) or set(rec["claim_ids"]) != required_claims:
+        problems.append("gap record must carry its seven distinct evidence claims")
     unknown = [c for c in rec["claim_ids"] if c not in claims]
     if unknown:
         problems.append(f"claim ids not in claims.json: {unknown}")

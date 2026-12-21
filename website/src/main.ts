@@ -141,6 +141,7 @@ function setSort(sort: "db" | "size"): void {
 }
 
 function render(d: StudyData): void {
+  playback?.dispose();
   data = d;
   pick.replaceChildren(...d.gaps.map((g) => {
     const up = d.entries[g.position - 1];
