@@ -197,3 +197,9 @@ details:not([open]) > :not(summary) { display: none; }
 .not-found .wrap { display: grid; gap: var(--s-5); justify-items: start; }
 .not-found h1 { max-width: 18ch; font-size: clamp(36px, 5vw, 64px); line-height: 1.05; margin: 0; }
 .not-found p { max-width: 52ch; margin: 0; }
+
+/* Keep short desktop windows from pushing controls into the next section. */
+@media (min-width: 1024px) {
+  main > #compare, main > #retrain { height: auto; min-height: calc(var(--h, 1) * 100svh); }
+  main > #compare > .wrap, main > #retrain > .wrap { height: auto; }
+}
