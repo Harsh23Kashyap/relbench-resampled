@@ -1,5 +1,9 @@
 # RelBench classification leaderboard, re-scored, resampled and retrained
 
+[Open the website](https://harsh-relbench-resampled.dhruv249983.chatgpt.site) · [Browse the source](https://github.com/Harsh23Kashyap/relbench-resampled)
+
+**Project guide:** [Results and limitations](FINDINGS.md) · [Study plan](PROTOCOL.md) · [Website setup](website/README.md) · [Release notes](SOURCE_RELEASE_NOTES.md)
+
 An independent study of "RelBench: A Benchmark for Deep Learning on Relational Databases" (Robinson et al., NeurIPS 2024 Datasets and Benchmarks, arXiv:2407.20060). It re-scores every released classification submission from its prediction file, resamples the test entities to see how many neighbouring places on the leaderboard hold, and retrains the reference rel-f1 GNN 20 times to place one released file against a seed distribution.
 
 ## Questions
