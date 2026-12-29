@@ -110,3 +110,7 @@ The public website projection does not revalidate private execution receipts. It
 ## Website copy revision
 
 Replaced repeated extension labels with the actual training-seed and test-entity comparisons. Shortened application instructions, loading help and validation headings. Results, numerical claims, the distinction between pointwise and adjusted intervals, scientific inputs and JavaScript logic remain unchanged; emitted JavaScript differs only in generated asset filenames. The phone layout now exposes the task-sorting controls, previously hidden below 640px. No new training or resampling run was performed.
+
+## Reading the ranking intervals
+
+The opening now places the individual-interval count (7 of 26 gaps) beside the simultaneous count (5 of 26). The application says what each interval establishes: separation, practical equivalence within the chosen band, or an inconclusive comparison. An unresolved gap is not called a tie. The limits now include shared race/event/time dependence and selection of the published order from the same test labels. “Replayed” names the released-file check without implying a reconstruction of the original training runs. The saved data, figures, claims, analysis code and sealed records are unchanged; no new inference or resampling was run.

@@ -34,9 +34,9 @@ const el = (tag: string, text?: string, cls?: string) => {
 };
 
 function reading(g: Gap): string {
-  if (g.gap_class === "equivalent") return "a practical tie, the whole interval inside the tie band";
-  if (g.gap_class === "separated") return "separated, the gap holds at 95%";
-  return "indeterminate, the interval crosses zero";
+  if (g.gap_class === "equivalent") return "a practical tie: the whole interval is inside the chosen tie band";
+  if (g.gap_class === "separated") return "separated: the individual 95% interval excludes zero";
+  return "indeterminate: the interval includes zero; this does not establish a tie";
 }
 
 function drawAxis(g: Gap, band: number): void {
@@ -102,8 +102,8 @@ function show(position: number): void {
   const pairs: [string, string][] = [
     ["Board-mean gap", f4(g.diff)],
     ["95% interval", `${f4(g.lo)} to ${f4(g.hi)}`],
-    ["After Holm over 26 gaps", g.holm_resolved ? "holds" : "does not hold"],
-    [`Simultaneous 95%, ${d.simultaneous.pairs} pairs`, `${f4(g.sim_lo)} to ${f4(g.sim_hi)}, ${g.sim_separated ? "holds" : "does not hold"}`],
+    ["After Holm over 26 gaps", g.holm_resolved ? "separated" : "not separated"],
+    [`Simultaneous 95%, ${d.simultaneous.pairs} pairs`, `${f4(g.sim_lo)} to ${f4(g.sim_hi)}, ${g.sim_separated ? "separated" : "not separated"}`],
     [`${short(up.name)}, rank interval`, `${up.rank_lo} to ${up.rank_hi}`],
     [`${short(low.name)}, rank interval`, `${low.rank_lo} to ${low.rank_hi}`],
     ["Resamples used", g.n_used.toLocaleString("en-US")],

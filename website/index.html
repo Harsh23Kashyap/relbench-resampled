@@ -8,7 +8,7 @@
 <meta name="description" content="The RelBench classification leaderboard re-scored from its released files, its test entities resampled, and the reference GNN retrained over 20 seeds.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="RelBench resampled: which leaderboard places hold">
-<meta property="og:description" content="All 27 classification entries re-scored exactly, then resampled by test entity: 7 of 26 neighbouring gaps hold at 95%.">
+<meta property="og:description" content="A saved 27-entry classification board: 7 of 26 neighbouring gaps exclude zero in individual 95% intervals; 5 remain separated with simultaneous intervals.">
 <meta property="og:image" content="%SITE_URL%share.jpg">
 %CANONICAL%
 <meta name="twitter:card" content="summary_large_image">
@@ -55,12 +55,12 @@
       <div class="hero__text span-5">
         <p class="hero__kicker">RelBench, NeurIPS 2024: graph models led LightGBM on 11 of 12 tasks</p>
         <h1 id="hero-h">RelBench board, resampled by entity</h1>
-        <p class="hero__lead" data-enter-media>Which RelBench places survive a resample of the test entities? Of 26 neighbouring gaps on the board, 7 hold at 95%.</p>
+        <p class="hero__lead" data-enter-media>On this saved RelBench board, 7 of 26 neighbouring gaps exclude zero in their individual 95% intervals. With simultaneous intervals, 5 remain separated.</p>
         <div class="btn-row"><a class="btn btn--primary" href="#compare">Compare two neighbours<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#paper">See the paper's result</a></div>
         <dl class="hero-facts">
-          <div><dt>Gaps that hold</dt><dd>7 of 26</dd></div>
+          <div><dt>Individual intervals</dt><dd>7 of 26</dd></div>
           <div><dt>Row-level control</dt><dd>7 of 26</dd></div>
-          <div><dt>Ranks 2 to 23</dt><dd>2 of 21</dd></div>
+          <div><dt>Separated within ranks 2–23</dt><dd>2 of 21</dd></div>
         </dl>
       </div>
       <div class="hero__media span-6 start-7 ladder-frame" data-ui>
@@ -95,11 +95,11 @@
   <section class="section" id="reproduction" style="--hm: 1" aria-labelledby="repro-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="repro-h">The released files reproduce the board</h2>
+        <h2 id="repro-h">The released files match the saved board</h2>
       </div>
       <div class="grid grid--top">
         <div class="span-5 prose">
-          <p><strong>Replicated:</strong> every released prediction file, scored again with sklearn against the hosted test labels. All 324 published AUROCs (27 entries by 12 tasks) come back with a largest difference of 0.</p>
+          <p><strong>Replayed:</strong> the 27 entries’ released prediction files, scored again with sklearn against the pinned test labels. All 324 published AUROCs (27 entries by 12 tasks) come back with a largest difference of 0.</p>
           <p>Against the paper's own 5-run table, 5 of 6 development values sit within 3 standard deviations. The exception is the released GNN on rel-f1/driver-top3: 68.01 against the paper's 75.54 plus or minus 0.63 (AUROC times 100, as the paper's tables print it), a 7.53-point gap, 11.95 times the paper's between-run standard deviation. The ratio is descriptive, and the replay alone cannot say why; the next section retrains that model.</p>
           <details>
             <summary>Reproduction details</summary>
@@ -162,7 +162,7 @@
   <section class="section statement" id="statement" data-moment="word-highlight" aria-labelledby="statement-h">
     <div class="wrap">
       <h2 class="t-label" id="statement-h">Board ranks 2 to 23</h2>
-      <p class="mo-wh__text" role="group">Between ranks 2 and 23, 2 of 21 neighbouring gaps hold once the test entities are resampled. The test window leaves that stretch <strong>partially resolved</strong>, with one practical tie.</p>
+      <p class="mo-wh__text" role="group">Between ranks 2 and 23, 2 of 21 neighbouring gaps exclude zero in their individual intervals. That stretch is <strong>partially resolved</strong>, with one practical tie; the other unresolved gaps are inconclusive.</p>
     </div>
   </section>
 
@@ -170,7 +170,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="board-h">Where the 7 gaps separate entries</h2>
-        <p><strong>Test-entity comparison:</strong> a paired bootstrap that redraws test entities as clusters, 10,000 times, shared by every entry. The 7 cuts split the 27 entries into consecutive runs of 1, 2, 13 and 7, then 4 single baselines; a run is descriptive and is not a tie.</p>
+        <p><strong>Test-entity comparison:</strong> 10,000 paired resamples of test entities, with each draw shared by every entry. These are individual 95% intervals; the simultaneous count is 5 of 26. The 7 cuts split the 27 entries into consecutive runs of 1, 2, 13 and 7, then 4 single baselines; a run is descriptive and is not a tie.</p>
       </div>
       <div class="scroll-region board-frame" data-ui role="region" aria-label="The full board with rank intervals" tabindex="0">
         <!--fig:board-->
@@ -245,7 +245,7 @@
       <div class="grid grid--top">
         <div class="span-5 prose">
           <h3>The paper's own comparison</h3>
-          <p>With the single released runs, the GNN beats LightGBM on 8 of 12 tasks at 95%. On rel-f1/driver-dnf the gap is 0.0006 and on rel-trial/study-outcome it is -0.0192, both intervals across zero. These runs cannot separate the two methods there; that is not a reversal of the paper's 5-run result.</p>
+          <p>For the single released runs, the GNN-minus-LightGBM interval lies above zero on 8 of 12 tasks. On rel-f1/driver-dnf the gap is 0.0006 and on rel-trial/study-outcome it is -0.0192, both intervals across zero. These runs cannot separate the two methods there; that is not a reversal of the paper's 5-run result.</p>
           <details>
             <summary>Clustered against row-level spread</summary>
             <p>On rel-f1/driver-dnf, 702 test rows come from 42 drivers. The GNN's AUROC has a clustered resampling standard deviation of 0.048 against 0.021 row-level, about 18 times the paper's 5-run training standard deviation of 0.0027. The two spreads have different sources, so this ratio is descriptive and describes this task only.</p>
@@ -253,7 +253,7 @@
           </details>
           <details>
             <summary>Methods and limits</summary>
-            <p>The intervals cover one source of uncertainty, which entities fall in the fixed test window. They do not cover training seeds, since each released entry is a single run; the retraining section measures that spread for one model on two tasks. The primary count is not adjusted for 26 comparisons; the Holm count is. The board mean weights the 12 tasks equally, as the leaderboard does. Classification board and test split only.</p>
+            <p>The intervals cover one source of uncertainty, which entities fall in the fixed test window. Each released entry is one run, so these intervals omit training-seed spread; the separate retrain measures it for one model on two tasks. They also omit shared dependence within races, events and time windows. The 7-gap count uses individual intervals on an order selected from the same labels. Holm and simultaneous intervals retain 5 gaps; the simultaneous intervals cover all 351 pairs. The board mean weights the 12 tasks equally. This is the pinned classification test snapshot, not a current leaderboard audit.</p>
           </details>
           <details>
             <summary>Data sources and export checks</summary>
@@ -287,7 +287,7 @@
       <div class="grid">
         <div class="span-6 stack-4">
           <a class="nav__logo" href="#main"><span class="mark" data-mark="arc" aria-hidden="true"></span>RelBench resampled</a>
-          <p class="footer__lede">A re-scoring and resampling study of one public leaderboard.</p>
+          <p class="footer__lede">A re-scoring and resampling study of one saved public leaderboard.</p>
         </div>
         <div class="span-2 footer__col"><h3>Study</h3><ul><li><a href="#paper">Paper</a></li><li><a href="#reproduction">Reproduction</a></li><li><a href="#retrain">Retraining</a></li><li><a href="#board">Board</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Application</h3><ul><li><a href="#compare">Compare</a></li><li><a href="#checks">Checks</a></li></ul></div>
