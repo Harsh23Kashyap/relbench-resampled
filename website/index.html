@@ -131,7 +131,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="retrain-h">Twenty retrains of the rel-f1 GNN</h2>
-        <p><strong>Extended and measured:</strong> the leaderboard's own GNN example, retrained under its default flags with 20 training seeds on driver-top3, and on driver-dnf as the control.</p>
+        <p><strong>Training-seed comparison:</strong> the leaderboard's own GNN example, retrained under its default flags with 20 training seeds on driver-top3, and on driver-dnf as the control.</p>
       </div>
       <figure class="seeds-frame" data-ui>
         <!--fig:seeds-->
@@ -151,7 +151,7 @@
             <p>On one scale (AUROC times 100), the training-seed SD is 2.36 on driver-top3 and 1.29 on driver-dnf, 3.7 and 4.8 times the paper's 5-run SDs. The released file's test-entity SD is 7.90 and 4.75, 3.3 and 3.7 times the training-seed SD. These ratios are descriptive.</p>
           </details>
           <details>
-            <summary>Checks on the retrain</summary>
+            <summary>Retraining validation</summary>
             <p>The retrain's protocol was hash-sealed locally before any seed ran. A second implementation recomputed its summary from the prediction files: 724 of 724 checks passed and 15 of 15 planted corruptions were rejected. A clean rerun of seeds 0, 1 and 42 on both tasks in a fresh environment matched with 0 differences, and all 6 prediction files were byte-identical.</p>
           </details>
         </div>
@@ -169,8 +169,8 @@
   <section class="section" id="board" style="--hm: 1" aria-labelledby="board-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="board-h">Where the 7 cuts fall</h2>
-        <p><strong>Extended and measured:</strong> a paired bootstrap that redraws test entities as clusters, 10,000 times, shared by every entry. The 7 cuts split the 27 entries into consecutive runs of 1, 2, 13 and 7, then 4 single baselines; a run is descriptive and is not a tie.</p>
+        <h2 id="board-h">Where the 7 gaps separate entries</h2>
+        <p><strong>Test-entity comparison:</strong> a paired bootstrap that redraws test entities as clusters, 10,000 times, shared by every entry. The 7 cuts split the 27 entries into consecutive runs of 1, 2, 13 and 7, then 4 single baselines; a run is descriptive and is not a tie.</p>
       </div>
       <div class="scroll-region board-frame" data-ui role="region" aria-label="The full board with rank intervals" tabindex="0">
         <!--fig:board-->
@@ -189,10 +189,10 @@
       </div>
       <div class="grid grid--top app">
         <div class="span-5 app__side">
-          <p class="app-intro">In the application, pick two neighbours on the board, read their gap against zero, the tie band and the simultaneous interval, check each task, and save the record for the bundled checker.</p>
+          <p class="app-intro">Pick two neighbours on the board. Compare their gap with zero, the tie band and the simultaneous interval, then inspect each task. Download the record to check it against the saved results.</p>
           <p id="status" class="t-small muted" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
           <div id="error" class="app-error" hidden>
-            <p>The saved results could not be loaded. Check the connection, then press Retry.</p>
+            <p>The saved results could not load. Check your connection and retry.</p>
             <button id="retry" class="btn btn--secondary" type="button">Retry</button>
           </div>
           <div id="app" class="app__controls" hidden>
@@ -234,7 +234,7 @@
           <ul class="span-5 vlist">
             <li><span class="vlist__name">Second implementation</span><p>Written apart from the analysis code, it rejected 9 of 9 planted corruptions and matched every endpoint within 1e-12.</p></li>
             <li><span class="vlist__name">Clean rerun</span><p>A fresh environment built from the lock file matched the first run with 0 differences, all 49 draw files byte for byte.</p></li>
-            <li class="vlist__extra"><span class="vlist__name">Other counts</span><p>Holm adjusted over the 26 gaps, 5 hold. The GNN and LightGBM were used before the seal; leaving out every gap that touches them, 4 of 22 hold. Per task the row-level control gives 100 of 312 against 95 clustered.</p></li>
+            <li class="vlist__extra"><span class="vlist__name">Adjusted and sensitivity counts</span><p>Holm adjusted over the 26 gaps, 5 hold. The GNN and LightGBM were used before the seal; leaving out every gap that touches them, 4 of 22 hold. Per task the row-level control gives 100 of 312 against 95 clustered.</p></li>
           </ul>
           <figure class="span-6 start-7 panel-card checks-counts" data-ui>
             <!--fig:checks-->
@@ -256,7 +256,7 @@
             <p>The intervals cover one source of uncertainty, which entities fall in the fixed test window. They do not cover training seeds, since each released entry is a single run; the retraining section measures that spread for one model on two tasks. The primary count is not adjusted for 26 comparisons; the Holm count is. The board mean weights the 12 tasks equally, as the leaderboard does. Classification board and test split only.</p>
           </details>
           <details>
-            <summary>How the application and evidence work</summary>
+            <summary>Data sources and export checks</summary>
             <p>Each pair comes from results/extension/a1-main/endpoints.json through data.json, which the build writes only after the validation record and the clean rerun pass, and which build/check_projection.py compares back field by field. The task rows show point differences of the published AUROCs, with no interval: the sealed analysis tests board-mean gaps between neighbours, and task gaps only between neighbours on each task's own board. The saved record carries the data hash and the claim ids; tools/check_export.py re-reads every value from the results files.</p>
             <p>Every figure in this text comes from claims.json, each with its JSON pointer into the results files. The board and the application read data.json, written from the validated results. Labels: released-output replay for the re-scoring; actual local execution, a second implementation and a clean rerun for the resampling and for the retrain; post hoc for the gap classes, the simultaneous intervals and the driver-top3 read-out.</p>
           </details>

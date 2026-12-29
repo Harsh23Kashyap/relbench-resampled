@@ -129,7 +129,7 @@ details p { max-width: 75ch; margin: var(--s-2) 0 0; }
 .tasks-wrap > .app-sort { margin: var(--s-2) 0 var(--s-4); }
 .prose h3:first-child { line-height: 1.1; }
 @media (max-width: 639px) { .tasks th:nth-child(2), .tasks td:nth-child(2), .tasks th:nth-child(3), .tasks td:nth-child(3) { display: none; } }
-@media (max-width: 639px) { .app-sort { display: none; } .vlist li { padding: var(--s-2) 0; } }
+@media (max-width: 639px) { .vlist li { padding: var(--s-2) 0; } }
 @media (max-width: 639px) { .schema { min-width: 560px; } .checks-counts { display: none; } }
 .skip-link:not(:focus) { width: auto; height: auto; white-space: nowrap; clip-path: inset(50%); }
 .checks-fig--phone { display: none; }

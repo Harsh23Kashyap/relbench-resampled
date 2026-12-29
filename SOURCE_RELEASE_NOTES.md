@@ -106,3 +106,7 @@ The public website projection does not revalidate private execution receipts. It
 | validate/clean_rerun.sh | 7298dd9700596f89e3f1013c3c6cd46793d91a00841b3cc0dca0c059f0d0bc7d | a5978eb51757728af3e2135bd63c3b415b58fb0684d867d4279f12409eb7df76 |
 | validate/compare_a2_rerun.py | de2791f9409b30fa08d2b0876346928b1ff77621c75fde93306a2fbd7b32d3db | ac1b4a112c58b7799f8e569d301f42effc815f8251160fca7fb62bc6ac39a40c |
 | validate/compare_rerun.py | 45555b0ad238e6432afbb05148e17a7ec22c0ff882078177bc6df601c47503d7 | 9856fad987088284cc792fa741eaf46e429a1f3f3789884b318fb092ba4036ea |
+
+## Website copy revision
+
+Replaced repeated extension labels with the actual training-seed and test-entity comparisons. Shortened application instructions, loading help and validation headings. Results, numerical claims, the distinction between pointwise and adjusted intervals, scientific inputs and JavaScript logic remain unchanged; emitted JavaScript differs only in generated asset filenames. The phone layout now exposes the task-sorting controls, previously hidden below 640px. No new training or resampling run was performed.
