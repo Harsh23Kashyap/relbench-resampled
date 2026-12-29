@@ -30,41 +30,39 @@ Board resampling (the locally hash-sealed primary study):
 - Extended: the entity-clustered paired bootstrap over every entry with its row-level control, Holm adjustment, rank intervals and 5 further Monte Carlo streams (each gives 7); GNN minus LightGBM per task (8 of 12 resolve in the GNN's favour); the sealed 20-seed retrain on two tasks (42 training runs, 7,326.7 s on CPU).
 - Built: a static site (website/) where a reader picks any of the 26 neighbour gaps, reads its interval and gap class against zero and the 0.005 tie band, sees the seed strip for the retrain, and saves a record that a checker re-reads from results/.
 
-## Install and run
+## Build the website
 
-Python 3.12 with uv; Node for the site (v24.18.0 here). Board inputs are about 279 MB and live outside the package (environment/README.md).
+The published page is https://harsh-relbench-resampled.dhruv249983.chatgpt.site/. From the repository root:
 
-Board study (environment/):
-
-```
-uv sync --frozen --project environment --python 3.12
-python3 scripts/fetch_inputs.py
-environment/.venv/bin/python -m pytest -q tests
-environment/.venv/bin/python scripts/run_baseline.py
-environment/.venv/bin/python scripts/run_extension_a1.py <run name>
-environment/.venv/bin/python validate/validate_extension.py a1-main --out "$(mktemp -d)/validation.json"
-python3 validate/check_claims.py
-```
-
-Retrain (environment/gnn/, torch 2.6.0 CPU wheels; the venv is not shipped and rebuilds from the lock file):
-
-```
-uv sync --frozen --project environment/gnn --python 3.12
-python3 scripts/launch_amendment2.py <run name>
-environment/gnn/.venv/bin/python validate/validate_amendment2.py a2-main --out "$(mktemp -d)/validation.json"
-```
-
-The 42 training runs took about 2 hours on an Apple M4 Pro CPU with a peak resident memory of about 5.3 GB. The board clean rerun is validate/clean_rerun.sh then validate/compare_rerun.py; the retrain clean rerun is validate/a2_rerun_chain.sh (seeds 0, 1 and 42 in a fresh venv outside environment/, then compare_a2_rerun.py). The sealed scripts use absolute paths from the study laptop (ROOT in src/s302/data.py, the cache paths in scripts/fetch_inputs.py and scripts/run_amendment2.py); on another machine change those, which also changes the sealed hashes.
-
-Site:
-
-```
+```sh
 cd website
 npm ci
-npm run build
+SITE_URL=https://harsh-relbench-resampled.dhruv249983.chatgpt.site/ npm run build
 npm run check
 npm run preview
 ```
+
+The build projects saved records and renders the figures; preview serves on 127.0.0.1. Set `SITE_URL` to the actual publication address, because the configuration fallback is an unreserved example. `SITE_BASE` defaults to the domain root.
+
+After downloading a comparison, return to the repository root and check it with:
+
+```sh
+python3 website/tools/check_export.py /path/to/gap-record.json
+```
+
+The checker compares the export with saved endpoints, task scores and derived summaries. It does not independently recreate the bootstrap intervals or train a model.
+
+## Reproduction prerequisites
+
+The original experiment used Python 3.12, two pinned uv environments and a shared cache. Those environments and third-party raw inputs are not included in this release. Historical execution details remain in `scripts/`, `validate/` and the saved result records.
+
+The public scripts expect a layout such as `<research root>/projects/relbench-resampled/`, run from that package root. Several paths use `../..` relative to the current working directory; `src/s302/data.py` also expects the package at that specific folder name. See `environment/README.md` before attempting a new execution copy. Publication path substitutions change some historical sealed bytes, so this standalone release does not establish a passing original protocol seal.
+
+The bundled `vendor/prt/integrity.py` supplies hash and receipt imports. Use `PYTHONPATH=vendor` for scripts and tests that need it. The full original `prt` CLI and heavy-job scheduler are not included.
+
+`fetch_inputs.py` is a historical acquisition tool, not a read-only check: it rewrites `environment/inputs.lock.json`, even when it reuses cached files. Keep the committed lock unchanged. Any new acquisition or path adaptation belongs in a separate execution copy, with the resulting files compared against the retained lock before use. Nothing needs downloading to build the website from its saved data.
+
+The full pytest suite includes generated examples, resampling and an external-cache test. The latest documentation review ran eight deterministic parser, ordering, rule and temporary-file guard tests in the review environment; it did not recreate the frozen environment, run the full suite or repeat the experiment. Exact selectors are in `tests/README.md`.
 
 ## Evidence labels
 
@@ -73,8 +71,8 @@ npm run preview
 - separately implemented local validation: validate/validate_extension.py (9 of 9 planted corruptions rejected) and validate/validate_amendment2.py (724 of 724 checks, 15 of 15 corruptions rejected); both import nothing from src/ or scripts/.
 - clean rerun: results/rerun.json (board, 0 differences, 49 of 49 draw files byte-identical) and results/rerun-a2.json (retrain seeds 0, 1 and 42 on both tasks, 0 differences, 6 of 6 prediction files byte-identical).
 - authored diagnostic: results/findings-derived.json, results/findings-derived-r1.json (post hoc re-analyses) and results/findings-derived-a2.json (descriptive retrain comparisons).
-- locally QA checked: the site, 41 of 41 QA checks.
-- awaiting deployment: the hosted site.
+- historical local QA: the original record reports 41 of 41 checks. Later publication checks have separate scopes and do not replace that record.
+- published website: the live address above, with downloadable code and saved evidence. This is not a claim of complete manual accessibility or performance certification.
 
 ## Limits
 
@@ -97,7 +95,3 @@ An independent study of RelBench: A Benchmark for Deep Learning on Relational Da
 Public-copy builds verify path-redacted inputs through RELEASE_COPY_PROVENANCE.json, which binds each historical validation-input hash to the exact published copy. This checks release bytes and does not revalidate or replace the original protocol seal. The original package, where no publication mapping is present, still requires its original input hashes.
 
 The public website projection does not revalidate private execution receipts. Its provenance lists their original hashes explicitly; raw result arrays and published result files remain checked. A missing unlisted input or a changed published input still stops the build.
-
-## Running the scripts from this repository
-
-The scripts import one helper module, prt.integrity (file hashes and run receipts), which is included in vendor/prt/. Run them from the repository root with PYTHONPATH=vendor, for example `PYTHONPATH=vendor python3 -B scripts/<script>.py`. Where a command above sets PYTHONPATH=../../toolkit, use PYTHONPATH=vendor instead.

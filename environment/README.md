@@ -1,22 +1,31 @@
-# Environment
+# Environment and external inputs
 
-Python 3.12 managed by uv (0.11.31 here). Dependencies are pinned in pyproject.toml and resolved in uv.lock (34 packages), including relbench installed from git at commit 19d501374de5468567066bea08ec15320f8f07ae.
+The website uses the saved release files and does not need a model environment. The original board study used Python 3.12 with dependencies in `pyproject.toml` and `uv.lock`, including RelBench commit `19d501374de5468567066bea08ec15320f8f07ae`. AMENDMENT-2 has its own lock under `gnn/` for the CPU training environment. Installed environments are not shipped.
 
-## Fresh machine
+From the repository root, the historical environment setup is:
 
-1. Install uv and Python 3.12 (`uv python install 3.12`).
-2. From this directory: `uv sync --frozen --project . --python 3.12`. On the study laptop this went through the shared heavy queue: `cd <toolkit> && PRT_HEAVY_GB=2 python3 -m prt heavy -- uv sync --project <package>/environment --python 3.12`.
-3. Download inputs: `python3 ../scripts/fetch_inputs.py` (standard library only). It fetches the 12 classification tasks' manifests and test.parquet from Hugging Face stanford-star/relbench-v1 at revision 21d7284df2a9621c71f21bc4a1a30b7e8effb8dd, the RelBench submission issue pages as HTML, and each linked classification zip, then writes inputs.lock.json with every sha256. It also expects a shallow clone of https://github.com/stanford-star/relbench at the commit above under the shared cache (for leaderboard/leaderboard.json).
-4. Check the hashes against the committed inputs.lock.json before any run. A changed hash stops the study.
+```sh
+uv sync --frozen --project environment --python 3.12
+```
 
-## Paths
+The retrain environment is a separate project:
 
-The scripts use absolute paths under ../.. (cache/ for inputs, this package for outputs). On another machine edit ROOT in src/s302/data.py and the CACHE constants in scripts/fetch_inputs.py.
+```sh
+uv sync --frozen --project environment/gnn --python 3.12
+```
 
-## No credentials
+Neither setup was repeated for the latest documentation review. The original `prt heavy` scheduler is not included. The bundled `vendor/prt/integrity.py` only supports hash/receipt imports; use `PYTHONPATH=vendor` when invoking scripts or tests that import it.
 
-Nothing here needs a login or token. Hugging Face and GitHub files are fetched anonymously; the GitHub API is not used.
+## Folder layout
 
-## Retrain environment (environment/gnn/)
+Run historical commands from a separate execution copy at `<research root>/projects/relbench-resampled/`. The public loader sets `ROOT = Path("../..")` and locates the package as `ROOT/projects/relbench-resampled`. Shared labels, prediction ZIPs and the pinned RelBench checkout live under `ROOT/cache/`. Other helpers also use paths relative to the current working directory. Running from `environment/` changes what those paths resolve to.
 
-A second uv project for AMENDMENT-2: Python 3.12, torch 2.6.0 and pyg-lib 0.5.0+pt26 from the PyG CPU wheel index, torch-geometric 2.6.1, pytorch-frame 0.2.5, sentence-transformers 3.4.1 and relbench at the same commit, all pinned in environment/gnn/uv.lock. The venv is not shipped; rebuild it with `uv sync --frozen --project environment/gnn --python 3.12` and delete it after use. The example downloads the rel-f1 database and the GloVe embedder into the shared cache (paths in scripts/run_amendment2.py).
+Changing the folder layout or adapting historical code changes its sealed bytes. The publication provenance verifies the released copies; it does not recreate the original execution environment or replace its original seals.
+
+## Acquisition and the retained lock
+
+The raw third-party labels, submission files and private execution receipts are withheld from this release. Their historical hashes and release substitutions are documented in `SOURCE_RELEASE_NOTES.md` and `RELEASE_COPY_PROVENANCE.json`.
+
+`scripts/fetch_inputs.py` fetches pinned labels and the submission pages/files, then rewrites `environment/inputs.lock.json`. It skips nonempty cached files and hashes them again; it is not a read-only comparison against the committed lock. Use a separate execution copy for acquisition, preserve the committed lock as the reference, and compare the acquired files to that reference before a run. Do not use a newly written lock to certify those same new files as the original inputs.
+
+The script also expects `cache/src/stanford-star__relbench/leaderboard/leaderboard.json` from the pinned checkout. The training example separately needs the rel-f1 database and text embeddings at its recorded cache paths. This guide does not claim those external resources were downloaded or revalidated during publication.

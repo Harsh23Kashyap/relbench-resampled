@@ -114,3 +114,7 @@ Replaced repeated extension labels with the actual training-seed and test-entity
 ## Reading the ranking intervals
 
 The opening now places the individual-interval count (7 of 26 gaps) beside the simultaneous count (5 of 26). The application says what each interval establishes: separation, practical equivalence within the chosen band, or an inconclusive comparison. An unresolved gap is not called a tie. The limits now include shared race/event/time dependence and selection of the published order from the same test labels. “Replayed” names the released-file check without implying a reconstruction of the original training runs. The saved data, figures, claims, analysis code and sealed records are unchanged; no new inference or resampling was run.
+
+## Standalone runbook correction
+
+The guides now distinguish website builds, saved-record checks and historical scientific execution. They state the actual publication address, the limited bundled helper, the original shared-path assumptions and the acquisition script’s lock rewrite. New acquisition belongs in a separate execution copy; the committed input lock remains the reference. Eight deterministic existing tests pass in the review environment. The original experiment, frozen environments, raw inputs and full test suite were not rerun. Scientific code, saved results, historical seals and application assets are unchanged.

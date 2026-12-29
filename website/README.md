@@ -1,14 +1,18 @@
-# website
+# Website
 
-Vite and TypeScript static site. `build/project_data.py` projects claims.json and results/ into the site data, `build/make_figures.py` draws the static figures, `build/check_projection.py` re-derives every projected field, `tools/check_export.py <record.json>` re-reads a saved record from results/.
+The Vite/TypeScript site projects saved claims and result records into `public/data.json`, renders static figures and builds `dist/`. The projection check compares the site fields with those saved records. Publication mappings for redacted paths and withheld original receipts are described in `RELEASE_COPY_PROVENANCE.json`; these checks do not independently revalidate original execution.
 
-```
+From this directory:
+
+```sh
 npm ci
-npm run build      # writes dist/
+SITE_URL=https://harsh-relbench-resampled.dhruv249983.chatgpt.site/ npm run build
 npm run check
-npm run preview    # 127.0.0.1 only
+npm run preview
 ```
 
-`SITE_BASE` sets the base path (default `/`), `SITE_URL` the canonical and og:image address. Files under public/assets/ are copied unchanged from tasteskill 2.5.1 (THIRD_PARTY_NOTICES.md).
+Preview serves on 127.0.0.1. `SITE_URL` supplies the canonical and social-image address; the configuration fallback is an unreserved example. `SITE_BASE` defaults to `/`, which also lets assets load on nested not-found routes. Use an absolute path prefix for a subpath deployment.
 
-The default base is the domain root, so not-found assets also load at nested missing addresses. Set SITE_BASE to an absolute path prefix for a subpath deployment.
+After downloading a gap record, run `python3 website/tools/check_export.py /path/to/record.json` from the repository root. It compares fields with saved endpoints, derived summaries and task scores; it does not train a model or independently recreate resampling intervals.
+
+Font, icon and original interface-kit notices remain in `THIRD_PARTY_NOTICES.md`. The page’s individual and simultaneous interval readings retain their distinct scopes.
