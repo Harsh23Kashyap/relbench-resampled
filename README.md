@@ -64,7 +64,12 @@ The public scripts expect a layout such as `<research root>/projects/relbench-re
 
 The bundled `vendor/prt/integrity.py` supplies hash and receipt imports. Use `PYTHONPATH=vendor` for scripts and tests that need it. The full original `prt` CLI and heavy-job scheduler are not included.
 
-`fetch_inputs.py` is a historical acquisition tool, not a read-only check: it rewrites `environment/inputs.lock.json`, even when it reuses cached files. Keep the committed lock unchanged. Any new acquisition or path adaptation belongs in a separate execution copy, with the resulting files compared against the retained lock before use. Nothing needs downloading to build the website from its saved data.
+`fetch_inputs.py` is a historical acquisition tool, not a read-only check: it rewrites `environment/inputs.lock.json`, even when it reuses cached files. Keep the committed lock unchanged. Any new acquisition or path adaptation belongs in a separate execution copy, with the resulting files compared against the retained lock before use. To check an acquired cache without rewriting the reference lock, run
+`python3 tools/verify_cached_inputs.py --cache /path/to/cache` from the repository root.
+The cache must contain the documented `datasets/` and `src/` directories. The command exits
+nonzero for missing or changed inputs and prints the affected paths.
+
+Nothing needs downloading to build the website from its saved data.
 
 The full pytest suite includes generated examples, resampling and an external-cache test. The latest documentation review ran eight deterministic parser, ordering, rule and temporary-file guard tests in the review environment; it did not recreate the frozen environment, run the full suite or repeat the experiment. Exact selectors are in `tests/README.md`.
 
