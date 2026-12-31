@@ -95,7 +95,7 @@ The full pytest suite includes generated examples, resampling and an external-ca
 
 ## Licenses and credits
 
-Our code: MIT (LICENSE). RelBench code, examples, leaderboard and released predictions: Apache-2.0, from https://github.com/stanford-star/relbench. Data sources and their terms: DATA_AND_LICENSES.md. Copied site assets, font, icons and method credits: THIRD_PARTY_NOTICES.md.
+Our code: MIT (LICENSE). RelBench code, examples and leaderboard: Apache-2.0, from https://github.com/stanford-star/relbench. The prediction ZIPs attached to leaderboard submissions carry no separate license and are kept outside this release. Data sources and their terms: DATA_AND_LICENSES.md. Copied site assets, font, icons and method credits: THIRD_PARTY_NOTICES.md.
 
 Built by Harsh Kashyap.
 
